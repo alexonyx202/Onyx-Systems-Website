@@ -7,7 +7,7 @@
     "email": "john@onyxpc.us",
     "address": "757 SW State Rd 247, Ste 108, Lake City, FL 32025",
     "city": "Lake City, FL",
-    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM \u2014 flexible to fit your schedule.",
+    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM — flexible to fit your schedule.",
     "founded": 1997,
     "last_updated": "2026-11-20",
     "social": {
@@ -28,10 +28,27 @@
   ],
   "news": [
     {
+      "id": "onyx-2026-11-29-daily-brief-auto",
+      "type": "newsletter",
+      "date": "2026-11-29",
+      "title": "That 'Virus Detected' Popup Is a Total Fake — Here's What to Do",
+      "tag": "Daily Brief",
+      "excerpt": "That \"Virus Detected\" Popup Is a Total Fake — Here's What to Do.\n\nYou're browsing the web and suddenly a loud siren blares from your speakers. A giant red popup fills the screen: \"WARNING: 47 VIRUSES DETECTED. Your files are being stolen. Call Microsoft Support NOW: 1-888-XXX-XXXX.\" Here's the truth: Microsoft doesn't work this way. That popup is just a webpage — a picture. It can't see your files. It can't hurt anything. It's a lie designed to scare you into calling scammers who will steal your money or install malware.\n\nWhat to do: Close the browser tab immediately (Ctrl+W). If it won't close, hold your power button for 15 seconds until the screen goes black, then turn it back on. Everything will be fine. The rule: Microsoft, Apple, and Google will NEVER put a phone number in a warning....",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#DailyBrief"
+      ],
+      "image": "assets/img/news/2026-11-29-composite.jpg",
+      "comic": "assets/img/news/2026-11-29-comic-square.jpg",
+      "read_more": "#contact"
+    },
+    {
       "id": "onyx-2026-11-28-daily-brief-auto",
       "type": "newsletter",
       "date": "2026-11-28",
-      "title": "That Virus Alert Popup Is a Scam \u2014 Microsoft Never Puts a Phone Number in a Warning",
+      "title": "That Virus Alert Popup Is a Scam — Microsoft Never Puts a Phone Number in a Warning",
       "tag": "Daily Brief",
       "excerpt": "Fake virus popups blast a siren and a phone number. Microsoft, Apple, and Google never put phone numbers in warnings. Close the browser tab. If it won't close, hold the power button 15 seconds. Source: FTC.gov, Microsoft Support",
       "tags": [
@@ -51,7 +68,7 @@
       "date": "2026-11-27",
       "title": "Fake Adobe Update Scams Exploit Real November Security Patches",
       "tag": "Daily Brief",
-      "excerpt": "Adobe just released its November 2026 security patches across nine product families including Photoshop, Acrobat, and Creative Cloud. Scammers know this and are pushing fake \"Adobe update\" pop-ups and emails that look identical to the real thing \u2014 same logos, same wording, same urgency. Clicking them installs malicious code instead of the actual patch.\n\nWhat to do: Never update Adobe apps from a pop-up or email link. Open the Creative Cloud desktop app directly, or go to adobe.com and sign in to check for updates. Real Adobe updates never come through browser pop-ups.",
+      "excerpt": "Adobe just released its November 2026 security patches across nine product families including Photoshop, Acrobat, and Creative Cloud. Scammers know this and are pushing fake \"Adobe update\" pop-ups and emails that look identical to the real thing — same logos, same wording, same urgency. Clicking them installs malicious code instead of the actual patch.\n\nWhat to do: Never update Adobe apps from a pop-up or email link. Open the Creative Cloud desktop app directly, or go to adobe.com and sign in to check for updates. Real Adobe updates never come through browser pop-ups.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -68,7 +85,7 @@
       "date": "2026-11-26",
       "title": "Outlook Zero-Day: Opening a Malicious Attachment Steals Your Login Hash",
       "tag": "Daily Brief",
-      "excerpt": "A Microsoft Outlook zero-day (CVE-2026-124194) is being actively exploited. Opening a specially crafted email attachment \u2014 no links to click, just opening the file \u2014 causes Outlook to silently connect to an attacker's server and leak your Windows login hash. The attacker can then...",
+      "excerpt": "A Microsoft Outlook zero-day (CVE-2026-124194) is being actively exploited. Opening a specially crafted email attachment — no links to click, just opening the file — causes Outlook to silently connect to an attacker's server and leak your Windows login hash. The attacker can then...",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -85,7 +102,7 @@
       "date": "2026-11-25",
       "title": "Accidental Payment Scam: Don't Send Money Back",
       "tag": "Daily Brief",
-      "excerpt": "You get an unexpected payment \u2014 Venmo, Cash App, Zelle, or a text\nmessage says someone sent you money by mistake. Then a message follows:\n\"They accidentally sent you money, please send it back.\" If you send it\nback, you lose. The original payment may be fraudulent and get reversed\nby the bank, but the money you voluntarily sent is gone for good.\n\nWhat to do: Do not send money back. Leave the funds untouched and\ncontact your bank or payment service through its official app, website,\nor customer-service number. Do not trust screenshots or messages from\nthe sender as proof. Avoid clicking links from strangers \u2014 they lead to\nfake login pages.\n\nThis matters: Scammers use stolen cards or hacked accounts to send the\ninitial payment. When the real owner disputes it, the bank reverses...",
+      "excerpt": "You get an unexpected payment — Venmo, Cash App, Zelle, or a text\nmessage says someone sent you money by mistake. Then a message follows:\n\"They accidentally sent you money, please send it back.\" If you send it\nback, you lose. The original payment may be fraudulent and get reversed\nby the bank, but the money you voluntarily sent is gone for good.\n\nWhat to do: Do not send money back. Leave the funds untouched and\ncontact your bank or payment service through its official app, website,\nor customer-service number. Do not trust screenshots or messages from\nthe sender as proof. Avoid clicking links from strangers — they lead to\nfake login pages.\n\nThis matters: Scammers use stolen cards or hacked accounts to send the\ninitial payment. When the real owner disputes it, the bank reverses...",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -95,32 +112,31 @@
       "image": "assets/img/news/2026-11-25-composite.jpg",
       "comic": "assets/img/news/2026-11-25-comic-square.jpg",
       "read_more": "#contact"
-    },
-    {
-      "id": "onyx-2026-11-24-daily-brief-auto",
-      "type": "newsletter",
-      "date": "2026-11-24",
-      "title": "CISA adds four new actively exploited vulnerabilities to catalog \u2014 patch GPUStack, FreeSwitch, OpenSSH, Aspera now",
-      "tag": "Daily Brief",
-      "excerpt": "CISA added four new actively exploited vulnerabilities on November 9: GPUStack (CVE-2026-102895), SignalWire FreeSwitch (CVE-2026-116779), OpenBSD OpenSSH (CVE-2026-123158), and IBM Aspera Faspex (CVE-2026-123218). Check the CISA Known Exploited Vulnerabilities catalog at cisa.gov/known-exploited-vulnerabilities-catalog and update any affected software immediately.",
-      "tags": [
-        "#DailyBrief",
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#Security"
-      ]
     }
   ],
   "posts": [
     {
+      "id": "onyx-2026-11-29-post-1",
+      "type": "news",
+      "date": "2026-11-29",
+      "title": "Chrome 157 patches 83 security holes including an active zero-day — update at chrome://settings/help",
+      "tag": "Tech Note",
+      "summary": "Open Chrome, click the three dots (top-right) → Help → About Google Chrome. Chrome will check and install the update automatically. Relaunch when prompted.",
+      "truth": "Most people don't realize Chrome updates in the background but you have to restart the browser for the fix to take effect. I see this all the time — customers think they're protected but the update is just sitting there waiting for a relaunch.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ]
+    },
+    {
       "id": "onyx-2026-11-28-post-4",
       "type": "news",
       "date": "2026-11-28",
-      "title": "Windows Quick Assist Gives Free Remote Help \u2014 No Third-Party Tool Needed",
+      "title": "Windows Quick Assist Gives Free Remote Help — No Third-Party Tool Needed",
       "tag": "Tech Note",
       "summary": "Windows Quick Assist (built into Windows 10 and 11) lets someone you trust see your screen and help fix problems. Open Start, search Quick Assist, click \"Help someone\" and share the code. Free, no install",
-      "truth": "I've seen people pay $100+ for \"remote support\" scams when Windows has had this built in since 2016. The scammer asks you to install TeamViewer or AnyDesk \u2014 Quick Assist needs zero downloads.",
+      "truth": "I've seen people pay $100+ for \"remote support\" scams when Windows has had this built in since 2016. The scammer asks you to install TeamViewer or AnyDesk — Quick Assist needs zero downloads.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -131,9 +147,9 @@
       "id": "onyx-2026-11-28-post-2",
       "type": "news",
       "date": "2026-11-28",
-      "title": "Clay Electric Outage Texts Tell You the Power Is Out Before Your Neighbor Knows \u2014 Free Signup",
+      "title": "Clay Electric Outage Texts Tell You the Power Is Out Before Your Neighbor Knows — Free Signup",
       "tag": "Tech Note",
-      "summary": "Sign up free at clayelectric.com for outage texts and the live outage map at clayelectric.outagemap.coop \u2014 covers Columbia County and Lake City",
+      "summary": "Sign up free at clayelectric.com for outage texts and the live outage map at clayelectric.outagemap.coop — covers Columbia County and Lake City",
       "truth": "Every storm season someone loses a computer to a power surge because they didn't know the power was flickering. A $30 surge strip and outage alerts cost less than a motherboard.",
       "tags": [
         "#OnyxSystems",
@@ -145,10 +161,10 @@
       "id": "onyx-2026-11-28-post-1",
       "type": "news",
       "date": "2026-11-28",
-      "title": "CISA Confirms 18 New Actively Exploited Vulnerabilities This Week \u2014 Free Patch List at cisa.gov",
+      "title": "CISA Confirms 18 New Actively Exploited Vulnerabilities This Week — Free Patch List at cisa.gov",
       "tag": "Tech Note",
-      "summary": "CISA's Known Exploited Vulnerabilities catalog added 18 new vulnerabilities in the last 7 days. Check if you run OSGeo GeoServer, Drupal, Mitel MiCollab, or Danfoss AK-SM \u2014 patch immediately free at cisa.gov/known-exploited-vulnerabilities-catalog",
-      "truth": "Most people think \"I'm too small to be a target.\" The automated scanners don't care \u2014 they hit every IP address. If you run a vulnerable service on the internet, it's not a matter of if, it's when.",
+      "summary": "CISA's Known Exploited Vulnerabilities catalog added 18 new vulnerabilities in the last 7 days. Check if you run OSGeo GeoServer, Drupal, Mitel MiCollab, or Danfoss AK-SM — patch immediately free at cisa.gov/known-exploited-vulnerabilities-catalog",
+      "truth": "Most people think \"I'm too small to be a target.\" The automated scanners don't care — they hit every IP address. If you run a vulnerable service on the internet, it's not a matter of if, it's when.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -159,10 +175,10 @@
       "id": "onyx-2026-11-27-post-1",
       "type": "news",
       "date": "2026-11-27",
-      "title": "Microsoft Defender now discovers local AI agents running on your PC \u2014 free and built into Windows 11",
+      "title": "Microsoft Defender now discovers local AI agents running on your PC — free and built into Windows 11",
       "tag": "Tech Note",
-      "summary": "Open Windows Security > Virus & threat protection > Manage settings. Microsoft Defender automatically detects 50+ local AI agents like Ollama, LM Studio, and Jan and shows their configured model connections \u2014 no setup needed.",
-      "truth": "Most people don't realize their AI chat apps are visible to Windows security. This is a good thing \u2014 it means Defender can flag if something suspicious starts running.",
+      "summary": "Open Windows Security > Virus & threat protection > Manage settings. Microsoft Defender automatically detects 50+ local AI agents like Ollama, LM Studio, and Jan and shows their configured model connections — no setup needed.",
+      "truth": "Most people don't realize their AI chat apps are visible to Windows security. This is a good thing — it means Defender can flag if something suspicious starts running.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -177,13 +193,13 @@
       ]
     },
     {
-      "id": "onyx-2026-11-26-post-1",
-      "type": "news",
-      "date": "2026-11-26",
-      "title": "CISA warns SharePoint servers under active attack \u2014 patch CVE-2026-65660 and CVE-2026-67279 now",
-      "tag": "Tech Note",
-      "summary": "Apply the November 2026 Microsoft security update via Windows Update or the Microsoft Update Catalog \u2014 it patches the actively exploited SharePoint code injection and SSH workflow flaws.",
-      "truth": "",
+      "id": "onyx-2026-11-29-post-2",
+      "type": "tip",
+      "date": "2026-11-29",
+      "title": "Windows Voice Access lets you control your PC by speaking — free and built into Windows 11",
+      "tag": "Tech Tip",
+      "summary": "Press Start, type \"Voice Access\", open it, click the toggle to turn it on, then say \"Voice Access wake up\" to start. Say \"Voice Access sleep\" to pause. Works offline, no internet needed.",
+      "truth": "People think voice control is only for phones or requires expensive software. Windows has had this free for years — it's just buried in Accessibility settings where nobody looks.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -194,10 +210,10 @@
       "id": "onyx-2026-11-28-post-3",
       "type": "tip",
       "date": "2026-11-28",
-      "title": "Deleted a File by Mistake? Recuva Recovers It Free \u2014 No Tech Skills Needed",
+      "title": "Deleted a File by Mistake? Recuva Recovers It Free — No Tech Skills Needed",
       "tag": "Tech Tip",
       "summary": "Recuva (ccleaner.com/recuva) is the free Windows tool that recovers deleted photos, documents, and files from hard drives, USB sticks, and memory cards. Works on Windows 10 and 11",
-      "truth": "People panic and keep using the drive \u2014 that overwrites the deleted data and makes recovery impossible. Stop using the drive the second you realize a file is gone.",
+      "truth": "People panic and keep using the drive — that overwrites the deleted data and makes recovery impossible. Stop using the drive the second you realize a file is gone.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -208,10 +224,10 @@
       "id": "onyx-2026-11-27-post-2",
       "type": "tip",
       "date": "2026-11-27",
-      "title": "Firefox 160 address bar now shows Paste and Search when you paste a search term \u2014 free update at firefox.com",
+      "title": "Firefox 160 address bar now shows Paste and Search when you paste a search term — free update at firefox.com",
       "tag": "Tech Tip",
-      "summary": "Update Firefox to 160 via Menu > Help > About Firefox. Copy any text, click the address bar, and paste \u2014 Firefox now offers \"Paste and Search\" instead of \"Paste and Go\" when it detects a search term rather than a URL.",
-      "truth": "This is one of those small quality-of-life changes that makes you wonder how you lived without it. Stop copying, clicking search engine, pasting \u2014 just paste and search.",
+      "summary": "Update Firefox to 160 via Menu > Help > About Firefox. Copy any text, click the address bar, and paste — Firefox now offers \"Paste and Search\" instead of \"Paste and Go\" when it detects a search term rather than a URL.",
+      "truth": "This is one of those small quality-of-life changes that makes you wonder how you lived without it. Stop copying, clicking search engine, pasting — just paste and search.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -227,10 +243,10 @@
       "id": "onyx-2026-11-26-post-5",
       "type": "tip",
       "date": "2026-11-26",
-      "title": "Ventoy puts every ISO on one USB \u2014 free multi-boot tool at ventoy.net beats reformatting every time",
+      "title": "Ventoy puts every ISO on one USB — free multi-boot tool at ventoy.net beats reformatting every time",
       "tag": "Tech Note",
-      "summary": "Download Ventoy at ventoy.net, run it on your USB drive, then drag and drop ISO files \u2014 no reformatting needed.",
-      "truth": "I used to carry a bag of USB drives for every Windows version and Linux distro \u2014 now one Ventoy drive does it all.",
+      "summary": "Download Ventoy at ventoy.net, run it on your USB drive, then drag and drop ISO files — no reformatting needed.",
+      "truth": "I used to carry a bag of USB drives for every Windows version and Linux distro — now one Ventoy drive does it all.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -238,11 +254,11 @@
       ]
     }
   ],
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "word": {
     "word": "Bandwidth",
     "pos": "noun",
-    "definition": "The amount of data that can move through a connection in a given time \u2014 think of it as the width of the pipe.",
+    "definition": "The amount of data that can move through a connection in a given time — think of it as the width of the pipe.",
     "example": "Four video calls at once ate all the bandwidth.",
     "date": "2026-11-28"
   },
@@ -371,7 +387,7 @@
   },
   "trivia": {
     "q": "What does 'bandwidth' limit?",
-    "a": "How much data can move through a connection at once \u2014 the width of the pipe.",
+    "a": "How much data can move through a connection at once — the width of the pipe.",
     "category": "Network",
     "date": "2026-11-28"
   },

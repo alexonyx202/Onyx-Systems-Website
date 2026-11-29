@@ -1,6 +1,32 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
+    {
+      "id": "n-2026-11-29",
+      "type": "newsletter",
+      "date": "2026-11-29",
+      "title": "That 'Virus Detected' Popup Is a Total Fake — Here's What to Do",
+      "tag": "Daily Brief",
+      "summary": "That \"Virus Detected\" Popup Is a Total Fake — Here's What to Do.\n\nYou're browsing the web and suddenly a loud siren blares from your speakers. A giant red popup fills the screen: \"WARNING: 47 VIRUSES DETECTED. Your files are being stolen. Call Microsoft Support NOW: 1-888-XXX-XXXX.\" Here's the truth: Microsoft doesn't work this way. That popup is just a webpage — a picture. It can't see your files. It can't hurt anything. It's a lie designed to scare you into calling scammers who will steal your money or install malware.\n\nWhat to do: Close the browser tab immediately (Ctrl+W). If it won't close, hold your power button for 15 seconds until the screen goes black, then turn it back on. Everything will be fine. The rule: Microsoft, Apple, and Google will NEVER put a phone number in a warning....",
+      "comic": "Newsletter - 2026-11-29-comic-square.png",
+      "readMore": "https://onyxpc.us/#contact"
+    },
+    {
+      "id": "t-2026-11-29-news1",
+      "type": "tech-note",
+      "date": "2026-11-29",
+      "title": "Chrome 157 patches 83 security holes including an active zero-day — update at chrome://settings/help",
+      "tag": "Tech Note",
+      "summary": "Open Chrome, click the three dots (top-right) → Help → About Google Chrome. Chrome will check and install the update automatically. Relaunch when prompted."
+    },
+    {
+      "id": "t-2026-11-29-tip1",
+      "type": "tech-note",
+      "date": "2026-11-29",
+      "title": "Windows Voice Access lets you control your PC by speaking — free and built into Windows 11",
+      "tag": "Tech Tip",
+      "summary": "Press Start, type \"Voice Access\", open it, click the toggle to turn it on, then say \"Voice Access wake up\" to start. Say \"Voice Access sleep\" to pause. Works offline, no internet needed."
+    },
     {
       "id": "n-2026-11-28",
       "type": "newsletter",
@@ -94,36 +120,6 @@
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
       }
-    },
-    {
-      "id": "t-2026-11-26-5",
-      "type": "tech-note",
-      "date": "2026-11-26",
-      "title": "Ventoy puts every ISO on one USB — free multi-boot tool at ventoy.net beats reformatting every time",
-      "tag": "Tools",
-      "summary": "Download Ventoy at ventoy.net, run it on your USB drive, then drag and drop ISO files — no reformatting needed.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "n-2026-11-25",
-      "type": "newsletter",
-      "date": "2026-11-25",
-      "title": "Accidental Payment Scam: Don't Send Money Back",
-      "tag": "Daily Brief",
-      "summary": "You get an unexpected payment — Venmo, Cash App, Zelle, or a text\nmessage says someone sent you money by mistake. Then a message follows:\n\"They accidentally sent you money, please send it back.\" If you send it\nback, you lose. The original payment may be fraudulent and get reversed\nby the bank, but the money you voluntarily sent is gone for good.\n\nWhat to do: Do not send money back. Leave the funds untouched and\ncontact your bank or payment service through its official app, website,\nor customer-service number. Do not trust screenshots or messages from\nthe sender as proof. Avoid clicking links from strangers — they lead to\nfake login pages.\n\nThis matters: Scammers use stolen cards or hacked accounts to send the\ninitial payment. When the real owner disputes it, the bank reverses...",
-      "comic": "Newsletter - 2026-11-25-comic-square.png",
-      "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "t-2026-11-25-news1",
-      "type": "tech-note",
-      "date": "2026-11-25",
-      "title": "Windows 11 November 2026 Patch Tuesday fixes 1,252 vulnerabilities including an exploited zero-day",
-      "tag": "Tech Note",
-      "summary": "Install KB5132061 from Windows Update (Settings > Windows Update) — it patches 68 critical flaws and one actively exploited zero-day in Windows 11 24H2, 25H2, and 26H2. Supported versions get build 26300.9974 (26H2), 26200.9974 (25H2), or 26100.9974 (24H2 Enterprise/Education)."
     }
   ]
 }
