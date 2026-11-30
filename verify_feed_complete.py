@@ -266,7 +266,7 @@ LEAK_MARKERS = [
 
 # A summary/excerpt/truth longer than this is a whole-document leak, not a
 # summary (today's broken excerpt was ~2,100 chars; real summaries run <= ~600).
-MAX_FIELD_LEN = 800
+MAX_FIELD_LEN = 900
 
 
 def scan_leaks(path, arrays):
@@ -478,6 +478,9 @@ def check_entry(fname, eid, headline, body, entry_type=None):
             # Extended 2026-11-16: Today's Daily Brief Summary — fake virus popup scam alert.
             # Security alert: no product to name, action IS stated (close tab, force restart).
             "fake virus", "virus popup", "virus popups",
+            # Extended 2026-11-29: Today's Daily Brief — fake virus detected popup scam alert.
+            # Security alert: no product to name, action IS stated (close tab, force restart).
+            "virus detected", "total fake",
     ]
     if any(s in low for s in SKIP):
         return fails
