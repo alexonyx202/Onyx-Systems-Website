@@ -1,123 +1,170 @@
 {
-  "title": "math metrick",
-  "size": 18,
+  "title": "Math New Year Puzzle",
+  "size": 25,
   "grid": [
-    ".........p........",
-    ".........i........",
-    "......1ton........",
-    "...f..g..t........",
-    "kilogram..........",
-    "...o..l.c.........",
-    "...t..l.e...g.....",
-    ".....pound..r.....",
-    "......n.t...a.....",
-    ".......millimeters",
-    "........m.........",
-    "....ounce.........",
-    "........t.........",
-    "........e.........",
-    "....meter.........",
-    "........s.........",
-    "..................",
-    ".................."
+    "............m............",
+    "............u............",
+    "...right....l............",
+    "...e........t............",
+    "...m......i.i............",
+    "...a......s.p............",
+    "divisor...o.l............",
+    "...n...m..s.i............",
+    "...d...u..c.c............",
+    "...equilateral...........",
+    "...r...t..l.n............",
+    "......minuend............",
+    ".......p..s..............",
+    "...o...l.................",
+    "...b...i.................",
+    "subtrahend...............",
+    "...u...r.i...............",
+    "...s.....v..s............",
+    "...e.quotient............",
+    "....a....d..reflex.......",
+    "...scalene..a............",
+    "....u....n..i............",
+    "....t....d..g............",
+    "....e.......h............",
+    "............t............"
   ],
   "clues": {
     "across": [
       {
         "num": 2,
         "row": 3,
-        "col": 7,
-        "len": 4,
-        "answer": "1ton",
-        "clue": "a cow on the math talk board"
+        "col": 4,
+        "len": 5,
+        "answer": "right",
+        "clue": "Angle A corner formed vertically between two straight lines"
       },
       {
         "num": 4,
-        "row": 5,
+        "row": 7,
         "col": 1,
-        "len": 8,
-        "answer": "kilogram",
-        "clue": "1000 grams"
+        "len": 7,
+        "answer": "divisor",
+        "clue": "For 60/4=15, the name of math termonology for 4"
+      },
+      {
+        "num": 6,
+        "row": 10,
+        "col": 4,
+        "len": 11,
+        "answer": "equilateral",
+        "clue": "Triangle Closed triangle formed by three 6cm edges"
       },
       {
         "num": 7,
-        "row": 8,
-        "col": 6,
-        "len": 5,
-        "answer": "pound",
-        "clue": "the ginypig one the math talk board"
-      },
-      {
-        "num": 8,
-        "row": 10,
-        "col": 8,
-        "len": 11,
-        "answer": "millimeters",
-        "clue": "ten times smaller than a centimeter"
+        "row": 12,
+        "col": 7,
+        "len": 7,
+        "answer": "minuend",
+        "clue": "For 5-3=2, the name of math terminology for 5"
       },
       {
         "num": 9,
-        "row": 12,
-        "col": 5,
-        "len": 5,
-        "answer": "ounce",
-        "clue": "the mouse on the math talk board"
+        "row": 16,
+        "col": 1,
+        "len": 10,
+        "answer": "subtrahend",
+        "clue": "For 5-3=2, the name of math terminology for 3"
       },
       {
-        "num": 10,
-        "row": 15,
-        "col": 5,
-        "len": 5,
-        "answer": "meter",
-        "clue": "has a (m) and (a) is in it"
+        "num": 12,
+        "row": 19,
+        "col": 6,
+        "len": 8,
+        "answer": "quotient",
+        "clue": "For 60/4=15, the name of math termonology for 15"
+      },
+      {
+        "num": 14,
+        "row": 20,
+        "col": 13,
+        "len": 6,
+        "answer": "reflex",
+        "clue": "Angle Two straight lines intersect to form a 240 degree angle"
+      },
+      {
+        "num": 15,
+        "row": 21,
+        "col": 4,
+        "len": 7,
+        "answer": "scalene",
+        "clue": "Triangle A closed triangle formed by a side of 3cm, a side of 4cm, and a side for 5cm"
       }
     ],
     "down": [
       {
         "num": 1,
         "row": 1,
-        "col": 10,
-        "len": 4,
-        "answer": "pint",
-        "clue": "two cups"
+        "col": 13,
+        "len": 12,
+        "answer": "multiplicand",
+        "clue": "For 10*3=30, the name of math terminology for 10"
       },
       {
         "num": 2,
         "row": 3,
-        "col": 7,
-        "len": 7,
-        "answer": "1gallon",
-        "clue": "4 quarts"
+        "col": 4,
+        "len": 9,
+        "answer": "remainder",
+        "clue": "For 60/7=8......4, the name of math terminology for 4"
       },
       {
         "num": 3,
-        "row": 4,
-        "col": 4,
-        "len": 4,
-        "answer": "foot",
-        "clue": "12 inches long"
+        "row": 5,
+        "col": 11,
+        "len": 9,
+        "answer": "isosceles",
+        "clue": "Triangle  A closed triangle formed by a two edge of 6cm and a side of 8cm"
       },
       {
         "num": 5,
-        "row": 6,
-        "col": 9,
-        "len": 11,
-        "answer": "centimeters",
-        "clue": "the word meters is in it"
+        "row": 8,
+        "col": 8,
+        "len": 10,
+        "answer": "multiplier",
+        "clue": "For 10*3=30, the name of math termonology for 3"
       },
       {
-        "num": 6,
-        "row": 7,
+        "num": 8,
+        "row": 14,
+        "col": 4,
+        "len": 6,
+        "answer": "obtuse",
+        "clue": "Angle Two straight lines intersect to form a 120 degree angle"
+      },
+      {
+        "num": 10,
+        "row": 16,
+        "col": 10,
+        "len": 8,
+        "answer": "dividend",
+        "clue": "For 60/4=15, the name of math terminology for 60"
+      },
+      {
+        "num": 11,
+        "row": 18,
         "col": 13,
-        "len": 4,
-        "answer": "gram",
-        "clue": "the bug on the math talk board"
+        "len": 8,
+        "answer": "straight",
+        "clue": "Angle Two straight lines intersect to form a 180 degree angle"
+      },
+      {
+        "num": 13,
+        "row": 20,
+        "col": 5,
+        "len": 5,
+        "answer": "acute",
+        "clue": "Angle Two straight lines intersect to form a 60 degree angle"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math-metrick",
-  "slug": "math-metrick",
-  "fetched_at": "2026-07-14T19:21:40.155182+00:00",
-  "date": "2026-11-29"
+  "source_url": "https://crosswordlabs.com/view/math-new-year-puzzle3",
+  "slug": "math-new-year-puzzle3",
+  "fetched_at": "2026-07-14T19:11:07.889339+00:00",
+  "date": "2026-11-30"
 }
