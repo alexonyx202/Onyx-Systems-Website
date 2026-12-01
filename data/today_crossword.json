@@ -1,170 +1,168 @@
 {
   "title": "Math New Year Puzzle",
-  "size": 25,
+  "size": 23,
   "grid": [
-    "............m............",
-    "............u............",
-    "...right....l............",
-    "...e........t............",
-    "...m......i.i............",
-    "...a......s.p............",
-    "divisor...o.l............",
-    "...n...m..s.i............",
-    "...d...u..c.c............",
-    "...equilateral...........",
-    "...r...t..l.n............",
-    "......minuend............",
-    ".......p..s..............",
-    "...o...l.................",
-    "...b...i.................",
-    "subtrahend...............",
-    "...u...r.i...............",
-    "...s.....v..s............",
-    "...e.quotient............",
-    "....a....d..reflex.......",
-    "...scalene..a............",
-    "....u....n..i............",
-    "....t....d..g............",
-    "....e.......h............",
-    "............t............"
+    ".....................r.",
+    ".....................i.",
+    ".....................g.",
+    "..................d..h.",
+    "..............straight.",
+    "................e.v....",
+    "................f.i....",
+    "................l.d....",
+    ".....r..m..isosceles...",
+    ".....e..u...u...x.n....",
+    ".....m..l...b.....d....",
+    ".....acute..t..........",
+    ".....i..i...r..........",
+    "scalene.p...a..minuend.",
+    ".....d..l...h..u.......",
+    ".....equilateral.......",
+    ".....r..c...n..t.......",
+    "........a...divisor....",
+    "..quotient.....p.b.....",
+    "........d......l.t.....",
+    "...............i.u.....",
+    "...............e.s.....",
+    "...............r.e....."
   ],
   "clues": {
     "across": [
       {
-        "num": 2,
-        "row": 3,
-        "col": 4,
-        "len": 5,
-        "answer": "right",
-        "clue": "Angle A corner formed vertically between two straight lines"
-      },
-      {
-        "num": 4,
-        "row": 7,
-        "col": 1,
-        "len": 7,
-        "answer": "divisor",
-        "clue": "For 60/4=15, the name of math termonology for 4"
-      },
-      {
-        "num": 6,
-        "row": 10,
-        "col": 4,
-        "len": 11,
-        "answer": "equilateral",
-        "clue": "Triangle Closed triangle formed by three 6cm edges"
+        "num": 3,
+        "row": 5,
+        "col": 15,
+        "len": 8,
+        "answer": "straight",
+        "clue": "Angle Two straight lines intersect to form a 180 degree angle"
       },
       {
         "num": 7,
+        "row": 9,
+        "col": 12,
+        "len": 9,
+        "answer": "isosceles",
+        "clue": "Triangle  A closed triangle formed by a two edge of 6cm and a side of 8cm"
+      },
+      {
+        "num": 9,
         "row": 12,
-        "col": 7,
+        "col": 6,
+        "len": 5,
+        "answer": "acute",
+        "clue": "Angle Two straight lines intersect to form a 60 degree angle"
+      },
+      {
+        "num": 10,
+        "row": 14,
+        "col": 1,
+        "len": 7,
+        "answer": "scalene",
+        "clue": "Triangle A closed triangle formed by a side of 3cm, a side of 4cm, and a side for 5cm"
+      },
+      {
+        "num": 11,
+        "row": 14,
+        "col": 16,
         "len": 7,
         "answer": "minuend",
         "clue": "For 5-3=2, the name of math terminology for 5"
       },
       {
-        "num": 9,
-        "row": 16,
-        "col": 1,
-        "len": 10,
-        "answer": "subtrahend",
-        "clue": "For 5-3=2, the name of math terminology for 3"
-      },
-      {
         "num": 12,
-        "row": 19,
+        "row": 16,
         "col": 6,
-        "len": 8,
-        "answer": "quotient",
-        "clue": "For 60/4=15, the name of math termonology for 15"
+        "len": 11,
+        "answer": "equilateral",
+        "clue": "Triangle Closed triangle formed by three 6cm edges"
       },
       {
-        "num": 14,
-        "row": 20,
+        "num": 13,
+        "row": 18,
         "col": 13,
-        "len": 6,
-        "answer": "reflex",
-        "clue": "Angle Two straight lines intersect to form a 240 degree angle"
+        "len": 7,
+        "answer": "divisor",
+        "clue": "For 60/4=15, the name of math termonology for 4"
       },
       {
         "num": 15,
-        "row": 21,
-        "col": 4,
-        "len": 7,
-        "answer": "scalene",
-        "clue": "Triangle A closed triangle formed by a side of 3cm, a side of 4cm, and a side for 5cm"
+        "row": 19,
+        "col": 3,
+        "len": 8,
+        "answer": "quotient",
+        "clue": "For 60/4=15, the name of math termonology for 15"
       }
     ],
     "down": [
       {
         "num": 1,
         "row": 1,
-        "col": 13,
-        "len": 12,
-        "answer": "multiplicand",
-        "clue": "For 10*3=30, the name of math terminology for 10"
+        "col": 22,
+        "len": 5,
+        "answer": "right",
+        "clue": "Angle A corner formed vertically between two straight lines"
       },
       {
         "num": 2,
-        "row": 3,
-        "col": 4,
-        "len": 9,
-        "answer": "remainder",
-        "clue": "For 60/7=8......4, the name of math terminology for 4"
-      },
-      {
-        "num": 3,
-        "row": 5,
-        "col": 11,
-        "len": 9,
-        "answer": "isosceles",
-        "clue": "Triangle  A closed triangle formed by a two edge of 6cm and a side of 8cm"
-      },
-      {
-        "num": 5,
-        "row": 8,
-        "col": 8,
-        "len": 10,
-        "answer": "multiplier",
-        "clue": "For 10*3=30, the name of math termonology for 3"
-      },
-      {
-        "num": 8,
-        "row": 14,
-        "col": 4,
-        "len": 6,
-        "answer": "obtuse",
-        "clue": "Angle Two straight lines intersect to form a 120 degree angle"
-      },
-      {
-        "num": 10,
-        "row": 16,
-        "col": 10,
+        "row": 4,
+        "col": 19,
         "len": 8,
         "answer": "dividend",
         "clue": "For 60/4=15, the name of math terminology for 60"
       },
       {
-        "num": 11,
-        "row": 18,
-        "col": 13,
-        "len": 8,
-        "answer": "straight",
-        "clue": "Angle Two straight lines intersect to form a 180 degree angle"
+        "num": 4,
+        "row": 5,
+        "col": 17,
+        "len": 6,
+        "answer": "reflex",
+        "clue": "Angle Two straight lines intersect to form a 240 degree angle"
       },
       {
-        "num": 13,
-        "row": 20,
-        "col": 5,
-        "len": 5,
-        "answer": "acute",
-        "clue": "Angle Two straight lines intersect to form a 60 degree angle"
+        "num": 5,
+        "row": 9,
+        "col": 6,
+        "len": 9,
+        "answer": "remainder",
+        "clue": "For 60/7=8......4, the name of math terminology for 4"
+      },
+      {
+        "num": 6,
+        "row": 9,
+        "col": 9,
+        "len": 12,
+        "answer": "multiplicand",
+        "clue": "For 10*3=30, the name of math terminology for 10"
+      },
+      {
+        "num": 8,
+        "row": 9,
+        "col": 13,
+        "len": 10,
+        "answer": "subtrahend",
+        "clue": "For 5-3=2, the name of math terminology for 3"
+      },
+      {
+        "num": 11,
+        "row": 14,
+        "col": 16,
+        "len": 10,
+        "answer": "multiplier",
+        "clue": "For 10*3=30, the name of math termonology for 3"
+      },
+      {
+        "num": 14,
+        "row": 18,
+        "col": 18,
+        "len": 6,
+        "answer": "obtuse",
+        "clue": "Angle Two straight lines intersect to form a 120 degree angle"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math-new-year-puzzle3",
-  "slug": "math-new-year-puzzle3",
-  "fetched_at": "2026-07-14T19:11:07.889339+00:00",
-  "date": "2026-11-30"
+  "source_url": "https://crosswordlabs.com/view/math-new-year-puzzle4",
+  "slug": "math-new-year-puzzle4",
+  "fetched_at": "2026-07-14T19:11:08.467926+00:00",
+  "date": "2026-12-01"
 }
