@@ -28,6 +28,20 @@
   ],
   "news": [
     {
+      "id": "onyx-2026-12-01-daily-brief-auto",
+      "type": "newsletter",
+      "date": "2026-12-01",
+      "title": "Microsoft November Patch Tuesday fixes critical flaws \u2014 Firefox 161 adds Fire button and per-site VPN",
+      "tag": "Daily Brief",
+      "excerpt": "Microsoft's November 10 Patch Tuesday (KB5132061) delivers security fixes for Windows 11 24H2/25H2/26H2, plus Cloud Rebuild recovery and Hotpatch updates. Firefox 161 released November 24 adds a Fire button to wipe browsing data fast, per-site VPN controls, and credit card CVV autofill. Source: CISecurity advisory Nov 10, Mozilla Firefox 161 release notes Nov 24.",
+      "tags": [
+        "#DailyBrief",
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ]
+    },
+    {
       "id": "onyx-2026-11-30-daily-brief-auto",
       "type": "newsletter",
       "date": "2026-11-30",
@@ -93,26 +107,41 @@
       "image": "assets/img/news/2026-11-27-composite.jpg",
       "comic": "assets/img/news/2026-11-27-comic-square.jpg",
       "read_more": "#contact"
-    },
+    }
+  ],
+  "posts": [
     {
-      "id": "onyx-2026-11-26-daily-brief-auto",
-      "type": "newsletter",
-      "date": "2026-11-26",
-      "title": "Outlook Zero-Day: Opening a Malicious Attachment Steals Your Login Hash",
-      "tag": "Daily Brief",
-      "excerpt": "A Microsoft Outlook zero-day (CVE-2026-124194) is being actively exploited. Opening a specially crafted email attachment \u2014 no links to click, just opening the file \u2014 causes Outlook to silently connect to an attacker's server and leak your Windows login hash. The attacker can then...",
+      "id": "onyx-2026-12-01-post-5",
+      "type": "news",
+      "date": "2026-12-01",
+      "title": "Bitwarden 2026 redesign adds quick-copy, Keeper import, passkey unlock, and vault health reports \u2014 free at bitwarden.com",
+      "tag": "Tech Note",
+      "summary": "Create a free Bitwarden account at bitwarden.com. New in 2026: redesigned interface (opt-in beta in browser extension and desktop apps), quick-copy buttons for credentials and credit cards, direct import from Keeper without export files, passkey vault unlock (no master password needed), and vault health reports in the browser extension showing weak/reused passwords.",
+      "truth": "Password reuse is how people get hacked. Bitwarden makes unique passwords effortless. I've seen it stop account takeovers cold.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
         "#ComputerRepair",
-        "#DailyBrief"
-      ],
-      "image": "assets/img/news/2026-11-26-composite.jpg",
-      "comic": "assets/img/news/2026-11-26-comic-square.jpg",
-      "read_more": "#contact"
-    }
-  ],
-  "posts": [
+        "#Bitwarden",
+        "#PasswordManager"
+      ]
+    },
+    {
+      "id": "onyx-2026-12-01-post-4",
+      "type": "news",
+      "date": "2026-12-01",
+      "title": "Clearwave Fiber now serves 4000 Lake City homes and businesses \u2014 check your address at clearwavefiber.com",
+      "tag": "Tech Note",
+      "summary": "Visit clearwavefiber.com and use the address search tool to see if fiber internet is available at your Lake City location. Clearwave acquired Ting's fiber networks in November 2026, expanding their footprint to 20 states and bringing 100% fiber to more North Florida neighborhoods.",
+      "truth": "Fiber is the only internet that doesn't slow down when the neighborhood gets home. Cable and DSL share bandwidth \u2014 fiber doesn't.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#ClearwaveFiber",
+        "#FiberInternet"
+      ]
+    },
     {
       "id": "onyx-2026-11-30-post-5",
       "type": "news",
@@ -162,31 +191,35 @@
       ]
     },
     {
-      "id": "onyx-2026-11-29-post-1",
-      "type": "news",
-      "date": "2026-11-29",
-      "title": "Chrome 157 patches 83 security holes including an active zero-day \u2014 update at chrome://settings/help",
-      "tag": "Tech Note",
-      "summary": "Open Chrome, click the three dots (top-right) \u2192 Help \u2192 About Google Chrome. Chrome will check and install the update automatically. Relaunch when prompted.",
-      "truth": "Most people don't realize Chrome updates in the background but you have to restart the browser for the fix to take effect. I see this all the time \u2014 customers think they're protected but the update is just sitting there waiting for a relaunch.",
+      "id": "onyx-2026-12-01-post-3",
+      "type": "tip",
+      "date": "2026-12-01",
+      "title": "Firefox 161 adds Fire button to wipe history fast, per-site VPN, and credit card CVV autofill \u2014 free at firefox.com",
+      "tag": "Tech Tip",
+      "summary": "Update Firefox to 161 at firefox.com or via Settings > Help > About Firefox. New features: Fire button in toolbar clears browsing data in one click (keeps pinned tabs), VPN now works per-site so you choose which sites use it, and Firefox can autofill credit card security codes (CVV/CVC) for faster checkout.",
+      "truth": "Firefox is the only major browser that puts your privacy first by default. I switch customers to it when Chrome's tracking gets creepy.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
-        "#ComputerRepair"
+        "#ComputerRepair",
+        "#Firefox",
+        "#Privacy"
       ]
     },
     {
-      "id": "onyx-2026-11-28-post-4",
-      "type": "news",
-      "date": "2026-11-28",
-      "title": "Windows Quick Assist Gives Free Remote Help \u2014 No Third-Party Tool Needed",
-      "tag": "Tech Note",
-      "summary": "Windows Quick Assist (built into Windows 10 and 11) lets someone you trust see your screen and help fix problems. Open Start, search Quick Assist, click \"Help someone\" and share the code. Free, no install",
-      "truth": "I've seen people pay $100+ for \"remote support\" scams when Windows has had this built in since 2016. The scammer asks you to install TeamViewer or AnyDesk \u2014 Quick Assist needs zero downloads.",
+      "id": "onyx-2026-12-01-post-2",
+      "type": "tip",
+      "date": "2026-12-01",
+      "title": "Microsoft PowerToys 0.102 adds Mouse Button Lock and CursorHide free tools for Windows \u2014 download at github.com/microsoft/PowerToys",
+      "tag": "Tech Tip",
+      "summary": "Install Microsoft PowerToys from the Microsoft Store or github.com/microsoft/PowerToys. New in 0.102: Mouse Button Lock lets you drag without holding the button, CursorHide hides the pointer while typing, and Command Palette gets a quick-access shelf. All free, open-source, and safe from Microsoft.",
+      "truth": "I install PowerToys on every customer machine that comes through the shop. The FancyZones window manager alone saves people hours of dragging windows around.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
-        "#ComputerRepair"
+        "#ComputerRepair",
+        "#PowerToys",
+        "#Windows"
       ]
     },
     {
@@ -232,42 +265,9 @@
         "#LakeCityFL",
         "#ComputerRepair"
       ]
-    },
-    {
-      "id": "onyx-2026-11-27-post-2",
-      "type": "tip",
-      "date": "2026-11-27",
-      "title": "Firefox 160 address bar now shows Paste and Search when you paste a search term \u2014 free update at firefox.com",
-      "tag": "Tech Tip",
-      "summary": "Update Firefox to 160 via Menu > Help > About Firefox. Copy any text, click the address bar, and paste \u2014 Firefox now offers \"Paste and Search\" instead of \"Paste and Go\" when it detects a search term rather than a URL.",
-      "truth": "This is one of those small quality-of-life changes that makes you wonder how you lived without it. Stop copying, clicking search engine, pasting \u2014 just paste and search.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#Firefox",
-        "#Browser",
-        "#Backup",
-        "#Windows11",
-        "#Video"
-      ]
-    },
-    {
-      "id": "onyx-2026-11-26-post-5",
-      "type": "tip",
-      "date": "2026-11-26",
-      "title": "Ventoy puts every ISO on one USB \u2014 free multi-boot tool at ventoy.net beats reformatting every time",
-      "tag": "Tech Note",
-      "summary": "Download Ventoy at ventoy.net, run it on your USB drive, then drag and drop ISO files \u2014 no reformatting needed.",
-      "truth": "I used to carry a bag of USB drives for every Windows version and Linux distro \u2014 now one Ventoy drive does it all.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ]
     }
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "word": {
     "word": "Firmware",
     "pos": "noun",
