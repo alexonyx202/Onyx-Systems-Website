@@ -12,7 +12,7 @@
    is fine (SWR self-heals assets), but bump it when you want a clean slate of
    cached images. Keep it in sync with <meta name="onyx-build"> in the pages. */
 
-var CACHE = 'onyx-v20261201';
+var CACHE = 'onyx-v20261202';
 
 self.addEventListener('install', function (e) {
   // Pre-cache the entry page so the site works offline after the first visit.

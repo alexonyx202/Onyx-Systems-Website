@@ -1,168 +1,215 @@
 {
-  "title": "Math New Year Puzzle",
-  "size": 23,
+  "title": "Math og Niks Konfirmation 2018",
+  "size": 22,
   "grid": [
-    ".....................r.",
-    ".....................i.",
-    ".....................g.",
-    "..................d..h.",
-    "..............straight.",
-    "................e.v....",
-    "................f.i....",
-    "................l.d....",
-    ".....r..m..isosceles...",
-    ".....e..u...u...x.n....",
-    ".....m..l...b.....d....",
-    ".....acute..t..........",
-    ".....i..i...r..........",
-    "scalene.p...a..minuend.",
-    ".....d..l...h..u.......",
-    ".....equilateral.......",
-    ".....r..c...n..t.......",
-    "........a...divisor....",
-    "..quotient.....p.b.....",
-    "........d......l.t.....",
-    "...............i.u.....",
-    "...............e.s.....",
-    "...............r.e....."
+    "............syv.......",
+    "............h.........",
+    "......a...chips.......",
+    "......a.......\u00f8.......",
+    "...f..g.....t.n..v....",
+    "..sommer....o.d..i....",
+    "...d.a....barcelona...",
+    "...b.j......t.r..g....",
+    "...o..susanne.v..u....",
+    ".h.l......i.l.a..mette",
+    "muldbjergskolen..m.a..",
+    ".n..l.....e.i.g.hi.c..",
+    ".d..\u00e5.......n......o..",
+    "......frankrig........",
+    "......r...............",
+    "......e...............",
+    "......d...............",
+    ".....fanta............",
+    "......g...............",
+    "......................",
+    "......................",
+    "......................"
   ],
   "clues": {
     "across": [
       {
+        "num": 1,
+        "row": 1,
+        "col": 13,
+        "len": 3,
+        "answer": "syv",
+        "clue": "Hvor mange \u00e5r gik Math og Nik i skole sammen inden 7 klasse?"
+      },
+      {
         "num": 3,
-        "row": 5,
-        "col": 15,
-        "len": 8,
-        "answer": "straight",
-        "clue": "Angle Two straight lines intersect to form a 180 degree angle"
-      },
-      {
-        "num": 7,
-        "row": 9,
-        "col": 12,
-        "len": 9,
-        "answer": "isosceles",
-        "clue": "Triangle  A closed triangle formed by a two edge of 6cm and a side of 8cm"
-      },
-      {
-        "num": 9,
-        "row": 12,
-        "col": 6,
+        "row": 3,
+        "col": 11,
         "len": 5,
-        "answer": "acute",
-        "clue": "Angle Two straight lines intersect to form a 60 degree angle"
+        "answer": "chips",
+        "clue": "Hvad er Mathias ynglings fredags/l\u00f8rdags guf?"
+      },
+      {
+        "num": 8,
+        "row": 6,
+        "col": 3,
+        "len": 6,
+        "answer": "sommer",
+        "clue": "Hvilken \u00e5rstid elsker Mathias?"
       },
       {
         "num": 10,
-        "row": 14,
-        "col": 1,
-        "len": 7,
-        "answer": "scalene",
-        "clue": "Triangle A closed triangle formed by a side of 3cm, a side of 4cm, and a side for 5cm"
+        "row": 7,
+        "col": 11,
+        "len": 9,
+        "answer": "barcelona",
+        "clue": "Hvilken fodbold klub er Nikolais ynglings?"
       },
       {
         "num": 11,
+        "row": 9,
+        "col": 7,
+        "len": 7,
+        "answer": "susanne",
+        "clue": "Hvad hed Math og Niks b\u00f8rnehave p\u00e6dagog?"
+      },
+      {
+        "num": 14,
+        "row": 10,
+        "col": 18,
+        "len": 5,
+        "answer": "mette",
+        "clue": "Hvad hed den unge pige der passede Math og Nik som lille?"
+      },
+      {
+        "num": 16,
+        "row": 11,
+        "col": 1,
+        "len": 15,
+        "answer": "muldbjergskolen",
+        "clue": "Hvilken skole g\u00e5r Math og Nik p\u00e5?"
+      },
+      {
+        "num": 18,
+        "row": 12,
+        "col": 17,
+        "len": 2,
+        "answer": "hi",
+        "clue": "Hvor spiller Nikolai Fodbold?"
+      },
+      {
+        "num": 19,
         "row": 14,
-        "col": 16,
-        "len": 7,
-        "answer": "minuend",
-        "clue": "For 5-3=2, the name of math terminology for 5"
-      },
-      {
-        "num": 12,
-        "row": 16,
-        "col": 6,
-        "len": 11,
-        "answer": "equilateral",
-        "clue": "Triangle Closed triangle formed by three 6cm edges"
-      },
-      {
-        "num": 13,
-        "row": 18,
-        "col": 13,
-        "len": 7,
-        "answer": "divisor",
-        "clue": "For 60/4=15, the name of math termonology for 4"
-      },
-      {
-        "num": 15,
-        "row": 19,
-        "col": 3,
+        "col": 7,
         "len": 8,
-        "answer": "quotient",
-        "clue": "For 60/4=15, the name of math termonology for 15"
+        "answer": "frankrig",
+        "clue": "Hvad skal Mathias cykle til i 2019?"
+      },
+      {
+        "num": 20,
+        "row": 18,
+        "col": 6,
+        "len": 5,
+        "answer": "fanta",
+        "clue": "Hvilken cola er Mathias ynglings?"
       }
     ],
     "down": [
       {
         "num": 1,
         "row": 1,
-        "col": 22,
-        "len": 5,
-        "answer": "right",
-        "clue": "Angle A corner formed vertically between two straight lines"
+        "col": 13,
+        "len": 3,
+        "answer": "shi",
+        "clue": "Hvor spiller Nikolai H\u00e5ndbold?"
       },
       {
         "num": 2,
-        "row": 4,
-        "col": 19,
-        "len": 8,
-        "answer": "dividend",
-        "clue": "For 60/4=15, the name of math terminology for 60"
+        "row": 3,
+        "col": 7,
+        "len": 4,
+        "answer": "aage",
+        "clue": "Hvad hed b\u00f8rnehaven Math og Nik gik p\u00e5?"
       },
       {
         "num": 4,
-        "row": 5,
-        "col": 17,
-        "len": 6,
-        "answer": "reflex",
-        "clue": "Angle Two straight lines intersect to form a 240 degree angle"
+        "row": 3,
+        "col": 15,
+        "len": 10,
+        "answer": "s\u00f8ndervang",
+        "clue": "Hvilken gade er Math og Nik vokset op p\u00e5?"
       },
       {
         "num": 5,
-        "row": 9,
-        "col": 6,
-        "len": 9,
-        "answer": "remainder",
-        "clue": "For 60/7=8......4, the name of math terminology for 4"
+        "row": 5,
+        "col": 4,
+        "len": 7,
+        "answer": "fodbold",
+        "clue": "Hvilken sport gik Math og Nik til som helt lille?"
       },
       {
         "num": 6,
-        "row": 9,
-        "col": 9,
-        "len": 12,
-        "answer": "multiplicand",
-        "clue": "For 10*3=30, the name of math terminology for 10"
-      },
-      {
-        "num": 8,
-        "row": 9,
+        "row": 5,
         "col": 13,
         "len": 10,
-        "answer": "subtrahend",
-        "clue": "For 5-3=2, the name of math terminology for 3"
+        "answer": "tortellini",
+        "clue": "Hvad er Nikolais ynglings pasta ret?"
       },
       {
-        "num": 11,
-        "row": 14,
-        "col": 16,
-        "len": 10,
-        "answer": "multiplier",
-        "clue": "For 10*3=30, the name of math termonology for 3"
-      },
-      {
-        "num": 14,
-        "row": 18,
+        "num": 7,
+        "row": 5,
         "col": 18,
+        "len": 8,
+        "answer": "vingummi",
+        "clue": "Hvad er Nikolais ynglingslik?"
+      },
+      {
+        "num": 9,
+        "row": 6,
+        "col": 6,
+        "len": 3,
+        "answer": "maj",
+        "clue": "Hvilken m\u00e5ned har Math og Nik f\u00f8dselsdag?"
+      },
+      {
+        "num": 12,
+        "row": 9,
+        "col": 11,
+        "len": 4,
+        "answer": "nike",
+        "clue": "Hvad er Nikolais ynglings sports m\u00e6rke?"
+      },
+      {
+        "num": 13,
+        "row": 10,
+        "col": 2,
+        "len": 4,
+        "answer": "hund",
+        "clue": "Hvilket dyr er Mathias ynglings?"
+      },
+      {
+        "num": 15,
+        "row": 10,
+        "col": 20,
+        "len": 4,
+        "answer": "taco",
+        "clue": "Hvad er Mathias ynglings ret?"
+      },
+      {
+        "num": 17,
+        "row": 11,
+        "col": 5,
+        "len": 3,
+        "answer": "bl\u00e5",
+        "clue": "Hvad er Mathias ynglings farve?"
+      },
+      {
+        "num": 19,
+        "row": 14,
+        "col": 7,
         "len": 6,
-        "answer": "obtuse",
-        "clue": "Angle Two straight lines intersect to form a 120 degree angle"
+        "answer": "fredag",
+        "clue": "Hvad er Nikolais ynglings dag p\u00e5 ugen?"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math-new-year-puzzle4",
-  "slug": "math-new-year-puzzle4",
-  "fetched_at": "2026-07-14T19:11:08.467926+00:00",
-  "date": "2026-12-01"
+  "source_url": "https://crosswordlabs.com/view/math-og-niks-konfirmation-2018",
+  "slug": "math-og-niks-konfirmation-2018",
+  "fetched_at": "2026-07-14T19:10:07.719133+00:00",
+  "date": "2026-12-02"
 }
