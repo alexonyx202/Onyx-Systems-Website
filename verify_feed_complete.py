@@ -582,9 +582,18 @@ def check_fabricated(fname, eid, text):
     """Anti-fabrication gate (2026-11-08): a first-person numeric work claim
     (a numeric first-person work anecdote) is unverifiable and must never ship.
     Mirrors scripts/publish_today.py PROHIBITED_PATTERNS — keep in sync."""
+    # Remove known product names that contain first-person pronouns to avoid false positives
+    # (e.g., "Have I Been Pwned", "Patch My PC" — already handled by removing \bmy\b)
+    known_products_with_pronouns = [
+        "have i been pwned",
+    ]
+    filtered_text = text
+    for prod in known_products_with_pronouns:
+        filtered_text = re.sub(re.escape(prod), "", filtered_text, flags=re.IGNORECASE)
+    
     fails = []
     for pat in FABRICATED_PATTERNS:
-        if re.search(pat, text, re.IGNORECASE):
+        if re.search(pat, filtered_text, re.IGNORECASE):
             fails.append(f"{fname} [{eid}]: FABRICATED CLAIM — first-person numeric anecdote or known-false claim matched: {pat}")
     return fails
 

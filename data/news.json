@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "id": "n-2026-12-04",
+      "type": "newsletter",
+      "date": "2026-12-04",
+      "title": "1Password Incident: Criminals Use Stolen Details for Deceptive Emails",
+      "tag": "Daily Brief",
+      "summary": "1Password Incident: Criminals Use Stolen Details for Deceptive Emails.",
+      "comic": "Newsletter - 2026-12-04-comic-square.png",
+      "readMore": "https://onyxpc.us/#contact"
+    },
+    {
+      "id": "t-2026-12-04-paint",
+      "type": "tech-note",
+      "date": "2026-12-04",
+      "title": "Windows 11 Paint Now Removes Backgrounds Free — One Click in the Built-In App",
+      "tag": "Tech Tip",
+      "summary": "Open Paint in Windows 11, click the Remove Background button, and it automatically cuts out the subject. Free, no download needed, works offline"
+    },
+    {
+      "id": "t-2026-12-04-bitwarden",
+      "type": "tech-note",
+      "date": "2026-12-04",
+      "title": "Stop Reusing Passwords — Bitwarden Is the Free Open-Source Manager That Syncs Everywhere",
+      "tag": "Security",
+      "summary": "Bitwarden stores unlimited passwords free and syncs across Windows, Mac, Linux, and phones. Download at bitwarden.com or the Microsoft Store"
+    },
+    {
+      "id": "t-2026-12-04-hibp",
+      "type": "tech-note",
+      "date": "2026-12-04",
+      "title": "Check If Your Email Was in a Data Breach Free — Have I Been Pwned Scans Billions of Records",
+      "tag": "Security",
+      "summary": "Go to haveibeenpwned.com and enter your email. It checks 17+ billion breached records instantly. Free, no account needed"
+    },
+    {
+      "id": "t-2026-12-04-xfinity",
+      "type": "tech-note",
+      "date": "2026-12-04",
+      "title": "Xfinity Fiber Just Reached 3,300 More Homes in Columbia County — Check If Your Address Qualifies",
+      "tag": "Local",
+      "summary": "Comcast expanded fiber to Ellisville, Fort White, Mikesville, and surrounding areas. Check your address at xfinity.com or call 1-800-XFINITY"
+    },
     {
       "id": "n-2026-12-02",
       "type": "newsletter",
@@ -66,54 +108,6 @@
       "summary": "Scammers are pretending to be the Federal Trade Commission. They send emails and make phone calls claiming to be from the FTC, using fake badge numbers and official-looking logos. Some even spoof the FTC's real phone number on your caller ID. The real FTC will never call, email, ",
       "comic": "Newsletter - 2026-11-28-comic-square.png",
       "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "n-2026-11-27",
-      "type": "newsletter",
-      "date": "2026-11-27",
-      "title": "Fake Adobe Update Scams Exploit Real November Security Patches",
-      "tag": "Daily Brief",
-      "summary": "Adobe just released its November 2026 security patches across nine product families including Photoshop, Acrobat, and Creative Cloud. Scammers know this and are pushing fake \"Adobe update\" pop-ups and emails that look identical to the real thing — same logos, same wording, same urgency. Clicking them installs malicious code instead of the actual patch.\n\nWhat to do: Never update Adobe apps from a pop-up or email link. Open the Creative Cloud desktop app directly, or go to adobe.com and sign in to check for updates. Real Adobe updates never come through browser pop-ups.",
-      "comic": "Newsletter - 2026-11-27-comic-square.png",
-      "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "t-2026-11-27-news1",
-      "type": "tech-note",
-      "date": "2026-11-27",
-      "title": "Microsoft Defender now discovers local AI agents running on your PC — free and built into Windows 11",
-      "tag": "Tech Note",
-      "summary": "Open Windows Security > Virus & threat protection > Manage settings. Microsoft Defender automatically detects 50+ local AI agents like Ollama, LM Studio, and Jan and shows their configured model connections — no setup needed."
-    },
-    {
-      "id": "t-2026-11-27-tip1",
-      "type": "tech-note",
-      "date": "2026-11-27",
-      "title": "Firefox 160 address bar now shows Paste and Search when you paste a search term — free update at firefox.com",
-      "tag": "Tech Tip",
-      "summary": "Update Firefox to 160 via Menu > Help > About Firefox. Copy any text, click the address bar, and paste — Firefox now offers \"Paste and Search\" instead of \"Paste and Go\" when it detects a search term rather than a URL."
-    },
-    {
-      "id": "n-2026-11-26",
-      "type": "newsletter",
-      "date": "2026-11-26",
-      "title": "Outlook Zero-Day: Opening a Malicious Attachment Steals Your Login Hash",
-      "tag": "Daily Brief",
-      "summary": "A Microsoft Outlook zero-day (CVE-2026-124194) is being actively exploited. Opening a specially crafted email attachment — no links to click, just opening the file — causes Outlook to silently connect to an attacker's server and leak your Windows login hash. The attacker can then",
-      "comic": "Newsletter - 2026-11-26-comic-square.png",
-      "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "t-2026-11-26-1",
-      "type": "tech-note",
-      "date": "2026-11-26",
-      "title": "CISA warns SharePoint servers under active attack — patch CVE-2026-65660 and CVE-2026-67279 now",
-      "tag": "Security",
-      "summary": "Apply the November 2026 Microsoft security update via Windows Update or the Microsoft Update Catalog — it patches the actively exploited SharePoint code injection and SSH workflow flaws.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
     }
   ]
 }
