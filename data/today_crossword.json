@@ -1,247 +1,203 @@
 {
-  "title": "Math R1",
-  "size": 30,
+  "title": "Math Review",
+  "size": 26,
   "grid": [
-    "...................d..........",
-    "...................i..........",
-    "...................v..........",
-    "...................i..........",
-    "...................s..........",
-    "..........quart....i..........",
-    ".............a.c...o..........",
-    "............addition..........",
-    ".............i.r..............",
-    ".............u.c..............",
-    ".............square...........",
-    ".........g.c...m..............",
-    ".........r.e...f..............",
-    ".........a.n...e..............",
-    ".........math..r..............",
-    "...........i...e..............",
-    "...........m...n..............",
-    "...........e.g.c..k...........",
-    ".........o.trapezoid..........",
-    ".......ounce.l....l...........",
-    ".....p...e.r.l...ton..........",
-    ".....y......pound.g...........",
-    ".....r.......n...area.........",
-    ".....algebra......a...........",
-    ".....m.....x..decimal.........",
-    "coordinate.i.....n...a........",
-    ".....d.....subtraction........",
-    ".................h...g........",
-    ".....................l........",
-    ".....................e........"
+    ".multiplication...........",
+    ".........o................",
+    ".........m.prealgebra.a...",
+    ".........m..........d.l...",
+    "........sum.....a...d.g...",
+    ".........n......s...i.e...",
+    "......median....s...t.b...",
+    ".........t......o...i.r...",
+    ".........i....reciprocal..",
+    ".........v......i...n.t...",
+    ".......e.e......a.....i...",
+    ".......x.p......t..m..l...",
+    ".......parenthesis.e..e...",
+    ".......o.o......v..a..s...",
+    ".......n.p..difference....",
+    ".......e.e......p.........",
+    "equation.r...expression...",
+    ".......t.t..z...o.........",
+    ".........y..e...p.........",
+    "............range.........",
+    "............o...r.........",
+    "....inverseoperation......",
+    "............a...y.........",
+    "............i..s..........",
+    "...........product........",
+    "...............m.........."
   ],
   "clues": {
     "across": [
       {
-        "num": 2,
-        "row": 6,
-        "col": 11,
-        "len": 5,
-        "answer": "quart",
-        "clue": "quart"
+        "num": 1,
+        "row": 1,
+        "col": 2,
+        "len": 14,
+        "answer": "multiplication",
+        "clue": "the opposite of division"
       },
       {
-        "num": 5,
-        "row": 8,
-        "col": 13,
-        "len": 8,
-        "answer": "addition",
-        "clue": "addition"
+        "num": 3,
+        "row": 3,
+        "col": 12,
+        "len": 10,
+        "answer": "prealgebra",
+        "clue": "the name of the course of math you're currently studying"
       },
       {
         "num": 6,
-        "row": 11,
-        "col": 14,
+        "row": 5,
+        "col": 9,
+        "len": 3,
+        "answer": "sum",
+        "clue": "the answer to an addition problem"
+      },
+      {
+        "num": 8,
+        "row": 7,
+        "col": 7,
         "len": 6,
-        "answer": "square",
-        "clue": "square"
+        "answer": "median",
+        "clue": "the middle number in an ordered set of data"
       },
       {
         "num": 9,
-        "row": 15,
-        "col": 10,
-        "len": 4,
-        "answer": "math",
-        "clue": "math"
+        "row": 9,
+        "col": 15,
+        "len": 10,
+        "answer": "reciprocal",
+        "clue": "flipping a fraction to multiply by another Fraction"
+      },
+      {
+        "num": 12,
+        "row": 13,
+        "col": 8,
+        "len": 11,
+        "answer": "parenthesis",
+        "clue": "the \"P\" in PEMDAS; used to group numbers"
       },
       {
         "num": 13,
-        "row": 19,
-        "col": 12,
-        "len": 9,
-        "answer": "trapezoid",
-        "clue": "trapezoid"
+        "row": 15,
+        "col": 13,
+        "len": 10,
+        "answer": "difference",
+        "clue": "the answer to a subtraction problem"
       },
       {
         "num": 14,
-        "row": 20,
-        "col": 8,
-        "len": 5,
-        "answer": "ounce",
-        "clue": "ounce"
+        "row": 17,
+        "col": 1,
+        "len": 8,
+        "answer": "equation",
+        "clue": "math sentence with an equal sign"
       },
       {
-        "num": 16,
-        "row": 21,
-        "col": 18,
-        "len": 3,
-        "answer": "ton",
-        "clue": "ton"
+        "num": 15,
+        "row": 17,
+        "col": 14,
+        "len": 10,
+        "answer": "expression",
+        "clue": "math sentence WITHOUT an equal sign"
       },
       {
         "num": 17,
-        "row": 22,
+        "row": 20,
         "col": 13,
         "len": 5,
-        "answer": "pound",
-        "clue": "pound"
+        "answer": "range",
+        "clue": "the difference in the largest and smallest number in a set of data"
       },
       {
         "num": 18,
-        "row": 23,
-        "col": 18,
-        "len": 4,
-        "answer": "area",
-        "clue": "area"
+        "row": 22,
+        "col": 5,
+        "len": 16,
+        "answer": "inverseoperation",
+        "clue": "the opposite math operation to get rid of a number or variable"
       },
       {
-        "num": 19,
-        "row": 24,
-        "col": 6,
-        "len": 7,
-        "answer": "algebra",
-        "clue": "algebra"
-      },
-      {
-        "num": 21,
+        "num": 20,
         "row": 25,
-        "col": 15,
-        "len": 7,
-        "answer": "decimal",
-        "clue": "decimal"
-      },
-      {
-        "num": 23,
-        "row": 26,
-        "col": 1,
-        "len": 10,
-        "answer": "coordinate",
-        "clue": "coordinate"
-      },
-      {
-        "num": 25,
-        "row": 27,
         "col": 12,
-        "len": 11,
-        "answer": "subtraction",
-        "clue": "subtraction"
+        "len": 7,
+        "answer": "product",
+        "clue": "the answer to a multiplication problem"
       }
     ],
     "down": [
       {
-        "num": 1,
+        "num": 2,
         "row": 1,
-        "col": 20,
-        "len": 8,
-        "answer": "division",
-        "clue": "division"
-      },
-      {
-        "num": 3,
-        "row": 6,
-        "col": 14,
-        "len": 6,
-        "answer": "radius",
-        "clue": "radius"
+        "col": 10,
+        "len": 19,
+        "answer": "communitiveproperty",
+        "clue": "math property that says the numbers can be rearranged in a different order and the sum or product will remain the same"
       },
       {
         "num": 4,
-        "row": 7,
-        "col": 16,
-        "len": 13,
-        "answer": "circumference",
-        "clue": "circumference"
+        "row": 3,
+        "col": 21,
+        "len": 8,
+        "answer": "addition",
+        "clue": "the opposite of subtraction"
+      },
+      {
+        "num": 5,
+        "row": 3,
+        "col": 23,
+        "len": 12,
+        "answer": "algebratiles",
+        "clue": "the name of the red and blue squares we use to \"see\" algebra problems"
       },
       {
         "num": 7,
-        "row": 12,
-        "col": 10,
-        "len": 4,
-        "answer": "gram",
-        "clue": "gram"
-      },
-      {
-        "num": 8,
-        "row": 12,
-        "col": 12,
-        "len": 10,
-        "answer": "centimeter",
-        "clue": "centimeter"
+        "row": 5,
+        "col": 17,
+        "len": 19,
+        "answer": "associativeproperty",
+        "clue": "math property that says you can group the numbers differently and the sum or product will remain the same"
       },
       {
         "num": 10,
-        "row": 18,
-        "col": 14,
-        "len": 6,
-        "answer": "gallon",
-        "clue": "gallon"
+        "row": 11,
+        "col": 8,
+        "len": 8,
+        "answer": "exponent",
+        "clue": "the \"E\" in PEMDAS"
       },
       {
         "num": 11,
+        "row": 12,
+        "col": 20,
+        "len": 4,
+        "answer": "mean",
+        "clue": "the average of all numbers in a set data"
+      },
+      {
+        "num": 16,
         "row": 18,
-        "col": 19,
+        "col": 13,
         "len": 8,
-        "answer": "kilogram",
-        "clue": "kilogram"
+        "answer": "zeropair",
+        "clue": "a negative and positive number that adds to equal zero"
       },
       {
-        "num": 12,
-        "row": 19,
-        "col": 10,
-        "len": 3,
-        "answer": "one",
-        "clue": "one"
-      },
-      {
-        "num": 15,
-        "row": 21,
-        "col": 6,
-        "len": 7,
-        "answer": "pyramid",
-        "clue": "pyramid"
-      },
-      {
-        "num": 20,
+        "num": 19,
         "row": 24,
-        "col": 12,
-        "len": 4,
-        "answer": "axis",
-        "clue": "axis"
-      },
-      {
-        "num": 22,
-        "row": 25,
-        "col": 18,
-        "len": 4,
-        "answer": "inch",
-        "clue": "inch"
-      },
-      {
-        "num": 24,
-        "row": 26,
-        "col": 22,
-        "len": 5,
-        "answer": "angle",
-        "clue": "angle"
+        "col": 16,
+        "len": 3,
+        "answer": "sum",
+        "clue": "the answer to an addition problem"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math-r1",
-  "slug": "math-r1",
-  "fetched_at": "2026-07-14T19:11:24.630826+00:00",
-  "date": "2026-12-03"
+  "source_url": "https://crosswordlabs.com/view/math-review-49",
+  "slug": "math-review-49",
+  "fetched_at": "2026-07-14T19:10:54.029946+00:00",
+  "date": "2026-12-04"
 }
