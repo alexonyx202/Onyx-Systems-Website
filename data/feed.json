@@ -28,6 +28,36 @@
   ],
   "news": [
     {
+      "id": "onyx-tech-2026-12-05-post1",
+      "type": "newsletter",
+      "date": "2026-12-05",
+      "title": "CISA Adds Acronis Backup Vulnerability to Exploited Catalog \u2014 Patch Now",
+      "tag": "Daily Brief",
+      "excerpt": "CISA confirmed active exploitation of CVE-2026-87887 in Acronis Backup on December 3, 2026. Acronis Backup users should update immediately at acronis.com. Source: CISA.gov, December 3, 2026. **Tech Bullet:** Firefox 161.0.1 released December 2, 2026 fixes WebGL on older Macs (Mac mini Late 2014, 2015 MacBook Pro/Air), PDF printing failures, and a severe Linux KDE Plasma/Wayland memory leak on AMD graphics. Free update at firefox.com or Settings \u2192 About Firefox. Source: Mozilla, December 2, 2026.",
+      "tags": [
+        "#DailyBrief",
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ]
+    },
+    {
+      "id": "onyx-n-2026-12-05",
+      "type": "newsletter",
+      "date": "2026-12-05",
+      "title": "Fake CAPTCHA Scam Tricks You Into Running Malware \u2014 Close the Tab Immediately",
+      "tag": "Daily Brief",
+      "excerpt": "A fake CAPTCHA scam called ClickFix is spreading on compromised websites. It looks like a normal \"I'm not a robot\" checkbox, but after you click it, the page secretly copies a malicious command to your clipboard. Then it tells you to press Windows+R, paste, and hit Enter \u2014 which ",
+      "tags": [
+        "#DailyBrief",
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ],
+      "comic": "assets/img/news/Newsletter - 2026-12-05-comic-square.png",
+      "read_more": "https://onyxpc.us/#contact"
+    },
+    {
       "id": "onyx-2026-12-04-daily-brief-auto",
       "type": "newsletter",
       "date": "2026-12-04",
@@ -107,6 +137,70 @@
     }
   ],
   "posts": [
+    {
+      "id": "onyx-tech-2026-12-05-post5",
+      "type": "tip",
+      "date": "2026-12-05",
+      "title": "Microsoft PC Manager Is the Free Windows Cleanup Tool That Bundles Everything in One Click",
+      "tag": "Tech Tip",
+      "summary": "Download Microsoft PC Manager free from pcmanager.microsoft.com or Microsoft Store \u2014 one-click cleanup, storage sense, pop-up management, health checkup, and built-in Windows tools.",
+      "truth": "People pay for CCleaner and registry cleaners that can break Windows. Microsoft's own tool is free, safe, and does the same thing without the risk. I install Microsoft PC Manager from the Microsoft Store on every tune-up. One click runs Storage Sense, manages pop-ups, checks health, and opens all the built-in Windows tools. Free PC health check with any service. We'll run Microsoft PC Manager and show you the results. \ud83d\udccd 757 SW State Rd 247, Lake City | \ud83d\udcde (386) 755-7772",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#WindowsOptimization",
+        "#MicrosoftPCManager"
+      ]
+    },
+    {
+      "id": "onyx-tech-2026-12-05-post4",
+      "type": "tip",
+      "date": "2026-12-05",
+      "title": "Stop Paying for Backup Software \u2014 Veeam Agent Free and Macrium Reflect Free Protect Your Files",
+      "tag": "Tech Tip",
+      "summary": "Download Veeam Agent Free at veeam.com or Macrium Reflect Free at macrium.com \u2014 both make full system images free.",
+      "truth": "I've seen too many people lose everything \u2014 photos, tax returns, business files \u2014 because they didn't back up. Free tools exist. There's no excuse. I set up Macrium Reflect Free for full drive images on a USB drive, scheduled weekly. For business clients, Veeam Agent Free with a NAS. Both free. Both work. Free backup setup consultation. Bring in your external drive and we'll configure it. \ud83d\udccd 757 SW State Rd 247, Lake City | \ud83d\udcde (386) 755-7772",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#Backup",
+        "#DataProtection"
+      ]
+    },
+    {
+      "id": "onyx-tech-2026-12-05-post3",
+      "type": "news",
+      "date": "2026-12-05",
+      "title": "Clay Electric Outage Texts Tell You the Power Is Out Before Your Neighbor Knows",
+      "tag": "Local",
+      "summary": "Sign up free at clayelectric.com/outage-center \u2014 get texts when the power goes out and when it is back in Columbia County.",
+      "truth": "Florida storms knock out power. The customers who sign up for outage texts know when to unplug their computers before the surge hits. I help customers sign up for Clay Electric outage texts at clayelectric.com/outage-center and set up surge protectors \u2014 APC SurgeArrest from Home Depot or Lowes. Free surge protector check with any repair. We'll make sure your gear is protected. \ud83d\udccd 757 SW State Rd 247, Lake City | \ud83d\udcde (386) 755-7772",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#FloridaStormPrep",
+        "#ClayElectric"
+      ]
+    },
+    {
+      "id": "onyx-tech-2026-12-05-post2",
+      "type": "tip",
+      "date": "2026-12-05",
+      "title": "Firefox 161.0.1 Fixes WebGL on Older Macs and PDF Printing \u2014 Free Update at firefox.com",
+      "tag": "Tech Tip",
+      "summary": "Update Firefox free at firefox.com or Settings \u2192 About Firefox \u2014 version 161.0.1 released December 2, 2026 fixes WebGL on older Macs, PDF printing failures, and a severe Linux KDE Plasma/Wayland memory leak on AMD graphics.",
+      "truth": "Most people ignore browser updates until something breaks. I see it every week \u2014 a customer comes in with a \"broken\" computer and it's just an outdated browser. I update every customer's browser to the latest version during tune-ups. Firefox auto-updates, but I verify it at firefox.com or Help \u2192 About Firefox. Free browser check with any service. We'll make sure your browser is current and secure. \ud83d\udccd 757 SW State Rd 247, Lake City | \ud83d\udcde (386) 755-7772",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#Firefox",
+        "#BrowserSecurity"
+      ]
+    },
     {
       "id": "onyx-2026-12-04-news-4",
       "type": "news",
@@ -274,7 +368,7 @@
       ]
     }
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "word": {
     "word": "Backup",
     "pos": "noun",
