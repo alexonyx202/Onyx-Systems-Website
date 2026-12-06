@@ -1,203 +1,169 @@
 {
-  "title": "Math Review",
-  "size": 26,
+  "title": "Math & Science Crossword",
+  "size": 24,
   "grid": [
-    ".multiplication...........",
-    ".........o................",
-    ".........m.prealgebra.a...",
-    ".........m..........d.l...",
-    "........sum.....a...d.g...",
-    ".........n......s...i.e...",
-    "......median....s...t.b...",
-    ".........t......o...i.r...",
-    ".........i....reciprocal..",
-    ".........v......i...n.t...",
-    ".......e.e......a.....i...",
-    ".......x.p......t..m..l...",
-    ".......parenthesis.e..e...",
-    ".......o.o......v..a..s...",
-    ".......n.p..difference....",
-    ".......e.e......p.........",
-    "equation.r...expression...",
-    ".......t.t..z...o.........",
-    ".........y..e...p.........",
-    "............range.........",
-    "............o...r.........",
-    "....inverseoperation......",
-    "............a...y.........",
-    "............i..s..........",
-    "...........product........",
-    "...............m.........."
+    ".............M..........",
+    ".......H.....a..G.A.....",
+    "......Mathematician.....",
+    ".......r.....h..l.s.....",
+    ".......r..C.....p.w.....",
+    "......Biology...i.e.....",
+    ".......s..l...Honors....",
+    "......C...l.......s.....",
+    "......Answers...........",
+    "......l...g.............",
+    "......c..Pencil.........",
+    "......u.................",
+    "....CalculatoR..........",
+    "......u......u..........",
+    "GogglEs......l..........",
+    ".....x..Mitchell........",
+    ".....p.......r..........",
+    ".....e..................",
+    ".....r..................",
+    ".....i..................",
+    ".....m..................",
+    ".....e..................",
+    ".....n..................",
+    ".....t.................."
   ],
   "clues": {
     "across": [
       {
-        "num": 1,
-        "row": 1,
-        "col": 2,
-        "len": 14,
-        "answer": "multiplication",
-        "clue": "the opposite of division"
-      },
-      {
-        "num": 3,
+        "num": 5,
         "row": 3,
-        "col": 12,
-        "len": 10,
-        "answer": "prealgebra",
-        "clue": "the name of the course of math you're currently studying"
+        "col": 7,
+        "len": 13,
+        "answer": "Mathematician",
+        "clue": "A job for people good at math"
       },
       {
-        "num": 6,
-        "row": 5,
-        "col": 9,
-        "len": 3,
-        "answer": "sum",
-        "clue": "the answer to an addition problem"
+        "num": 7,
+        "row": 6,
+        "col": 7,
+        "len": 7,
+        "answer": "Biology",
+        "clue": "A science course"
       },
       {
         "num": 8,
         "row": 7,
-        "col": 7,
+        "col": 15,
         "len": 6,
-        "answer": "median",
-        "clue": "the middle number in an ordered set of data"
+        "answer": "Honors",
+        "clue": "Harder than regular classes"
       },
       {
-        "num": 9,
+        "num": 10,
         "row": 9,
-        "col": 15,
-        "len": 10,
-        "answer": "reciprocal",
-        "clue": "flipping a fraction to multiply by another Fraction"
+        "col": 7,
+        "len": 7,
+        "answer": "Answers",
+        "clue": "should be 1 word; Clues should not be questions."
+      },
+      {
+        "num": 11,
+        "row": 11,
+        "col": 10,
+        "len": 6,
+        "answer": "Pencil",
+        "clue": "Arrive to math class with a ____"
       },
       {
         "num": 12,
         "row": 13,
-        "col": 8,
-        "len": 11,
-        "answer": "parenthesis",
-        "clue": "the \"P\" in PEMDAS; used to group numbers"
-      },
-      {
-        "num": 13,
-        "row": 15,
-        "col": 13,
+        "col": 5,
         "len": 10,
-        "answer": "difference",
-        "clue": "the answer to a subtraction problem"
+        "answer": "CalculatoR",
+        "clue": "Item used for solving math problems"
       },
       {
         "num": 14,
-        "row": 17,
+        "row": 15,
         "col": 1,
-        "len": 8,
-        "answer": "equation",
-        "clue": "math sentence with an equal sign"
-      },
-      {
-        "num": 15,
-        "row": 17,
-        "col": 14,
-        "len": 10,
-        "answer": "expression",
-        "clue": "math sentence WITHOUT an equal sign"
-      },
-      {
-        "num": 17,
-        "row": 20,
-        "col": 13,
-        "len": 5,
-        "answer": "range",
-        "clue": "the difference in the largest and smallest number in a set of data"
-      },
-      {
-        "num": 18,
-        "row": 22,
-        "col": 5,
-        "len": 16,
-        "answer": "inverseoperation",
-        "clue": "the opposite math operation to get rid of a number or variable"
-      },
-      {
-        "num": 20,
-        "row": 25,
-        "col": 12,
         "len": 7,
-        "answer": "product",
-        "clue": "the answer to a multiplication problem"
+        "answer": "GogglEs",
+        "clue": "Used to protect your eyes during science experiments"
+      },
+      {
+        "num": 16,
+        "row": 16,
+        "col": 9,
+        "len": 8,
+        "answer": "Mitchell",
+        "clue": "Chemistry teacher"
       }
     ],
     "down": [
       {
-        "num": 2,
+        "num": 1,
         "row": 1,
-        "col": 10,
-        "len": 19,
-        "answer": "communitiveproperty",
-        "clue": "math property that says the numbers can be rearranged in a different order and the sum or product will remain the same"
+        "col": 14,
+        "len": 4,
+        "answer": "Math",
+        "clue": "Science, technology, engineering, and ____"
+      },
+      {
+        "num": 2,
+        "row": 2,
+        "col": 8,
+        "len": 6,
+        "answer": "Harris",
+        "clue": "Geometry teacher"
+      },
+      {
+        "num": 3,
+        "row": 2,
+        "col": 17,
+        "len": 6,
+        "answer": "Gilpin",
+        "clue": "Integrated Science teacher"
       },
       {
         "num": 4,
-        "row": 3,
-        "col": 21,
-        "len": 8,
-        "answer": "addition",
-        "clue": "the opposite of subtraction"
+        "row": 2,
+        "col": 19,
+        "len": 7,
+        "answer": "Answers",
+        "clue": "Clues"
       },
       {
-        "num": 5,
-        "row": 3,
-        "col": 23,
-        "len": 12,
-        "answer": "algebratiles",
-        "clue": "the name of the red and blue squares we use to \"see\" algebra problems"
-      },
-      {
-        "num": 7,
+        "num": 6,
         "row": 5,
-        "col": 17,
-        "len": 19,
-        "answer": "associativeproperty",
-        "clue": "math property that says you can group the numbers differently and the sum or product will remain the same"
+        "col": 11,
+        "len": 7,
+        "answer": "College",
+        "clue": "A place to become a math/science teacher"
       },
       {
-        "num": 10,
-        "row": 11,
-        "col": 8,
+        "num": 9,
+        "row": 8,
+        "col": 7,
         "len": 8,
-        "answer": "exponent",
-        "clue": "the \"E\" in PEMDAS"
+        "answer": "CAlculus",
+        "clue": "Senior math course"
       },
       {
-        "num": 11,
-        "row": 12,
-        "col": 20,
-        "len": 4,
-        "answer": "mean",
-        "clue": "the average of all numbers in a set data"
+        "num": 13,
+        "row": 13,
+        "col": 14,
+        "len": 5,
+        "answer": "Ruler",
+        "clue": "Used for measuring things"
       },
       {
-        "num": 16,
-        "row": 18,
-        "col": 13,
-        "len": 8,
-        "answer": "zeropair",
-        "clue": "a negative and positive number that adds to equal zero"
-      },
-      {
-        "num": 19,
-        "row": 24,
-        "col": 16,
-        "len": 3,
-        "answer": "sum",
-        "clue": "the answer to an addition problem"
+        "num": 15,
+        "row": 15,
+        "col": 6,
+        "len": 10,
+        "answer": "Experiment",
+        "clue": "A scientific procedure to test a hypothesis"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math-review-50",
-  "slug": "math-review-50",
-  "fetched_at": "2026-07-14T19:10:53.458237+00:00",
-  "date": "2026-12-05"
+  "source_url": "https://crosswordlabs.com/view/math-science-crossword",
+  "slug": "math-science-crossword",
+  "fetched_at": "2026-07-14T19:10:29.702007+00:00",
+  "date": "2026-12-06"
 }
