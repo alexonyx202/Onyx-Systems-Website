@@ -7,7 +7,7 @@
     "email": "john@onyxpc.us",
     "address": "757 SW State Rd 247, Ste 108, Lake City, FL 32025",
     "city": "Lake City, FL",
-    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM \u2014 flexible to fit your schedule.",
+    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM — flexible to fit your schedule.",
     "founded": 1997,
     "last_updated": "2026-11-20",
     "social": {
@@ -28,12 +28,29 @@
   ],
   "news": [
     {
+      "id": "onyx-2026-12-06-daily-brief-auto",
+      "type": "newsletter",
+      "date": "2026-12-06",
+      "title": "That 'Refund' Call Is a Trap — Hang Up on Fake Tech Support",
+      "tag": "Daily Brief",
+      "excerpt": "The phone rings. The caller says they're from a well-known technology company — maybe Microsoft, Apple, or your antivirus provider. They claim you're owed a refund for a service you supposedly bought, or that your warranty is expiring. They sound professional. They know your name. They just need remote access to your computer to \"process the refund\" or \"renew your protection.\"\n\nThis is a lie. No legitimate company calls out of the blue to give you money or fix a problem you didn't report. The moment you grant remote access, they can steal your files, install malicious software, or lock you out and demand payment to unlock it.\n\nWhat to do: Hang up immediately. Don't press any numbers. Don't give them any information. If you're worried about your account, call the company yourself using the...",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#DailyBrief"
+      ],
+      "image": "assets/img/news/2026-12-06-composite.jpg",
+      "comic": "assets/img/news/2026-12-06-comic-square.jpg",
+      "read_more": "#contact"
+    },
+    {
       "id": "onyx-tech-2026-12-05-post1",
       "type": "newsletter",
       "date": "2026-12-05",
-      "title": "CISA Adds Acronis Backup Vulnerability to Exploited Catalog \u2014 Patch Now",
+      "title": "CISA Adds Acronis Backup Vulnerability to Exploited Catalog — Patch Now",
       "tag": "Daily Brief",
-      "excerpt": "CISA confirmed active exploitation of CVE-2026-87887 in Acronis Backup on December 3, 2026. Acronis Backup users should update immediately at acronis.com. Source: CISA.gov, December 3, 2026. **Tech Bullet:** Firefox 161.0.1 released December 2, 2026 fixes WebGL on older Macs (Mac mini Late 2014, 2015 MacBook Pro/Air), PDF printing failures, and a severe Linux KDE Plasma/Wayland memory leak on AMD graphics. Free update at firefox.com or Settings \u2192 About Firefox. Source: Mozilla, December 2, 2026.",
+      "excerpt": "CISA confirmed active exploitation of CVE-2026-87887 in Acronis Backup on December 3, 2026. Acronis Backup users should update immediately at acronis.com. Source: CISA.gov, December 3, 2026. **Tech Bullet:** Firefox 161.0.1 released December 2, 2026 fixes WebGL on older Macs (Mac mini Late 2014, 2015 MacBook Pro/Air), PDF printing failures, and a severe Linux KDE Plasma/Wayland memory leak on AMD graphics. Free update at firefox.com or Settings → About Firefox. Source: Mozilla, December 2, 2026.",
       "tags": [
         "#DailyBrief",
         "#OnyxSystems",
@@ -45,9 +62,9 @@
       "id": "onyx-n-2026-12-05",
       "type": "newsletter",
       "date": "2026-12-05",
-      "title": "Fake CAPTCHA Scam Tricks You Into Running Malware \u2014 Close the Tab Immediately",
+      "title": "Fake CAPTCHA Scam Tricks You Into Running Malware — Close the Tab Immediately",
       "tag": "Daily Brief",
-      "excerpt": "A fake CAPTCHA scam called ClickFix is spreading on compromised websites. It looks like a normal \"I'm not a robot\" checkbox, but after you click it, the page secretly copies a malicious command to your clipboard. Then it tells you to press Windows+R, paste, and hit Enter \u2014 which ",
+      "excerpt": "A fake CAPTCHA scam called ClickFix is spreading on compromised websites. It looks like a normal \"I'm not a robot\" checkbox, but after you click it, the page secretly copies a malicious command to your clipboard. Then it tells you to press Windows+R, paste, and hit Enter — which ",
       "tags": [
         "#DailyBrief",
         "#OnyxSystems",
@@ -61,7 +78,7 @@
       "id": "onyx-2026-12-04-daily-brief-auto",
       "type": "newsletter",
       "date": "2026-12-04",
-      "title": "AI Voice Cloning Scams Are Calling \u2014 FBI Warns $893M in Losses",
+      "title": "AI Voice Cloning Scams Are Calling — FBI Warns $893M in Losses",
       "tag": "Daily Brief",
       "excerpt": "Scammers use AI to clone voices of loved ones in seconds. Hang up and call back on a known number. Report at ic3.gov",
       "tags": [
@@ -75,9 +92,9 @@
       "id": "onyx-2026-12-03-daily-brief-auto",
       "type": "newsletter",
       "date": "2026-12-03",
-      "title": "Fake Antivirus Renewal Emails Are Back \u2014 Don't Click",
+      "title": "Fake Antivirus Renewal Emails Are Back — Don't Click",
       "tag": "Daily Brief",
-      "excerpt": "Delete the email. If worried, open your antivirus program directly (click its icon near the clock) and check status there. Never click a renewal link in an email \u2014 real companies (Norton, McAfee, Microsoft) never ask for credit card info by email.",
+      "excerpt": "Delete the email. If worried, open your antivirus program directly (click its icon near the clock) and check status there. Never click a renewal link in an email — real companies (Norton, McAfee, Microsoft) never ask for credit card info by email.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -87,64 +104,103 @@
       "image": "assets/img/news/2026-12-03-composite.jpg",
       "comic": "assets/img/news/2026-12-03-comic-square.jpg",
       "read_more": "#contact"
-    },
+    }
+  ],
+  "posts": [
     {
-      "id": "onyx-2026-12-02-daily-brief-auto",
-      "type": "newsletter",
-      "date": "2026-12-02",
-      "title": "Fake Bank Fraud Texts Are Flooding Phones \u2014 Forward to 7726 and Report at ReportFraud.ftc.gov",
-      "tag": "Daily Brief",
-      "excerpt": "Forward the text to 7726 (SPAM), then report it at ReportFraud.ftc.gov \u2014 your bank will never ask for codes or passwords by text.",
+      "id": "onyx-2026-12-06-post-1",
+      "type": "news",
+      "date": "2026-12-06",
+      "title": "CISA Flags Actively Exploited Acronis Backup Flaw — Update Now at acronis.com",
+      "tag": "Tech Note",
+      "summary": "Acronis Backup users should update immediately — CISA added the vulnerability to its Known Exploited Vulnerabilities Catalog on December 3, 2026. Download the patch from acronis.com or run the Acronis updater inside the app.",
+      "truth": "Most people think backup software is the last thing that needs a security patch. The honest answer is — backup tools run with the highest privileges on your system. If attackers compromise Acronis, they own everything you've backed up. I see this overlooked constantly.",
       "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#DailyBrief"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-01-daily-brief-auto",
-      "type": "newsletter",
-      "date": "2026-12-01",
-      "title": "Microsoft November Patch Tuesday fixes critical flaws \u2014 Firefox 161 adds Fire button and per-site VPN",
-      "tag": "Daily Brief",
-      "excerpt": "Microsoft's November 10 Patch Tuesday (KB5132061) delivers security fixes for Windows 11 24H2/25H2/26H2, plus Cloud Rebuild recovery and Hotpatch updates. Firefox 161 released November 24 adds a Fire button to wipe browsing data fast, per-site VPN controls, and credit card CVV autofill. Source: CISecurity advisory Nov 10, Mozilla Firefox 161 release notes Nov 24.",
-      "tags": [
-        "#DailyBrief",
         "#OnyxSystems",
         "#LakeCityFL",
         "#ComputerRepair"
       ]
     },
     {
-      "id": "onyx-2026-11-30-daily-brief-auto",
-      "type": "newsletter",
-      "date": "2026-11-30",
-      "title": "CISA flags six actively exploited flaws \u2014 includes Microsoft Outlook and Chrome zero-day",
-      "tag": "Daily Brief",
-      "excerpt": "CISA added six vulnerabilities to its must-patch list on November 10, including a Microsoft Office Outlook flaw (CVE-2026-124194) and a Google Chromium zero-day (CVE-2026-125350). Update Windows at Settings > Windows Update and Chrome at chrome://settings/help today.",
+      "id": "onyx-tech-2026-12-05-post3",
+      "type": "news",
+      "date": "2026-12-05",
+      "title": "Clay Electric Outage Texts Tell You the Power Is Out Before Your Neighbor Knows",
+      "tag": "Local",
+      "summary": "Sign up free at clayelectric.com/outage-center — get texts when the power goes out and when it is back in Columbia County.",
+      "truth": "Florida storms knock out power. The customers who sign up for outage texts know when to unplug their computers before the surge hits. I help customers sign up for Clay Electric outage texts at clayelectric.com/outage-center and set up surge protectors — APC SurgeArrest from Home Depot or Lowes. Free surge protector check with any repair. We'll make sure your gear is protected. 📍 757 SW State Rd 247, Lake City | 📞 (386) 755-7772",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
         "#ComputerRepair",
-        "#DailyBrief",
-        "#SecurityAlert"
+        "#FloridaStormPrep",
+        "#ClayElectric"
       ]
-    }
-  ],
-  "posts": [
+    },
+    {
+      "id": "onyx-2026-12-04-news-4",
+      "type": "news",
+      "date": "2026-12-04",
+      "title": "Xfinity Fiber Just Reached 3,300 More Homes in Columbia County — Check If Your Address Qualifies",
+      "tag": "Local",
+      "summary": "Comcast expanded fiber to Ellisville, Fort White, Mikesville, and surrounding areas. Check your address at xfinity.com or call 1-800-XFINITY",
+      "truth": "Fiber is the only internet that doesn't slow down when everyone's home — if it's on your street, get it",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ]
+    },
+    {
+      "id": "onyx-2026-12-04-news-3",
+      "type": "news",
+      "date": "2026-12-04",
+      "title": "Check If Your Email Was in a Data Breach Free — Have I Been Pwned Scans Billions of Records",
+      "tag": "Security",
+      "summary": "Go to haveibeenpwned.com and enter your email. It checks 17+ billion breached records instantly. Free, no account needed",
+      "truth": "Most people have no idea their email is in multiple breaches — checking takes 10 seconds and tells you which passwords to change",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ]
+    },
+    {
+      "id": "onyx-2026-12-04-news-2",
+      "type": "news",
+      "date": "2026-12-04",
+      "title": "Stop Reusing Passwords — Bitwarden Is the Free Open-Source Manager That Syncs Everywhere",
+      "tag": "Security",
+      "summary": "Bitwarden stores unlimited passwords free and syncs across Windows, Mac, Linux, and phones. Download at bitwarden.com or the Microsoft Store",
+      "truth": "I see hacked accounts every week from reused passwords — a password manager is the single best fix",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ]
+    },
+    {
+      "id": "onyx-2026-12-06-post-2",
+      "type": "tip",
+      "date": "2026-12-06",
+      "title": "Firefox 161 Adds Fire Button to Delete History Fast Plus Credit Card Autofill — Free at firefox.com",
+      "tag": "Tech Tip",
+      "summary": "Firefox 161 released November 24, 2026 adds a toolbar Fire button to wipe browsing data in one click, saves credit card security codes for faster checkout, and lists tab groups in the app menu. Update free at firefox.com or click Menu → Help → About Firefox.",
+      "truth": "People stick with Chrome because it's what came on their PC. The honest answer is — Firefox now blocks trackers by default, has a free built-in VPN, and this Fire button makes privacy cleanup actually convenient. I switch customers to Firefox and they wonder why they waited.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ]
+    },
     {
       "id": "onyx-tech-2026-12-05-post5",
       "type": "tip",
       "date": "2026-12-05",
       "title": "Microsoft PC Manager Is the Free Windows Cleanup Tool That Bundles Everything in One Click",
       "tag": "Tech Tip",
-      "summary": "Download Microsoft PC Manager free from pcmanager.microsoft.com or Microsoft Store \u2014 one-click cleanup, storage sense, pop-up management, health checkup, and built-in Windows tools.",
-      "truth": "People pay for CCleaner and registry cleaners that can break Windows. Microsoft's own tool is free, safe, and does the same thing without the risk. I install Microsoft PC Manager from the Microsoft Store on every tune-up. One click runs Storage Sense, manages pop-ups, checks health, and opens all the built-in Windows tools. Free PC health check with any service. We'll run Microsoft PC Manager and show you the results. \ud83d\udccd 757 SW State Rd 247, Lake City | \ud83d\udcde (386) 755-7772",
+      "summary": "Download Microsoft PC Manager free from pcmanager.microsoft.com or Microsoft Store — one-click cleanup, storage sense, pop-up management, health checkup, and built-in Windows tools.",
+      "truth": "People pay for CCleaner and registry cleaners that can break Windows. Microsoft's own tool is free, safe, and does the same thing without the risk. I install Microsoft PC Manager from the Microsoft Store on every tune-up. One click runs Storage Sense, manages pop-ups, checks health, and opens all the built-in Windows tools. Free PC health check with any service. We'll run Microsoft PC Manager and show you the results. 📍 757 SW State Rd 247, Lake City | 📞 (386) 755-7772",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -157,10 +213,10 @@
       "id": "onyx-tech-2026-12-05-post4",
       "type": "tip",
       "date": "2026-12-05",
-      "title": "Stop Paying for Backup Software \u2014 Veeam Agent Free and Macrium Reflect Free Protect Your Files",
+      "title": "Stop Paying for Backup Software — Veeam Agent Free and Macrium Reflect Free Protect Your Files",
       "tag": "Tech Tip",
-      "summary": "Download Veeam Agent Free at veeam.com or Macrium Reflect Free at macrium.com \u2014 both make full system images free.",
-      "truth": "I've seen too many people lose everything \u2014 photos, tax returns, business files \u2014 because they didn't back up. Free tools exist. There's no excuse. I set up Macrium Reflect Free for full drive images on a USB drive, scheduled weekly. For business clients, Veeam Agent Free with a NAS. Both free. Both work. Free backup setup consultation. Bring in your external drive and we'll configure it. \ud83d\udccd 757 SW State Rd 247, Lake City | \ud83d\udcde (386) 755-7772",
+      "summary": "Download Veeam Agent Free at veeam.com or Macrium Reflect Free at macrium.com — both make full system images free.",
+      "truth": "I've seen too many people lose everything — photos, tax returns, business files — because they didn't back up. Free tools exist. There's no excuse. I set up Macrium Reflect Free for full drive images on a USB drive, scheduled weekly. For business clients, Veeam Agent Free with a NAS. Both free. Both work. Free backup setup consultation. Bring in your external drive and we'll configure it. 📍 757 SW State Rd 247, Lake City | 📞 (386) 755-7772",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -170,29 +226,13 @@
       ]
     },
     {
-      "id": "onyx-tech-2026-12-05-post3",
-      "type": "news",
-      "date": "2026-12-05",
-      "title": "Clay Electric Outage Texts Tell You the Power Is Out Before Your Neighbor Knows",
-      "tag": "Local",
-      "summary": "Sign up free at clayelectric.com/outage-center \u2014 get texts when the power goes out and when it is back in Columbia County.",
-      "truth": "Florida storms knock out power. The customers who sign up for outage texts know when to unplug their computers before the surge hits. I help customers sign up for Clay Electric outage texts at clayelectric.com/outage-center and set up surge protectors \u2014 APC SurgeArrest from Home Depot or Lowes. Free surge protector check with any repair. We'll make sure your gear is protected. \ud83d\udccd 757 SW State Rd 247, Lake City | \ud83d\udcde (386) 755-7772",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#FloridaStormPrep",
-        "#ClayElectric"
-      ]
-    },
-    {
       "id": "onyx-tech-2026-12-05-post2",
       "type": "tip",
       "date": "2026-12-05",
-      "title": "Firefox 161.0.1 Fixes WebGL on Older Macs and PDF Printing \u2014 Free Update at firefox.com",
+      "title": "Firefox 161.0.1 Fixes WebGL on Older Macs and PDF Printing — Free Update at firefox.com",
       "tag": "Tech Tip",
-      "summary": "Update Firefox free at firefox.com or Settings \u2192 About Firefox \u2014 version 161.0.1 released December 2, 2026 fixes WebGL on older Macs, PDF printing failures, and a severe Linux KDE Plasma/Wayland memory leak on AMD graphics.",
-      "truth": "Most people ignore browser updates until something breaks. I see it every week \u2014 a customer comes in with a \"broken\" computer and it's just an outdated browser. I update every customer's browser to the latest version during tune-ups. Firefox auto-updates, but I verify it at firefox.com or Help \u2192 About Firefox. Free browser check with any service. We'll make sure your browser is current and secure. \ud83d\udccd 757 SW State Rd 247, Lake City | \ud83d\udcde (386) 755-7772",
+      "summary": "Update Firefox free at firefox.com or Settings → About Firefox — version 161.0.1 released December 2, 2026 fixes WebGL on older Macs, PDF printing failures, and a severe Linux KDE Plasma/Wayland memory leak on AMD graphics.",
+      "truth": "Most people ignore browser updates until something breaks. I see it every week — a customer comes in with a \"broken\" computer and it's just an outdated browser. I update every customer's browser to the latest version during tune-ups. Firefox auto-updates, but I verify it at firefox.com or Help → About Firefox. Free browser check with any service. We'll make sure your browser is current and secure. 📍 757 SW State Rd 247, Lake City | 📞 (386) 755-7772",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -202,88 +242,13 @@
       ]
     },
     {
-      "id": "onyx-2026-12-04-news-4",
-      "type": "news",
-      "date": "2026-12-04",
-      "title": "Xfinity Fiber Just Reached 3,300 More Homes in Columbia County \u2014 Check If Your Address Qualifies",
-      "tag": "Local",
-      "summary": "Comcast expanded fiber to Ellisville, Fort White, Mikesville, and surrounding areas. Check your address at xfinity.com or call 1-800-XFINITY",
-      "truth": "Fiber is the only internet that doesn't slow down when everyone's home \u2014 if it's on your street, get it",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ]
-    },
-    {
-      "id": "onyx-2026-12-04-news-3",
-      "type": "news",
-      "date": "2026-12-04",
-      "title": "Check If Your Email Was in a Data Breach Free \u2014 Have I Been Pwned Scans Billions of Records",
-      "tag": "Security",
-      "summary": "Go to haveibeenpwned.com and enter your email. It checks 17+ billion breached records instantly. Free, no account needed",
-      "truth": "Most people have no idea their email is in multiple breaches \u2014 checking takes 10 seconds and tells you which passwords to change",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ]
-    },
-    {
-      "id": "onyx-2026-12-04-news-2",
-      "type": "news",
-      "date": "2026-12-04",
-      "title": "Stop Reusing Passwords \u2014 Bitwarden Is the Free Open-Source Manager That Syncs Everywhere",
-      "tag": "Security",
-      "summary": "Bitwarden stores unlimited passwords free and syncs across Windows, Mac, Linux, and phones. Download at bitwarden.com or the Microsoft Store",
-      "truth": "I see hacked accounts every week from reused passwords \u2014 a password manager is the single best fix",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ]
-    },
-    {
-      "id": "onyx-2026-12-04-news-1",
-      "type": "news",
-      "date": "2026-12-04",
-      "title": "Windows 11 Paint Now Removes Backgrounds Free \u2014 One Click in the Built-In App",
-      "tag": "Tech Tip",
-      "summary": "Open Paint in Windows 11, click the Remove Background button, and it automatically cuts out the subject. Free, no download needed, works offline",
-      "truth": "Most people don't realize Paint can do this now \u2014 it used to be a Photoshop-only trick",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ]
-    },
-    {
-      "id": "onyx-2026-12-03-post-4",
-      "type": "news",
-      "date": "2026-12-03",
-      "title": "Comcast Fiber Reaches 3300+ Columbia County Homes \u2014 Check If Your Lake City Address Qualifies",
-      "tag": "Tech Note",
-      "summary": "Comcast announced in August 2026 that its fiber-powered network now reaches more than 3,300 homes and businesses in Columbia County, with 2,000 more locations under construction for completion by end of 2026. Check your address at xfinity.com or the FCC Broadband Map at broadbandmap.fcc.gov.",
-      "truth": "Fiber is the only internet that gives you the same upload speed as download \u2014 critical for video calls, cloud backups, and remote work. Cable and DSL can't match it. If fiber's available at your address, it's almost always the right choice.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#FiberInternet"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
       "id": "onyx-2026-12-03-post-5",
       "type": "tip",
       "date": "2026-12-03",
-      "title": "Stop Paying for WinZip \u2014 7-Zip 26.06 Is Free Opens Everything and Compresses Better",
+      "title": "Stop Paying for WinZip — 7-Zip 26.06 Is Free Opens Everything and Compresses Better",
       "tag": "Tech Tip",
-      "summary": "7-Zip 26.06 (released November 6, 2026) is a free, open-source file archiver that opens 7z, ZIP, RAR, TAR, ISO, and 40+ more formats. It compresses 2\u201310% better than WinZip and includes AES-256 encryption. Download at 7-zip.org or github.com/ip7z/7zip/releases/tag/26.06.",
-      "truth": "I've seen customers pay $30\u201350 for WinZip when 7-Zip does more for free. The only reason to buy is if you need a prettier interface \u2014 7-Zip's is utilitarian but powerful. Right-click > 7-Zip > Extract Here is all most people ever need.",
+      "summary": "7-Zip 26.06 (released November 6, 2026) is a free, open-source file archiver that opens 7z, ZIP, RAR, TAR, ISO, and 40+ more formats. It compresses 2–10% better than WinZip and includes AES-256 encryption. Download at 7-zip.org or github.com/ip7z/7zip/releases/tag/26.06.",
+      "truth": "I've seen customers pay $30–50 for WinZip when 7-Zip does more for free. The only reason to buy is if you need a prettier interface — 7-Zip's is utilitarian but powerful. Right-click > 7-Zip > Extract Here is all most people ever need.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -295,80 +260,9 @@
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
       }
-    },
-    {
-      "id": "onyx-2026-12-03-post-3",
-      "type": "tip",
-      "date": "2026-12-03",
-      "title": "Firefox 160 Blocks Sites That Spam Mailto Handlers \u2014 One Click Stops the Popups Free",
-      "tag": "Tech Tip",
-      "summary": "Firefox 160 (released November 10, 2026) adds a **Never Allow** button when websites repeatedly ask to handle email links (mailto:). Click it once and Firefox remembers your choice \u2014 no more popup storms. Manage blocked sites in Settings > Applications > mailto. Free update at firefox.com.",
-      "truth": "Those mailto popup storms are annoying but mostly harmless \u2014 the real risk is accidentally clicking a malicious link in one. Firefox's block stops the noise so you stay focused on what matters.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#Firefox",
-        "#BrowserTips"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-02-post-5",
-      "type": "tip",
-      "date": "2026-12-02",
-      "title": "Windows Sandbox Gives You a Free Disposable PC Inside Your PC \u2014 Enable at Settings > Turn Windows Features On or Off",
-      "tag": "Tech Tip",
-      "summary": "Open Start, search \"Turn Windows features on or off,\" check Windows Sandbox, click OK, restart, then launch Windows Sandbox from Start.",
-      "truth": "Ever get a sketchy email attachment or download a program you're not sure about? Windows Sandbox gives you a clean, isolated Windows desktop that disappears when you close it \u2014 nothing you do in there touches your real system. No viruses, no leftover files, no registry changes. It's built into Windows 10/11 Pro and Enterprise (not Home). Most people have it and don't know it.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#Security"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-01-post-3",
-      "type": "tip",
-      "date": "2026-12-01",
-      "title": "Firefox 161 adds Fire button to wipe history fast, per-site VPN, and credit card CVV autofill \u2014 free at firefox.com",
-      "tag": "Tech Tip",
-      "summary": "Update Firefox to 161 at firefox.com or via Settings > Help > About Firefox. New features: Fire button in toolbar clears browsing data in one click (keeps pinned tabs), VPN now works per-site so you choose which sites use it, and Firefox can autofill credit card security codes (CVV/CVC) for faster checkout.",
-      "truth": "Firefox is the only major browser that puts your privacy first by default. I switch customers to it when Chrome's tracking gets creepy.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#Firefox",
-        "#Privacy"
-      ]
-    },
-    {
-      "id": "onyx-2026-12-01-post-2",
-      "type": "tip",
-      "date": "2026-12-01",
-      "title": "Microsoft PowerToys 0.102 adds Mouse Button Lock and CursorHide free tools for Windows \u2014 download at github.com/microsoft/PowerToys",
-      "tag": "Tech Tip",
-      "summary": "Install Microsoft PowerToys from the Microsoft Store or github.com/microsoft/PowerToys. New in 0.102: Mouse Button Lock lets you drag without holding the button, CursorHide hides the pointer while typing, and Command Palette gets a quick-access shelf. All free, open-source, and safe from Microsoft.",
-      "truth": "I install PowerToys on every customer machine that comes through the shop. The FancyZones window manager alone saves people hours of dragging windows around.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#PowerToys",
-        "#Windows"
-      ]
     }
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "word": {
     "word": "Backup",
     "pos": "noun",
@@ -625,7 +519,7 @@
   },
   "trivia": {
     "q": "What does 'HTTP' stand for?",
-    "a": "HyperText Transfer Protocol \u2014 the rulebook your browser uses to fetch web pages.",
+    "a": "HyperText Transfer Protocol — the rulebook your browser uses to fetch web pages.",
     "category": "Web",
     "date": "2026-12-03"
   },
