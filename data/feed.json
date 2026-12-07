@@ -7,7 +7,7 @@
     "email": "john@onyxpc.us",
     "address": "757 SW State Rd 247, Ste 108, Lake City, FL 32025",
     "city": "Lake City, FL",
-    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM — flexible to fit your schedule.",
+    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM \u2014 flexible to fit your schedule.",
     "founded": 1997,
     "last_updated": "2026-11-20",
     "social": {
@@ -28,12 +28,30 @@
   ],
   "news": [
     {
+      "id": "onyx-2026-12-07-daily-brief-auto",
+      "type": "newsletter",
+      "date": "2026-12-07",
+      "title": "Chrome 158 Security Update Fixes 229 Flaws; Firefox 161.0.1 Bugfix Release",
+      "tag": "Daily Brief",
+      "excerpt": "Chrome 158 patches 229 security holes (21 critical in the graphics engine). Firefox 161.0.1 fixes WebGL on older Macs, a Linux KDE memory leak, and printing with CSS filters. Update both: Chrome \u2192 three-dot menu \u2192 Help \u2192 About Google Chrome. Firefox \u2192 menu \u2192 Help \u2192 About Firefox.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#DailyBrief"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
       "id": "onyx-2026-12-06-daily-brief-auto",
       "type": "newsletter",
       "date": "2026-12-06",
-      "title": "That 'Refund' Call Is a Trap — Hang Up on Fake Tech Support",
+      "title": "That 'Refund' Call Is a Trap \u2014 Hang Up on Fake Tech Support",
       "tag": "Daily Brief",
-      "excerpt": "The phone rings. The caller says they're from a well-known technology company — maybe Microsoft, Apple, or your antivirus provider. They claim you're owed a refund for a service you supposedly bought, or that your warranty is expiring. They sound professional. They know your name. They just need remote access to your computer to \"process the refund\" or \"renew your protection.\"\n\nThis is a lie. No legitimate company calls out of the blue to give you money or fix a problem you didn't report. The moment you grant remote access, they can steal your files, install malicious software, or lock you out and demand payment to unlock it.\n\nWhat to do: Hang up immediately. Don't press any numbers. Don't give them any information. If you're worried about your account, call the company yourself using the...",
+      "excerpt": "The phone rings. The caller says they're from a well-known technology company \u2014 maybe Microsoft, Apple, or your antivirus provider. They claim you're owed a refund for a service you supposedly bought, or that your warranty is expiring. They sound professional. They know your name. They just need remote access to your computer to \"process the refund\" or \"renew your protection.\"\n\nThis is a lie. No legitimate company calls out of the blue to give you money or fix a problem you didn't report. The moment you grant remote access, they can steal your files, install malicious software, or lock you out and demand payment to unlock it.\n\nWhat to do: Hang up immediately. Don't press any numbers. Don't give them any information. If you're worried about your account, call the company yourself using the...",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -48,9 +66,9 @@
       "id": "onyx-tech-2026-12-05-post1",
       "type": "newsletter",
       "date": "2026-12-05",
-      "title": "CISA Adds Acronis Backup Vulnerability to Exploited Catalog — Patch Now",
+      "title": "CISA Adds Acronis Backup Vulnerability to Exploited Catalog \u2014 Patch Now",
       "tag": "Daily Brief",
-      "excerpt": "CISA confirmed active exploitation of CVE-2026-87887 in Acronis Backup on December 3, 2026. Acronis Backup users should update immediately at acronis.com. Source: CISA.gov, December 3, 2026. **Tech Bullet:** Firefox 161.0.1 released December 2, 2026 fixes WebGL on older Macs (Mac mini Late 2014, 2015 MacBook Pro/Air), PDF printing failures, and a severe Linux KDE Plasma/Wayland memory leak on AMD graphics. Free update at firefox.com or Settings → About Firefox. Source: Mozilla, December 2, 2026.",
+      "excerpt": "CISA confirmed active exploitation of CVE-2026-87887 in Acronis Backup on December 3, 2026. Acronis Backup users should update immediately at acronis.com. Source: CISA.gov, December 3, 2026. **Tech Bullet:** Firefox 161.0.1 released December 2, 2026 fixes WebGL on older Macs (Mac mini Late 2014, 2015 MacBook Pro/Air), PDF printing failures, and a severe Linux KDE Plasma/Wayland memory leak on AMD graphics. Free update at firefox.com or Settings \u2192 About Firefox. Source: Mozilla, December 2, 2026.",
       "tags": [
         "#DailyBrief",
         "#OnyxSystems",
@@ -62,9 +80,9 @@
       "id": "onyx-n-2026-12-05",
       "type": "newsletter",
       "date": "2026-12-05",
-      "title": "Fake CAPTCHA Scam Tricks You Into Running Malware — Close the Tab Immediately",
+      "title": "Fake CAPTCHA Scam Tricks You Into Running Malware \u2014 Close the Tab Immediately",
       "tag": "Daily Brief",
-      "excerpt": "A fake CAPTCHA scam called ClickFix is spreading on compromised websites. It looks like a normal \"I'm not a robot\" checkbox, but after you click it, the page secretly copies a malicious command to your clipboard. Then it tells you to press Windows+R, paste, and hit Enter — which ",
+      "excerpt": "A fake CAPTCHA scam called ClickFix is spreading on compromised websites. It looks like a normal \"I'm not a robot\" checkbox, but after you click it, the page secretly copies a malicious command to your clipboard. Then it tells you to press Windows+R, paste, and hit Enter \u2014 which ",
       "tags": [
         "#DailyBrief",
         "#OnyxSystems",
@@ -78,7 +96,7 @@
       "id": "onyx-2026-12-04-daily-brief-auto",
       "type": "newsletter",
       "date": "2026-12-04",
-      "title": "AI Voice Cloning Scams Are Calling — FBI Warns $893M in Losses",
+      "title": "AI Voice Cloning Scams Are Calling \u2014 FBI Warns $893M in Losses",
       "tag": "Daily Brief",
       "excerpt": "Scammers use AI to clone voices of loved ones in seconds. Hang up and call back on a known number. Report at ic3.gov",
       "tags": [
@@ -87,34 +105,71 @@
         "#LakeCityFL",
         "#ComputerRepair"
       ]
-    },
-    {
-      "id": "onyx-2026-12-03-daily-brief-auto",
-      "type": "newsletter",
-      "date": "2026-12-03",
-      "title": "Fake Antivirus Renewal Emails Are Back — Don't Click",
-      "tag": "Daily Brief",
-      "excerpt": "Delete the email. If worried, open your antivirus program directly (click its icon near the clock) and check status there. Never click a renewal link in an email — real companies (Norton, McAfee, Microsoft) never ask for credit card info by email.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#DailyBrief"
-      ],
-      "image": "assets/img/news/2026-12-03-composite.jpg",
-      "comic": "assets/img/news/2026-12-03-comic-square.jpg",
-      "read_more": "#contact"
     }
   ],
   "posts": [
     {
+      "id": "onyx-tech-2026-12-07-post4",
+      "type": "news",
+      "date": "2026-12-07",
+      "title": "Firefox 161.0.1 Fixes Mac WebGL, Linux KDE Memory Leak, and Print Issues \u2014 Free at firefox.com",
+      "tag": "Tech Note",
+      "summary": "Firefox 161.0.1 (released December 2) fixes WebGL not working on older Macs (Mac mini Late 2014, 2015 MacBook Pro/Air), a severe memory leak on Linux KDE Plasma with AMD graphics, and images with CSS filters not printing. Update via the menu: Help > About Firefox.",
+      "truth": "Firefox gets overlooked because Chrome dominates, but it's the only major browser that's fully open-source and nonprofit-backed. The Mac WebGL fix alone matters \u2014 if you're on a 2014-2015 Mac, games and 3D sites just broke without this update. The Linux memory leak could crash your whole desktop session. These aren't theoretical bugs.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "onyx-tech-2026-12-07-post3",
+      "type": "news",
+      "date": "2026-12-07",
+      "title": "Rapid Fiber Now Available to All SVEC Members Across North Florida \u2014 Check at rapid-fiber.com",
+      "tag": "Local",
+      "summary": "Suwannee Valley Electric Cooperative's $93 million Rapid Fiber project is complete. 100% fiber-to-the-home internet is now available to all SVEC members across rural North Florida. Check availability and sign up at rapid-fiber.com or svec-coop.com/rapid-fiber-internet.",
+      "truth": "For years, rural North Florida had two choices: slow DSL or expensive satellite. Rapid Fiber changes that \u2014 it's a co-op built fiber network, not a big corporation cherry-picking profitable neighborhoods. Symmetrical gigabit speeds, no data caps, local support. If you're an SVEC member and still on DSL, you're leaving performance on the table.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "onyx-tech-2026-12-07-post2",
+      "type": "news",
+      "date": "2026-12-07",
+      "title": "Chrome 158 Patches 21 Critical Graphics Flaws \u2014 Update Now via Help > About Google Chrome",
+      "tag": "Tech Note",
+      "summary": "Chrome 158 fixes 229 security holes, including 21 critical flaws in the ANGLE graphics engine used for 3D web content. Open Chrome, click the three-dot menu, choose Help, then About Google Chrome to check and install the update.",
+      "truth": "Most people ignore browser updates until something breaks. The 21 critical flaws are in the graphics engine \u2014 that's the part that runs every game, video, and animation in your browser. Attackers love graphics bugs because they run in a privileged process with direct access to your GPU drivers. Updating takes 30 seconds. Not updating risks everything.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
       "id": "onyx-2026-12-06-post-1",
       "type": "news",
       "date": "2026-12-06",
-      "title": "CISA Flags Actively Exploited Acronis Backup Flaw — Update Now at acronis.com",
+      "title": "CISA Flags Actively Exploited Acronis Backup Flaw \u2014 Update Now at acronis.com",
       "tag": "Tech Note",
-      "summary": "Acronis Backup users should update immediately — CISA added the vulnerability to its Known Exploited Vulnerabilities Catalog on December 3, 2026. Download the patch from acronis.com or run the Acronis updater inside the app.",
-      "truth": "Most people think backup software is the last thing that needs a security patch. The honest answer is — backup tools run with the highest privileges on your system. If attackers compromise Acronis, they own everything you've backed up. I see this overlooked constantly.",
+      "summary": "Acronis Backup users should update immediately \u2014 CISA added the vulnerability to its Known Exploited Vulnerabilities Catalog on December 3, 2026. Download the patch from acronis.com or run the Acronis updater inside the app.",
+      "truth": "Most people think backup software is the last thing that needs a security patch. The honest answer is \u2014 backup tools run with the highest privileges on your system. If attackers compromise Acronis, they own everything you've backed up. I see this overlooked constantly.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -127,8 +182,8 @@
       "date": "2026-12-05",
       "title": "Clay Electric Outage Texts Tell You the Power Is Out Before Your Neighbor Knows",
       "tag": "Local",
-      "summary": "Sign up free at clayelectric.com/outage-center — get texts when the power goes out and when it is back in Columbia County.",
-      "truth": "Florida storms knock out power. The customers who sign up for outage texts know when to unplug their computers before the surge hits. I help customers sign up for Clay Electric outage texts at clayelectric.com/outage-center and set up surge protectors — APC SurgeArrest from Home Depot or Lowes. Free surge protector check with any repair. We'll make sure your gear is protected. 📍 757 SW State Rd 247, Lake City | 📞 (386) 755-7772",
+      "summary": "Sign up free at clayelectric.com/outage-center \u2014 get texts when the power goes out and when it is back in Columbia County.",
+      "truth": "Florida storms knock out power. The customers who sign up for outage texts know when to unplug their computers before the surge hits. I help customers sign up for Clay Electric outage texts at clayelectric.com/outage-center and set up surge protectors \u2014 APC SurgeArrest from Home Depot or Lowes. Free surge protector check with any repair. We'll make sure your gear is protected. \ud83d\udccd 757 SW State Rd 247, Lake City | \ud83d\udcde (386) 755-7772",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -138,55 +193,31 @@
       ]
     },
     {
-      "id": "onyx-2026-12-04-news-4",
-      "type": "news",
-      "date": "2026-12-04",
-      "title": "Xfinity Fiber Just Reached 3,300 More Homes in Columbia County — Check If Your Address Qualifies",
-      "tag": "Local",
-      "summary": "Comcast expanded fiber to Ellisville, Fort White, Mikesville, and surrounding areas. Check your address at xfinity.com or call 1-800-XFINITY",
-      "truth": "Fiber is the only internet that doesn't slow down when everyone's home — if it's on your street, get it",
+      "id": "onyx-tech-2026-12-07-post5",
+      "type": "tip",
+      "date": "2026-12-07",
+      "title": "Windows 11 Clipboard History (Win+V) Stores 25 Items Free \u2014 Never Lose Copied Text Again",
+      "tag": "Tech Tip",
+      "summary": "Press Windows+V to open clipboard history. Click \"Turn on\" to enable. It stores up to 25 items (text, links, images), lets you pin favorites, and syncs across your Windows devices. Configure at Settings > System > Clipboard.",
+      "truth": "Everyone has accidentally copied over something important and lost it forever. Clipboard History is built into Windows 11, free, and most people don't know it exists. I show this to customers and they use it daily \u2014 pinning their email address, common replies, reference numbers. It's the single most useful Windows feature nobody uses.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
         "#ComputerRepair"
-      ]
-    },
-    {
-      "id": "onyx-2026-12-04-news-3",
-      "type": "news",
-      "date": "2026-12-04",
-      "title": "Check If Your Email Was in a Data Breach Free — Have I Been Pwned Scans Billions of Records",
-      "tag": "Security",
-      "summary": "Go to haveibeenpwned.com and enter your email. It checks 17+ billion breached records instantly. Free, no account needed",
-      "truth": "Most people have no idea their email is in multiple breaches — checking takes 10 seconds and tells you which passwords to change",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ]
-    },
-    {
-      "id": "onyx-2026-12-04-news-2",
-      "type": "news",
-      "date": "2026-12-04",
-      "title": "Stop Reusing Passwords — Bitwarden Is the Free Open-Source Manager That Syncs Everywhere",
-      "tag": "Security",
-      "summary": "Bitwarden stores unlimited passwords free and syncs across Windows, Mac, Linux, and phones. Download at bitwarden.com or the Microsoft Store",
-      "truth": "I see hacked accounts every week from reused passwords — a password manager is the single best fix",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ]
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
     },
     {
       "id": "onyx-2026-12-06-post-2",
       "type": "tip",
       "date": "2026-12-06",
-      "title": "Firefox 161 Adds Fire Button to Delete History Fast Plus Credit Card Autofill — Free at firefox.com",
+      "title": "Firefox 161 Adds Fire Button to Delete History Fast Plus Credit Card Autofill \u2014 Free at firefox.com",
       "tag": "Tech Tip",
-      "summary": "Firefox 161 released November 24, 2026 adds a toolbar Fire button to wipe browsing data in one click, saves credit card security codes for faster checkout, and lists tab groups in the app menu. Update free at firefox.com or click Menu → Help → About Firefox.",
-      "truth": "People stick with Chrome because it's what came on their PC. The honest answer is — Firefox now blocks trackers by default, has a free built-in VPN, and this Fire button makes privacy cleanup actually convenient. I switch customers to Firefox and they wonder why they waited.",
+      "summary": "Firefox 161 released November 24, 2026 adds a toolbar Fire button to wipe browsing data in one click, saves credit card security codes for faster checkout, and lists tab groups in the app menu. Update free at firefox.com or click Menu \u2192 Help \u2192 About Firefox.",
+      "truth": "People stick with Chrome because it's what came on their PC. The honest answer is \u2014 Firefox now blocks trackers by default, has a free built-in VPN, and this Fire button makes privacy cleanup actually convenient. I switch customers to Firefox and they wonder why they waited.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -199,8 +230,8 @@
       "date": "2026-12-05",
       "title": "Microsoft PC Manager Is the Free Windows Cleanup Tool That Bundles Everything in One Click",
       "tag": "Tech Tip",
-      "summary": "Download Microsoft PC Manager free from pcmanager.microsoft.com or Microsoft Store — one-click cleanup, storage sense, pop-up management, health checkup, and built-in Windows tools.",
-      "truth": "People pay for CCleaner and registry cleaners that can break Windows. Microsoft's own tool is free, safe, and does the same thing without the risk. I install Microsoft PC Manager from the Microsoft Store on every tune-up. One click runs Storage Sense, manages pop-ups, checks health, and opens all the built-in Windows tools. Free PC health check with any service. We'll run Microsoft PC Manager and show you the results. 📍 757 SW State Rd 247, Lake City | 📞 (386) 755-7772",
+      "summary": "Download Microsoft PC Manager free from pcmanager.microsoft.com or Microsoft Store \u2014 one-click cleanup, storage sense, pop-up management, health checkup, and built-in Windows tools.",
+      "truth": "People pay for CCleaner and registry cleaners that can break Windows. Microsoft's own tool is free, safe, and does the same thing without the risk. I install Microsoft PC Manager from the Microsoft Store on every tune-up. One click runs Storage Sense, manages pop-ups, checks health, and opens all the built-in Windows tools. Free PC health check with any service. We'll run Microsoft PC Manager and show you the results. \ud83d\udccd 757 SW State Rd 247, Lake City | \ud83d\udcde (386) 755-7772",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -213,10 +244,10 @@
       "id": "onyx-tech-2026-12-05-post4",
       "type": "tip",
       "date": "2026-12-05",
-      "title": "Stop Paying for Backup Software — Veeam Agent Free and Macrium Reflect Free Protect Your Files",
+      "title": "Stop Paying for Backup Software \u2014 Veeam Agent Free and Macrium Reflect Free Protect Your Files",
       "tag": "Tech Tip",
-      "summary": "Download Veeam Agent Free at veeam.com or Macrium Reflect Free at macrium.com — both make full system images free.",
-      "truth": "I've seen too many people lose everything — photos, tax returns, business files — because they didn't back up. Free tools exist. There's no excuse. I set up Macrium Reflect Free for full drive images on a USB drive, scheduled weekly. For business clients, Veeam Agent Free with a NAS. Both free. Both work. Free backup setup consultation. Bring in your external drive and we'll configure it. 📍 757 SW State Rd 247, Lake City | 📞 (386) 755-7772",
+      "summary": "Download Veeam Agent Free at veeam.com or Macrium Reflect Free at macrium.com \u2014 both make full system images free.",
+      "truth": "I've seen too many people lose everything \u2014 photos, tax returns, business files \u2014 because they didn't back up. Free tools exist. There's no excuse. I set up Macrium Reflect Free for full drive images on a USB drive, scheduled weekly. For business clients, Veeam Agent Free with a NAS. Both free. Both work. Free backup setup consultation. Bring in your external drive and we'll configure it. \ud83d\udccd 757 SW State Rd 247, Lake City | \ud83d\udcde (386) 755-7772",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -229,10 +260,10 @@
       "id": "onyx-tech-2026-12-05-post2",
       "type": "tip",
       "date": "2026-12-05",
-      "title": "Firefox 161.0.1 Fixes WebGL on Older Macs and PDF Printing — Free Update at firefox.com",
+      "title": "Firefox 161.0.1 Fixes WebGL on Older Macs and PDF Printing \u2014 Free Update at firefox.com",
       "tag": "Tech Tip",
-      "summary": "Update Firefox free at firefox.com or Settings → About Firefox — version 161.0.1 released December 2, 2026 fixes WebGL on older Macs, PDF printing failures, and a severe Linux KDE Plasma/Wayland memory leak on AMD graphics.",
-      "truth": "Most people ignore browser updates until something breaks. I see it every week — a customer comes in with a \"broken\" computer and it's just an outdated browser. I update every customer's browser to the latest version during tune-ups. Firefox auto-updates, but I verify it at firefox.com or Help → About Firefox. Free browser check with any service. We'll make sure your browser is current and secure. 📍 757 SW State Rd 247, Lake City | 📞 (386) 755-7772",
+      "summary": "Update Firefox free at firefox.com or Settings \u2192 About Firefox \u2014 version 161.0.1 released December 2, 2026 fixes WebGL on older Macs, PDF printing failures, and a severe Linux KDE Plasma/Wayland memory leak on AMD graphics.",
+      "truth": "Most people ignore browser updates until something breaks. I see it every week \u2014 a customer comes in with a \"broken\" computer and it's just an outdated browser. I update every customer's browser to the latest version during tune-ups. Firefox auto-updates, but I verify it at firefox.com or Help \u2192 About Firefox. Free browser check with any service. We'll make sure your browser is current and secure. \ud83d\udccd 757 SW State Rd 247, Lake City | \ud83d\udcde (386) 755-7772",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -240,314 +271,217 @@
         "#Firefox",
         "#BrowserSecurity"
       ]
-    },
-    {
-      "id": "onyx-2026-12-03-post-5",
-      "type": "tip",
-      "date": "2026-12-03",
-      "title": "Stop Paying for WinZip — 7-Zip 26.06 Is Free Opens Everything and Compresses Better",
-      "tag": "Tech Tip",
-      "summary": "7-Zip 26.06 (released November 6, 2026) is a free, open-source file archiver that opens 7z, ZIP, RAR, TAR, ISO, and 40+ more formats. It compresses 2–10% better than WinZip and includes AES-256 encryption. Download at 7-zip.org or github.com/ip7z/7zip/releases/tag/26.06.",
-      "truth": "I've seen customers pay $30–50 for WinZip when 7-Zip does more for free. The only reason to buy is if you need a prettier interface — 7-Zip's is utilitarian but powerful. Right-click > 7-Zip > Extract Here is all most people ever need.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#7Zip",
-        "#FreeSoftware"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
     }
   ],
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "word": {
-    "word": "Backup",
+    "word": "Uptime",
     "pos": "noun",
-    "definition": "A second copy of your files kept separate from the originals so a crash isn't a catastrophe.",
-    "example": "Her photos survived the flood because of a real backup.",
-    "date": "2026-12-03"
+    "definition": "How long a system has been running without a crash or reboot \u2014 a measure of reliability.",
+    "example": "The server hit 400 days of uptime.",
+    "date": "2026-12-07"
   },
   "crossword": {
-    "title": "Math R1",
-    "size": 30,
+    "title": "Math Terms",
+    "size": 25,
     "grid": [
-      "...................d..........",
-      "...................i..........",
-      "...................v..........",
-      "...................i..........",
-      "...................s..........",
-      "..........quart....i..........",
-      ".............a.c...o..........",
-      "............addition..........",
-      ".............i.r..............",
-      ".............u.c..............",
-      ".............square...........",
-      ".........g.c...m..............",
-      ".........r.e...f..............",
-      ".........a.n...e..............",
-      ".........math..r..............",
-      "...........i...e..............",
-      "...........m...n..............",
-      "...........e.g.c..k...........",
-      ".........o.trapezoid..........",
-      ".......ounce.l....l...........",
-      ".....p...e.r.l...ton..........",
-      ".....y......pound.g...........",
-      ".....r.......n...area.........",
-      ".....algebra......a...........",
-      ".....m.....x..decimal.........",
-      "coordinate.i.....n...a........",
-      ".....d.....subtraction........",
-      ".................h...g........",
-      ".....................l........",
-      ".....................e........"
+      "......binAry.............",
+      ".........n...............",
+      ".........g...............",
+      "........algorithm........",
+      ".........e..e............",
+      "....s....square..........",
+      "....a.......l............",
+      "f...m..a....-......e.....",
+      "r...p..v....n......q.....",
+      "absolute-vAlue..A..u.....",
+      "c.u.e..r..x.m...l..a.....",
+      "t.m....a..i.b...g..t.d...",
+      "i......g..s.e.coefficient",
+      "o......e....r...b..o.g...",
+      "n..........Ms-Gordon.i...",
+      "................a..s.t...",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      "........................."
     ],
     "clues": {
       "across": [
         {
-          "num": 2,
-          "row": 6,
-          "col": 11,
-          "len": 5,
-          "answer": "quart",
-          "clue": "quart"
+          "num": 1,
+          "row": 1,
+          "col": 7,
+          "len": 6,
+          "answer": "binAry",
+          "clue": "number that only uses numbers 0-1"
         },
         {
-          "num": 5,
-          "row": 8,
-          "col": 13,
-          "len": 8,
-          "answer": "addition",
-          "clue": "addition"
+          "num": 3,
+          "row": 4,
+          "col": 9,
+          "len": 9,
+          "answer": "algorithm",
+          "clue": "sequence of instructions"
         },
         {
           "num": 6,
-          "row": 11,
-          "col": 14,
+          "row": 6,
+          "col": 10,
           "len": 6,
           "answer": "square",
-          "clue": "square"
+          "clue": "number that multiplied by itself gives the original number"
         },
         {
-          "num": 9,
-          "row": 15,
-          "col": 10,
-          "len": 4,
-          "answer": "math",
-          "clue": "math"
+          "num": 10,
+          "row": 10,
+          "col": 1,
+          "len": 14,
+          "answer": "absolute-vAlue",
+          "clue": "always a positive number, distance of a number from 0"
         },
         {
-          "num": 13,
-          "row": 19,
-          "col": 12,
-          "len": 9,
-          "answer": "trapezoid",
-          "clue": "trapezoid"
-        },
-        {
-          "num": 14,
-          "row": 20,
-          "col": 8,
-          "len": 5,
-          "answer": "ounce",
-          "clue": "ounce"
+          "num": 15,
+          "row": 13,
+          "col": 15,
+          "len": 11,
+          "answer": "coefficient",
+          "clue": "number or quantity placed on a variable"
         },
         {
           "num": 16,
-          "row": 21,
-          "col": 18,
-          "len": 3,
-          "answer": "ton",
-          "clue": "ton"
-        },
-        {
-          "num": 17,
-          "row": 22,
-          "col": 13,
-          "len": 5,
-          "answer": "pound",
-          "clue": "pound"
-        },
-        {
-          "num": 18,
-          "row": 23,
-          "col": 18,
-          "len": 4,
-          "answer": "area",
-          "clue": "area"
-        },
-        {
-          "num": 19,
-          "row": 24,
-          "col": 6,
-          "len": 7,
-          "answer": "algebra",
-          "clue": "algebra"
-        },
-        {
-          "num": 21,
-          "row": 25,
-          "col": 15,
-          "len": 7,
-          "answer": "decimal",
-          "clue": "decimal"
-        },
-        {
-          "num": 23,
-          "row": 26,
-          "col": 1,
-          "len": 10,
-          "answer": "coordinate",
-          "clue": "coordinate"
-        },
-        {
-          "num": 25,
-          "row": 27,
+          "row": 15,
           "col": 12,
-          "len": 11,
-          "answer": "subtraction",
-          "clue": "subtraction"
+          "len": 9,
+          "answer": "Ms-Gordon",
+          "clue": "best math teacher at RHS"
         }
       ],
       "down": [
         {
-          "num": 1,
+          "num": 2,
           "row": 1,
-          "col": 20,
-          "len": 8,
-          "answer": "division",
-          "clue": "division"
-        },
-        {
-          "num": 3,
-          "row": 6,
-          "col": 14,
+          "col": 10,
           "len": 6,
-          "answer": "radius",
-          "clue": "radius"
+          "answer": "Angles",
+          "clue": "acute, obtuse and right"
         },
         {
           "num": 4,
-          "row": 7,
-          "col": 16,
-          "len": 13,
-          "answer": "circumference",
-          "clue": "circumference"
+          "row": 4,
+          "col": 13,
+          "len": 12,
+          "answer": "real-numbers",
+          "clue": "double struck R"
+        },
+        {
+          "num": 5,
+          "row": 6,
+          "col": 5,
+          "len": 6,
+          "answer": "sample",
+          "clue": "a section of data from a larger group of data"
         },
         {
           "num": 7,
-          "row": 12,
-          "col": 10,
-          "len": 4,
-          "answer": "gram",
-          "clue": "gram"
+          "row": 8,
+          "col": 1,
+          "len": 8,
+          "answer": "fraction",
+          "clue": "represents part of a whole"
         },
         {
           "num": 8,
-          "row": 12,
-          "col": 12,
-          "len": 10,
-          "answer": "centimeter",
-          "clue": "centimeter"
+          "row": 8,
+          "col": 8,
+          "len": 7,
+          "answer": "average",
+          "clue": "value that best represents a set of data"
         },
         {
-          "num": 10,
-          "row": 18,
-          "col": 14,
-          "len": 6,
-          "answer": "gallon",
-          "clue": "gallon"
+          "num": 9,
+          "row": 8,
+          "col": 20,
+          "len": 9,
+          "answer": "equations",
+          "clue": "math sentences"
         },
         {
           "num": 11,
-          "row": 18,
-          "col": 19,
-          "len": 8,
-          "answer": "kilogram",
-          "clue": "kilogram"
+          "row": 10,
+          "col": 3,
+          "len": 3,
+          "answer": "sum",
+          "clue": "result of numbers two number together"
         },
         {
           "num": 12,
-          "row": 19,
-          "col": 10,
-          "len": 3,
-          "answer": "one",
-          "clue": "one"
+          "row": 10,
+          "col": 11,
+          "len": 4,
+          "answer": "Axis",
+          "clue": "coordinate line on a graph, x or y"
         },
         {
-          "num": 15,
-          "row": 21,
-          "col": 6,
+          "num": 13,
+          "row": 10,
+          "col": 17,
           "len": 7,
-          "answer": "pyramid",
-          "clue": "pyramid"
+          "answer": "Algebra",
+          "clue": "the math of shapes and numbers"
         },
         {
-          "num": 20,
-          "row": 24,
-          "col": 12,
-          "len": 4,
-          "answer": "axis",
-          "clue": "axis"
-        },
-        {
-          "num": 22,
-          "row": 25,
-          "col": 18,
-          "len": 4,
-          "answer": "inch",
-          "clue": "inch"
-        },
-        {
-          "num": 24,
-          "row": 26,
+          "num": 14,
+          "row": 12,
           "col": 22,
           "len": 5,
-          "answer": "angle",
-          "clue": "angle"
+          "answer": "digit",
+          "clue": "single numerical symbol"
         }
       ]
     },
     "category": "math",
-    "source_url": "https://crosswordlabs.com/view/math-r1",
-    "slug": "math-r1",
-    "fetched_at": "2026-07-14T19:11:24.630826+00:00",
-    "date": "2026-12-03"
+    "source_url": "https://crosswordlabs.com/view/math-terms-642",
+    "slug": "math-terms-642",
+    "fetched_at": "2026-07-14T19:22:51.258503+00:00",
+    "date": "2026-12-07"
   },
   "trivia": {
-    "q": "What does 'HTTP' stand for?",
-    "a": "HyperText Transfer Protocol — the rulebook your browser uses to fetch web pages.",
-    "category": "Web",
-    "date": "2026-12-03"
+    "q": "Roughly how many characters can a 7-bit ASCII code encode?",
+    "a": "128 \u2014 enough for English letters, digits, and basic punctuation.",
+    "category": "Basics",
+    "date": "2026-12-07"
   },
   "joke": {
-    "q": "Why did the computer go to the doctor?",
-    "a": "Because it had a virus... and a bad case of the slows.",
-    "date": "2026-12-03"
+    "q": "Why do Macs make great friends?",
+    "a": "They never crash on you... well, almost never. We still love fixing the ones that do.",
+    "date": "2026-12-07"
   },
   "poll": {
     "poll": {
-      "weekOf": "2026-11-29",
-      "question": "What scares you most about your PC?",
+      "weekOf": "2026-12-06",
+      "question": "Best time for a house call?",
       "options": [
         {
-          "id": "lose",
-          "label": "Losing my files"
+          "id": "morning",
+          "label": "Morning"
         },
         {
-          "id": "hack",
-          "label": "Getting hacked"
+          "id": "after5",
+          "label": "After 5 PM"
         },
         {
-          "id": "slow",
-          "label": "It dying suddenly"
+          "id": "weekend",
+          "label": "Weekend"
         },
         {
-          "id": "cost",
-          "label": "A big repair bill"
+          "id": "drop",
+          "label": "I'll drop it off"
         }
       ]
     }
