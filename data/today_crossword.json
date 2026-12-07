@@ -1,169 +1,170 @@
 {
-  "title": "Math & Science Crossword",
-  "size": 24,
+  "title": "Math Terms",
+  "size": 25,
   "grid": [
-    ".............M..........",
-    ".......H.....a..G.A.....",
-    "......Mathematician.....",
-    ".......r.....h..l.s.....",
-    ".......r..C.....p.w.....",
-    "......Biology...i.e.....",
-    ".......s..l...Honors....",
-    "......C...l.......s.....",
-    "......Answers...........",
-    "......l...g.............",
-    "......c..Pencil.........",
-    "......u.................",
-    "....CalculatoR..........",
-    "......u......u..........",
-    "GogglEs......l..........",
-    ".....x..Mitchell........",
-    ".....p.......r..........",
-    ".....e..................",
-    ".....r..................",
-    ".....i..................",
-    ".....m..................",
-    ".....e..................",
-    ".....n..................",
-    ".....t.................."
+    "......binAry.............",
+    ".........n...............",
+    ".........g...............",
+    "........algorithm........",
+    ".........e..e............",
+    "....s....square..........",
+    "....a.......l............",
+    "f...m..a....-......e.....",
+    "r...p..v....n......q.....",
+    "absolute-vAlue..A..u.....",
+    "c.u.e..r..x.m...l..a.....",
+    "t.m....a..i.b...g..t.d...",
+    "i......g..s.e.coefficient",
+    "o......e....r...b..o.g...",
+    "n..........Ms-Gordon.i...",
+    "................a..s.t...",
+    ".........................",
+    ".........................",
+    ".........................",
+    ".........................",
+    ".........................",
+    ".........................",
+    ".........................",
+    ".........................",
+    "........................."
   ],
   "clues": {
     "across": [
       {
-        "num": 5,
-        "row": 3,
+        "num": 1,
+        "row": 1,
         "col": 7,
-        "len": 13,
-        "answer": "Mathematician",
-        "clue": "A job for people good at math"
-      },
-      {
-        "num": 7,
-        "row": 6,
-        "col": 7,
-        "len": 7,
-        "answer": "Biology",
-        "clue": "A science course"
-      },
-      {
-        "num": 8,
-        "row": 7,
-        "col": 15,
         "len": 6,
-        "answer": "Honors",
-        "clue": "Harder than regular classes"
+        "answer": "binAry",
+        "clue": "number that only uses numbers 0-1"
+      },
+      {
+        "num": 3,
+        "row": 4,
+        "col": 9,
+        "len": 9,
+        "answer": "algorithm",
+        "clue": "sequence of instructions"
+      },
+      {
+        "num": 6,
+        "row": 6,
+        "col": 10,
+        "len": 6,
+        "answer": "square",
+        "clue": "number that multiplied by itself gives the original number"
       },
       {
         "num": 10,
-        "row": 9,
-        "col": 7,
-        "len": 7,
-        "answer": "Answers",
-        "clue": "should be 1 word; Clues should not be questions."
-      },
-      {
-        "num": 11,
-        "row": 11,
-        "col": 10,
-        "len": 6,
-        "answer": "Pencil",
-        "clue": "Arrive to math class with a ____"
-      },
-      {
-        "num": 12,
-        "row": 13,
-        "col": 5,
-        "len": 10,
-        "answer": "CalculatoR",
-        "clue": "Item used for solving math problems"
-      },
-      {
-        "num": 14,
-        "row": 15,
+        "row": 10,
         "col": 1,
-        "len": 7,
-        "answer": "GogglEs",
-        "clue": "Used to protect your eyes during science experiments"
+        "len": 14,
+        "answer": "absolute-vAlue",
+        "clue": "always a positive number, distance of a number from 0"
+      },
+      {
+        "num": 15,
+        "row": 13,
+        "col": 15,
+        "len": 11,
+        "answer": "coefficient",
+        "clue": "number or quantity placed on a variable"
       },
       {
         "num": 16,
-        "row": 16,
-        "col": 9,
-        "len": 8,
-        "answer": "Mitchell",
-        "clue": "Chemistry teacher"
+        "row": 15,
+        "col": 12,
+        "len": 9,
+        "answer": "Ms-Gordon",
+        "clue": "best math teacher at RHS"
       }
     ],
     "down": [
       {
-        "num": 1,
-        "row": 1,
-        "col": 14,
-        "len": 4,
-        "answer": "Math",
-        "clue": "Science, technology, engineering, and ____"
-      },
-      {
         "num": 2,
-        "row": 2,
-        "col": 8,
+        "row": 1,
+        "col": 10,
         "len": 6,
-        "answer": "Harris",
-        "clue": "Geometry teacher"
-      },
-      {
-        "num": 3,
-        "row": 2,
-        "col": 17,
-        "len": 6,
-        "answer": "Gilpin",
-        "clue": "Integrated Science teacher"
+        "answer": "Angles",
+        "clue": "acute, obtuse and right"
       },
       {
         "num": 4,
-        "row": 2,
-        "col": 19,
-        "len": 7,
-        "answer": "Answers",
-        "clue": "Clues"
+        "row": 4,
+        "col": 13,
+        "len": 12,
+        "answer": "real-numbers",
+        "clue": "double struck R"
       },
       {
-        "num": 6,
-        "row": 5,
-        "col": 11,
+        "num": 5,
+        "row": 6,
+        "col": 5,
+        "len": 6,
+        "answer": "sample",
+        "clue": "a section of data from a larger group of data"
+      },
+      {
+        "num": 7,
+        "row": 8,
+        "col": 1,
+        "len": 8,
+        "answer": "fraction",
+        "clue": "represents part of a whole"
+      },
+      {
+        "num": 8,
+        "row": 8,
+        "col": 8,
         "len": 7,
-        "answer": "College",
-        "clue": "A place to become a math/science teacher"
+        "answer": "average",
+        "clue": "value that best represents a set of data"
       },
       {
         "num": 9,
         "row": 8,
-        "col": 7,
-        "len": 8,
-        "answer": "CAlculus",
-        "clue": "Senior math course"
+        "col": 20,
+        "len": 9,
+        "answer": "equations",
+        "clue": "math sentences"
+      },
+      {
+        "num": 11,
+        "row": 10,
+        "col": 3,
+        "len": 3,
+        "answer": "sum",
+        "clue": "result of numbers two number together"
+      },
+      {
+        "num": 12,
+        "row": 10,
+        "col": 11,
+        "len": 4,
+        "answer": "Axis",
+        "clue": "coordinate line on a graph, x or y"
       },
       {
         "num": 13,
-        "row": 13,
-        "col": 14,
-        "len": 5,
-        "answer": "Ruler",
-        "clue": "Used for measuring things"
+        "row": 10,
+        "col": 17,
+        "len": 7,
+        "answer": "Algebra",
+        "clue": "the math of shapes and numbers"
       },
       {
-        "num": 15,
-        "row": 15,
-        "col": 6,
-        "len": 10,
-        "answer": "Experiment",
-        "clue": "A scientific procedure to test a hypothesis"
+        "num": 14,
+        "row": 12,
+        "col": 22,
+        "len": 5,
+        "answer": "digit",
+        "clue": "single numerical symbol"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math-science-crossword",
-  "slug": "math-science-crossword",
-  "fetched_at": "2026-07-14T19:10:29.702007+00:00",
-  "date": "2026-12-06"
+  "source_url": "https://crosswordlabs.com/view/math-terms-642",
+  "slug": "math-terms-642",
+  "fetched_at": "2026-07-14T19:22:51.258503+00:00",
+  "date": "2026-12-07"
 }
