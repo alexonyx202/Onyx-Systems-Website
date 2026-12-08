@@ -198,6 +198,7 @@ KNOWN_PRODUCTS = [
     # crucial.com, download and run the scanner). Added while keeping the headline
     # intact — the brand name simply was not in the whitelist yet.
     "crucial", "crucial.com", "crucial system scanner",
+    "sharex",
     # Extended 2026-10-12: Today's Onyx Tech Notes real products (named + obtain method stated).
     "zammad", "cisa", "clay electric", "clayelectric",
     # Extended 2026-10-13: Today's Onyx Tech Notes real products (named + obtain method stated).
