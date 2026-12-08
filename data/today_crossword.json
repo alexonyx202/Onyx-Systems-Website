@@ -1,170 +1,206 @@
 {
   "title": "Math Terms",
-  "size": 25,
+  "size": 29,
   "grid": [
-    "......binAry.............",
-    ".........n...............",
-    ".........g...............",
-    "........algorithm........",
-    ".........e..e............",
-    "....s....square..........",
-    "....a.......l............",
-    "f...m..a....-......e.....",
-    "r...p..v....n......q.....",
-    "absolute-vAlue..A..u.....",
-    "c.u.e..r..x.m...l..a.....",
-    "t.m....a..i.b...g..t.d...",
-    "i......g..s.e.coefficient",
-    "o......e....r...b..o.g...",
-    "n..........Ms-Gordon.i...",
-    "................a..s.t...",
-    ".........................",
-    ".........................",
-    ".........................",
-    ".........................",
-    ".........................",
-    ".........................",
-    ".........................",
-    ".........................",
-    "........................."
+    "...............q.............",
+    "...............u.........b...",
+    "...............o...d..o..i...",
+    "...............t...input.l...",
+    ".......i.......i...v..t..l...",
+    ".......n.......e...i..p..i...",
+    ".......t.d.....n...s..u..o...",
+    ".......e.i..multiplication...",
+    ".......g.v..u......o.........",
+    ".......e.i..LCM....n.........",
+    "......product................",
+    "..B......e..i................",
+    "..equation..p.H..............",
+    "..D...r..d.place.............",
+    "..million...e.F..............",
+    "..A...l......................",
+    "..S...l......................",
+    "...divisor...................",
+    "......o......................",
+    "pattern......................",
+    "....x........................",
+    "....p........................",
+    "....r........................",
+    "....e........................",
+    "....s........................",
+    "....s........................",
+    "....i........................",
+    "....o........................",
+    "....n........................"
   ],
   "clues": {
     "across": [
       {
-        "num": 1,
-        "row": 1,
-        "col": 7,
-        "len": 6,
-        "answer": "binAry",
-        "clue": "number that only uses numbers 0-1"
-      },
-      {
-        "num": 3,
-        "row": 4,
-        "col": 9,
-        "len": 9,
-        "answer": "algorithm",
-        "clue": "sequence of instructions"
-      },
-      {
-        "num": 6,
-        "row": 6,
-        "col": 10,
-        "len": 6,
-        "answer": "square",
-        "clue": "number that multiplied by itself gives the original number"
-      },
-      {
-        "num": 10,
-        "row": 10,
-        "col": 1,
-        "len": 14,
-        "answer": "absolute-vAlue",
-        "clue": "always a positive number, distance of a number from 0"
-      },
-      {
-        "num": 15,
-        "row": 13,
-        "col": 15,
-        "len": 11,
-        "answer": "coefficient",
-        "clue": "number or quantity placed on a variable"
-      },
-      {
-        "num": 16,
-        "row": 15,
-        "col": 12,
-        "len": 9,
-        "answer": "Ms-Gordon",
-        "clue": "best math teacher at RHS"
-      }
-    ],
-    "down": [
-      {
-        "num": 2,
-        "row": 1,
-        "col": 10,
-        "len": 6,
-        "answer": "Angles",
-        "clue": "acute, obtuse and right"
-      },
-      {
-        "num": 4,
-        "row": 4,
-        "col": 13,
-        "len": 12,
-        "answer": "real-numbers",
-        "clue": "double struck R"
-      },
-      {
         "num": 5,
-        "row": 6,
-        "col": 5,
-        "len": 6,
-        "answer": "sample",
-        "clue": "a section of data from a larger group of data"
-      },
-      {
-        "num": 7,
-        "row": 8,
-        "col": 1,
-        "len": 8,
-        "answer": "fraction",
-        "clue": "represents part of a whole"
+        "row": 4,
+        "col": 20,
+        "len": 5,
+        "answer": "input",
+        "clue": "The number you start with in a math machine"
       },
       {
         "num": 8,
         "row": 8,
-        "col": 8,
-        "len": 7,
-        "answer": "average",
-        "clue": "value that best represents a set of data"
+        "col": 13,
+        "len": 14,
+        "answer": "multiplication",
+        "clue": "Putting equal groups together"
       },
       {
         "num": 9,
-        "row": 8,
-        "col": 20,
-        "len": 9,
-        "answer": "equations",
-        "clue": "math sentences"
+        "row": 10,
+        "col": 13,
+        "len": 3,
+        "answer": "LCM",
+        "clue": "The smallest multiple two or more numbers share"
       },
       {
-        "num": 11,
-        "row": 10,
-        "col": 3,
-        "len": 3,
-        "answer": "sum",
-        "clue": "result of numbers two number together"
+        "num": 10,
+        "row": 11,
+        "col": 7,
+        "len": 7,
+        "answer": "product",
+        "clue": "The answer to a multiplication question"
       },
       {
         "num": 12,
-        "row": 10,
-        "col": 11,
-        "len": 4,
-        "answer": "Axis",
-        "clue": "coordinate line on a graph, x or y"
+        "row": 13,
+        "col": 3,
+        "len": 8,
+        "answer": "equation",
+        "clue": "A math sentence that includes an equals sign"
+      },
+      {
+        "num": 15,
+        "row": 14,
+        "col": 12,
+        "len": 5,
+        "answer": "place",
+        "clue": "value The value of a digit based on where it sits in a number"
+      },
+      {
+        "num": 16,
+        "row": 15,
+        "col": 3,
+        "len": 7,
+        "answer": "million",
+        "clue": "A 1 followed by six zeros"
+      },
+      {
+        "num": 17,
+        "row": 18,
+        "col": 4,
+        "len": 7,
+        "answer": "divisor",
+        "clue": "The number you divide by"
+      },
+      {
+        "num": 18,
+        "row": 20,
+        "col": 1,
+        "len": 7,
+        "answer": "pattern",
+        "clue": "A sequence that follows a rule"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 16,
+        "len": 8,
+        "answer": "quotient",
+        "clue": "The answer to a division question"
+      },
+      {
+        "num": 2,
+        "row": 2,
+        "col": 26,
+        "len": 7,
+        "answer": "billion",
+        "clue": "A 1 followed by nine zeros"
+      },
+      {
+        "num": 3,
+        "row": 3,
+        "col": 20,
+        "len": 8,
+        "answer": "division",
+        "clue": "Splitting a number into equal groups"
+      },
+      {
+        "num": 4,
+        "row": 3,
+        "col": 23,
+        "len": 6,
+        "answer": "output",
+        "clue": "The number you get after the rule in a math machine"
+      },
+      {
+        "num": 6,
+        "row": 5,
+        "col": 8,
+        "len": 7,
+        "answer": "integer",
+        "clue": "A whole number that can be positive, negative, or zero"
+      },
+      {
+        "num": 7,
+        "row": 7,
+        "col": 10,
+        "len": 8,
+        "answer": "dividend",
+        "clue": "The number being divided"
+      },
+      {
+        "num": 8,
+        "row": 8,
+        "col": 13,
+        "len": 8,
+        "answer": "muLtiple",
+        "clue": "A number you get by multiplying a number by whole numbers"
+      },
+      {
+        "num": 11,
+        "row": 12,
+        "col": 3,
+        "len": 6,
+        "answer": "BeDmAS",
+        "clue": "The rule that tells you which order to solve operations in"
       },
       {
         "num": 13,
-        "row": 10,
-        "col": 17,
-        "len": 7,
-        "answer": "Algebra",
-        "clue": "the math of shapes and numbers"
+        "row": 13,
+        "col": 7,
+        "len": 8,
+        "answer": "trillion",
+        "clue": "A 1 followed by twelve zeros"
       },
       {
         "num": 14,
-        "row": 12,
-        "col": 22,
-        "len": 5,
-        "answer": "digit",
-        "clue": "single numerical symbol"
+        "row": 13,
+        "col": 15,
+        "len": 3,
+        "answer": "HcF",
+        "clue": "The biggest factor two or more numbers share"
+      },
+      {
+        "num": 19,
+        "row": 20,
+        "col": 5,
+        "len": 10,
+        "answer": "expression",
+        "clue": "A math sentence without an equals sign"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math-terms-642",
-  "slug": "math-terms-642",
-  "fetched_at": "2026-07-14T19:22:51.258503+00:00",
-  "date": "2026-12-07"
+  "source_url": "https://crosswordlabs.com/view/math-terms-665",
+  "slug": "math-terms-665",
+  "fetched_at": "2026-07-14T19:18:47.717400+00:00",
+  "date": "2026-12-08"
 }
