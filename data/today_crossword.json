@@ -1,206 +1,152 @@
 {
-  "title": "Math Terms",
-  "size": 29,
+  "title": "Math Test Vocabulary And Mabey Something Else",
+  "size": 23,
   "grid": [
-    "...............q.............",
-    "...............u.........b...",
-    "...............o...d..o..i...",
-    "...............t...input.l...",
-    ".......i.......i...v..t..l...",
-    ".......n.......e...i..p..i...",
-    ".......t.d.....n...s..u..o...",
-    ".......e.i..multiplication...",
-    ".......g.v..u......o.........",
-    ".......e.i..LCM....n.........",
-    "......product................",
-    "..B......e..i................",
-    "..equation..p.H..............",
-    "..D...r..d.place.............",
-    "..million...e.F..............",
-    "..A...l......................",
-    "..S...l......................",
-    "...divisor...................",
-    "......o......................",
-    "pattern......................",
-    "....x........................",
-    "....p........................",
-    "....r........................",
-    "....e........................",
-    "....s........................",
-    "....s........................",
-    "....i........................",
-    "....o........................",
-    "....n........................"
+    "difference.............",
+    ".........q.............",
+    ".........u.............",
+    ".........a.............",
+    "......e..t.............",
+    "..s...x..i.............",
+    "..u...p..o.............",
+    "..Mr.Brain.............",
+    "......e.....m..........",
+    "....y.Saayuja..........",
+    "....-.s.....t..........",
+    "...variable.h..........",
+    "....x.o................",
+    "...Winnie..............",
+    "....s..n...............",
+    ".......e...............",
+    ".......q.x.............",
+    ".......u.-.............",
+    ".......a.a.............",
+    ".......l.x.............",
+    "..coefficient..........",
+    ".......t.s.............",
+    ".......y..............."
   ],
   "clues": {
     "across": [
       {
-        "num": 5,
-        "row": 4,
-        "col": 20,
-        "len": 5,
-        "answer": "input",
-        "clue": "The number you start with in a math machine"
+        "num": 1,
+        "row": 1,
+        "col": 1,
+        "len": 10,
+        "answer": "difference",
+        "clue": "the answer to a division problem"
       },
       {
-        "num": 8,
+        "num": 5,
         "row": 8,
-        "col": 13,
-        "len": 14,
-        "answer": "multiplication",
-        "clue": "Putting equal groups together"
+        "col": 3,
+        "len": 2,
+        "answer": "Mr",
+        "clue": ""
+      },
+      {
+        "num": 6,
+        "row": 8,
+        "col": 6,
+        "len": 5,
+        "answer": "Brain",
+        "clue": ""
       },
       {
         "num": 9,
         "row": 10,
-        "col": 13,
-        "len": 3,
-        "answer": "LCM",
-        "clue": "The smallest multiple two or more numbers share"
+        "col": 7,
+        "len": 7,
+        "answer": "Saayuja",
+        "clue": "best person at making crossword:)"
       },
       {
         "num": 10,
-        "row": 11,
-        "col": 7,
-        "len": 7,
-        "answer": "product",
-        "clue": "The answer to a multiplication question"
-      },
-      {
-        "num": 12,
-        "row": 13,
-        "col": 3,
-        "len": 8,
-        "answer": "equation",
-        "clue": "A math sentence that includes an equals sign"
-      },
-      {
-        "num": 15,
-        "row": 14,
-        "col": 12,
-        "len": 5,
-        "answer": "place",
-        "clue": "value The value of a digit based on where it sits in a number"
-      },
-      {
-        "num": 16,
-        "row": 15,
-        "col": 3,
-        "len": 7,
-        "answer": "million",
-        "clue": "A 1 followed by six zeros"
-      },
-      {
-        "num": 17,
-        "row": 18,
+        "row": 12,
         "col": 4,
-        "len": 7,
-        "answer": "divisor",
-        "clue": "The number you divide by"
+        "len": 8,
+        "answer": "variable",
+        "clue": "a letter that is unknown"
       },
       {
-        "num": 18,
-        "row": 20,
-        "col": 1,
-        "len": 7,
-        "answer": "pattern",
-        "clue": "A sequence that follows a rule"
+        "num": 11,
+        "row": 14,
+        "col": 4,
+        "len": 6,
+        "answer": "Winnie",
+        "clue": "the person that is IN LOVE with Jesse"
+      },
+      {
+        "num": 14,
+        "row": 21,
+        "col": 3,
+        "len": 11,
+        "answer": "coefficient",
+        "clue": "the number next to a variable"
       }
     ],
     "down": [
       {
-        "num": 1,
-        "row": 1,
-        "col": 16,
-        "len": 8,
-        "answer": "quotient",
-        "clue": "The answer to a division question"
-      },
-      {
         "num": 2,
-        "row": 2,
-        "col": 26,
-        "len": 7,
-        "answer": "billion",
-        "clue": "A 1 followed by nine zeros"
+        "row": 1,
+        "col": 10,
+        "len": 8,
+        "answer": "equation",
+        "clue": "when a math problem has the answer to it for example 2*2=4"
       },
       {
         "num": 3,
-        "row": 3,
-        "col": 20,
-        "len": 8,
-        "answer": "division",
-        "clue": "Splitting a number into equal groups"
+        "row": 5,
+        "col": 7,
+        "len": 10,
+        "answer": "expreSsion",
+        "clue": "when a math problem does not have the answer for example 2*2"
       },
       {
         "num": 4,
-        "row": 3,
-        "col": 23,
-        "len": 6,
-        "answer": "output",
-        "clue": "The number you get after the rule in a math machine"
-      },
-      {
-        "num": 6,
-        "row": 5,
-        "col": 8,
-        "len": 7,
-        "answer": "integer",
-        "clue": "A whole number that can be positive, negative, or zero"
+        "row": 6,
+        "col": 3,
+        "len": 3,
+        "answer": "suM",
+        "clue": "the answer to an addition problem."
       },
       {
         "num": 7,
-        "row": 7,
-        "col": 10,
-        "len": 8,
-        "answer": "dividend",
-        "clue": "The number being divided"
+        "row": 9,
+        "col": 13,
+        "len": 4,
+        "answer": "math",
+        "clue": "the awesome thing Mr.Brain"
       },
       {
         "num": 8,
-        "row": 8,
-        "col": 13,
-        "len": 8,
-        "answer": "muLtiple",
-        "clue": "A number you get by multiplying a number by whole numbers"
+        "row": 10,
+        "col": 5,
+        "len": 6,
+        "answer": "y-axis",
+        "clue": "the vertical line on a graph or a grid"
       },
       {
-        "num": 11,
-        "row": 12,
-        "col": 3,
-        "len": 6,
-        "answer": "BeDmAS",
-        "clue": "The rule that tells you which order to solve operations in"
+        "num": 12,
+        "row": 14,
+        "col": 8,
+        "len": 10,
+        "answer": "inequality",
+        "clue": "when an expression or an equation is not equal"
       },
       {
         "num": 13,
-        "row": 13,
-        "col": 7,
-        "len": 8,
-        "answer": "trillion",
-        "clue": "A 1 followed by twelve zeros"
-      },
-      {
-        "num": 14,
-        "row": 13,
-        "col": 15,
-        "len": 3,
-        "answer": "HcF",
-        "clue": "The biggest factor two or more numbers share"
-      },
-      {
-        "num": 19,
-        "row": 20,
-        "col": 5,
-        "len": 10,
-        "answer": "expression",
-        "clue": "A math sentence without an equals sign"
+        "row": 17,
+        "col": 10,
+        "len": 6,
+        "answer": "x-axis",
+        "clue": "the horizontal line on a graph or grid"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math-terms-665",
-  "slug": "math-terms-665",
-  "fetched_at": "2026-07-14T19:18:47.717400+00:00",
-  "date": "2026-12-08"
+  "source_url": "https://crosswordlabs.com/view/math-test-vocabulary-and-mabey-something-else-2",
+  "slug": "math-test-vocabulary-and-mabey-something-else-2",
+  "fetched_at": "2026-07-14T19:22:29.320038+00:00",
+  "date": "2026-12-09"
 }
