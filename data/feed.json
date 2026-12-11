@@ -7,7 +7,7 @@
     "email": "john@onyxpc.us",
     "address": "757 SW State Rd 247, Ste 108, Lake City, FL 32025",
     "city": "Lake City, FL",
-    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM \u2014 flexible to fit your schedule.",
+    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM — flexible to fit your schedule.",
     "founded": 1997,
     "last_updated": "2026-11-20",
     "social": {
@@ -28,446 +28,316 @@
   ],
   "news": [
     {
-      "id": "onyx-2026-12-10-daily-brief-auto",
+      "id": "n-2026-12-11",
+      "type": "newsletter",
+      "date": "2026-12-11",
+      "title": "Critical Windows Flaw Under Mass Attack — Patch Now",
+      "tag": "Daily Brief",
+      "summary": "A critical Windows flaw is being actively exploited by dozens of hacker groups right now. The vulnerability — tracked as CVE-2026-142748 and named NemesIIS — affects the IIS web framework built into virtually all Windows versions. Attackers are using it to steal cloud login detai",
+      "comic": "Newsletter - 2026-12-11-comic-square.png",
+      "read_more": "https://onyxpc.us/#contact"
+    },
+    {
+      "id": "n-2026-12-10",
       "type": "newsletter",
       "date": "2026-12-10",
-      "title": "CISA Adds Four Actively Exploited Flaws This Week \u2014 Patch Now",
+      "title": "QR Code Parking Scams Spread Across Florida",
       "tag": "Daily Brief",
-      "excerpt": "CISA added four actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog December 4\u20137: two Ping Identity PingIDM flaws (CVE-2026-80325, CVE-2026-80326), one Microsoft Azure API Management flaw (CVE-2026-139934), and one Microsoft Exchange Server cross-site scripting flaw (CVE-2026-145693). Organizations using these products must apply vendor patches immediately: Ping Identity customers at pingidentity.com, Azure API Management via Azure portal, Exchange Server via Microsoft Update Catalog. Federal agencies must patch by December 18 per BOD 26-04. Source: CISA.gov alerts December 4 and December 7, 2026.",
-      "tags": [
-        "#DailyBrief",
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
+      "summary": "Criminals are placing counterfeit QR codes on parking meters and pay stations across Florida. When you scan the code, it opens a realistic payment page that steals your card details. The fake codes are stuck right over the real ones — nearly impossible to spot. Several Lake City ",
+      "comic": "2026-12-10-comic-square.jpg",
+      "read_more": "https://onyxpc.us/#contact"
     },
     {
-      "id": "onyx-2026-12-09-daily-brief-auto",
+      "id": "n-2026-12-09",
       "type": "newsletter",
       "date": "2026-12-09",
-      "title": "Microsoft December 2026 Patch Tuesday Fixes 1,541 Flaws \u2014 Update Now at Settings > Windows Update",
+      "title": "Four Zero-Days Exploited Now — Patch Tuesday Fixes 1,541 Flaws",
       "tag": "Daily Brief",
-      "excerpt": "Microsoft released its largest Patch Tuesday ever on December 8, 2026, fixing 1,541 vulnerabilities including four zero-days (two actively exploited). Open Settings > Windows Update and click Check for updates to install KB5135566. Restart when prompted.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#DailyBrief"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
+      "summary": "Four zero-days are being exploited right now to install ransomware on unpatched computers. Microsoft's December security release fixes 1,541 flaws total — the largest ever. Two of the zero-days let attackers run ransomware code without any clicks. One steals email from Exchange S",
+      "comic": "Newsletter - 2026-12-09-comic-square.png",
+      "read_more": "https://onyxpc.us/#contact"
     },
     {
-      "id": "onyx-2026-12-08-daily-brief-auto",
+      "id": "n-2026-12-08",
       "type": "newsletter",
       "date": "2026-12-08",
-      "title": "AI Voice Clones Are Calling Grandma \u2014 Here's How to Stop Them",
+      "title": "AI Voice Clones Are Calling Grandma — Here's How to Stop Them",
       "tag": "Daily Brief",
-      "excerpt": "Scammers now clone a family member's voice from just three seconds of audio \u2014 a social media video, a voicemail, a public recording. They call pretending to be a grandchild in an emergency: \"Grandma, they're in trouble, they need money right now.\" The voice sounds exactly right because AI made it.\n\nWhat to do: Hang up. Call the family member back on their real number. If you can't reach them, call another relative to verify. Never send money or gift cards based on a frantic phone call, no matter how real the voice sounds.\n\nThe rule: No legitimate emergency requires you to pay immediately with gift cards or wire transfers. That's always a scam.\n\nSource: FBI IC3 alert, Scamicide.com \u2014 December 2026; FTC Consumer Alert on AI voice scams \u2014 November 2026",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#DailyBrief"
-      ],
-      "image": "assets/img/news/2026-12-08-composite.jpg",
-      "comic": "assets/img/news/2026-12-08-comic-square.jpg",
-      "read_more": "#contact"
-    },
-    {
-      "id": "onyx-2026-12-07-daily-brief-auto",
-      "type": "newsletter",
-      "date": "2026-12-07",
-      "title": "Chrome 158 Security Update Fixes 229 Flaws; Firefox 161.0.1 Bugfix Release",
-      "tag": "Daily Brief",
-      "excerpt": "Chrome 158 patches 229 security holes (21 critical in the graphics engine). Firefox 161.0.1 fixes WebGL on older Macs, a Linux KDE memory leak, and printing with CSS filters. Update both: Chrome \u2192 three-dot menu \u2192 Help \u2192 About Google Chrome. Firefox \u2192 menu \u2192 Help \u2192 About Firefox.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#DailyBrief"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-06-daily-brief-auto",
-      "type": "newsletter",
-      "date": "2026-12-06",
-      "title": "That 'Refund' Call Is a Trap \u2014 Hang Up on Fake Tech Support",
-      "tag": "Daily Brief",
-      "excerpt": "The phone rings. The caller says they're from a well-known technology company \u2014 maybe Microsoft, Apple, or your antivirus provider. They claim you're owed a refund for a service you supposedly bought, or that your warranty is expiring. They sound professional. They know your name. They just need remote access to your computer to \"process the refund\" or \"renew your protection.\"\n\nThis is a lie. No legitimate company calls out of the blue to give you money or fix a problem you didn't report. The moment you grant remote access, they can steal your files, install malicious software, or lock you out and demand payment to unlock it.\n\nWhat to do: Hang up immediately. Don't press any numbers. Don't give them any information. If you're worried about your account, call the company yourself using the...",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#DailyBrief"
-      ],
-      "image": "assets/img/news/2026-12-06-composite.jpg",
-      "comic": "assets/img/news/2026-12-06-comic-square.jpg",
-      "read_more": "#contact"
+      "summary": "Scammers now clone a family member's voice from just three seconds of audio — a social media video, a voicemail, a public recording. They call pretending to be a grandchild in an emergency: \"Grandma, they're in trouble, they need money right now.\" The voice sounds exactly right because AI made it.\n\nWhat to do: Hang up. Call the family member back on their real number. If you can't reach them, call another relative to verify. Never send money or gift cards based on a frantic phone call, no matter how real the voice sounds.\n\nThe rule: No legitimate emergency requires you to pay immediately with gift cards or wire transfers. That's always a scam.\n\nSource: FBI IC3 alert, Scamicide.com — December 2026; FTC Consumer Alert on AI voice scams — November 2026",
+      "comic": "Newsletter - 2026-12-08-comic-square.png",
+      "read_more": "https://onyxpc.us/#contact"
     }
   ],
   "posts": [
     {
-      "id": "onyx-2026-12-10-news-1",
+      "id": "t-2026-12-11-news-1",
       "type": "news",
-      "date": "2026-12-10",
-      "title": "Windows 11 December Patch Tuesday KB5135566 Fixes Boot Loops and Copilot Key Bug",
+      "date": "2026-12-11",
+      "title": "Windows 11 December Update Adds 6 New Features — Faster Search Modern Run Dialog and Better Windows Hello",
       "tag": "Tech Note",
-      "summary": "Microsoft released the December 2026 Patch Tuesday update KB5135566 for Windows 11 24H2, 25H2, and 26H2 (builds 26100.10248, 26200.10248, 26300.10248) and KB5135564 for 26H1. It fixes a boot loop caused by the PxHlpa64.sys driver, a Copilot key opening Settings instead of Microsoft 365 Copilot, Secure Boot certificate rollout improvements, SQL Server linked-server connection leaks, printing failures with zero-dimension images, and strengthens PowerShell remoting security. Known issue: Autodesk Desktop Connector may corrupt files. Get it at Settings > Windows Update. Source: WindowsReport.com December 9, 2026.",
-      "truth": "Most people ignore updates until something breaks. This one fixes a real boot loop \u2014 don't skip it.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#WindowsUpdate"
-      ],
+      "summary": "Get KB5135566 free from Settings > Windows Update — it installs automatically or download from the Microsoft Update Catalog. New features include inline actions in Search, a modern Run dialog (enable at Settings > System > Advanced), and Windows Hello auto-brightness for facial recognition in dim light.",
       "cta": {
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
       }
     },
     {
-      "id": "onyx-2026-12-09-news-1",
+      "id": "t-2026-12-11-news-2",
       "type": "news",
-      "date": "2026-12-09",
-      "title": "Windows Can Stop Ransomware Free \u2014 Controlled Folder Access Is Built In and Takes 2 Minutes",
+      "date": "2026-12-11",
+      "title": "Firefox 161 Adds Per-Site VPN Classic Themes and Fire Button — Free Update at firefox.com",
       "tag": "Tech Note",
-      "summary": "Turn on Controlled Folder Access in Windows Security: Open Windows Security (press Start and type \"Windows Security\") > Virus & threat protection > Manage ransomware protection > Turn on Controlled folder access. This free Windows feature blocks unauthorized apps from encrypting your documents, photos, and files.",
-      "truth": "Most people pay for third-party \"ransomware protection\" that does less than this free switch. I turn this on for every customer \u2014 it's the single highest-impact security setting in Windows.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#WindowsSecurity",
-        "#RansomwareProtection"
-      ],
+      "summary": "Open Firefox, click menu > Help > About Firefox to update free to 161.0.1 — new features include per-site VPN rules (toggle the built-in VPN on/off for individual sites), classic Firefox themes (OLED, Proton, solid colors), and a Fire button on regular windows to clear history fast.",
       "cta": {
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
       }
     },
     {
-      "id": "onyx-2026-12-08-post-1",
+      "id": "t-2026-12-11-news-3",
       "type": "news",
-      "date": "2026-12-08",
-      "title": "Firefox 161 Lets You Delete History with One Click and Autofill Credit Card Codes \u2014 Free at firefox.com",
-      "tag": "Tech Note",
-      "summary": "Firefox 161 (released November 24, 2026) adds a fire button to the toolbar for instantly deleting browsing history, cookies, and cache \u2014 choose what to clear or wipe everything at once. It also now saves and autofills credit card security codes (CVV/CVC) for faster checkout. Both features are rolling out gradually. Download free at firefox.com or update in Firefox Settings \u2192 About Firefox.",
-      "truth": "Most people never clear their history because it's buried in menus. Putting a fire button on the toolbar changes that \u2014 I see customers' browsers loaded with years of tracking data they didn't know was there. One click and it's gone.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#Firefox",
-        "#Privacy"
-      ]
-    },
-    {
-      "id": "onyx-tech-2026-12-07-post4",
-      "type": "news",
-      "date": "2026-12-07",
-      "title": "Firefox 161.0.1 Fixes Mac WebGL, Linux KDE Memory Leak, and Print Issues \u2014 Free at firefox.com",
-      "tag": "Tech Note",
-      "summary": "Firefox 161.0.1 (released December 2) fixes WebGL not working on older Macs (Mac mini Late 2014, 2015 MacBook Pro/Air), a severe memory leak on Linux KDE Plasma with AMD graphics, and images with CSS filters not printing. Update via the menu: Help > About Firefox.",
-      "truth": "Firefox gets overlooked because Chrome dominates, but it's the only major browser that's fully open-source and nonprofit-backed. The Mac WebGL fix alone matters \u2014 if you're on a 2014-2015 Mac, games and 3D sites just broke without this update. The Linux memory leak could crash your whole desktop session. These aren't theoretical bugs.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-tech-2026-12-07-post3",
-      "type": "news",
-      "date": "2026-12-07",
-      "title": "Rapid Fiber Now Available to All SVEC Members Across North Florida \u2014 Check at rapid-fiber.com",
+      "date": "2026-12-11",
+      "title": "Rapid Fiber Internet Now Available to All SVEC Members in North Florida — $93 Million Rollout Complete",
       "tag": "Local",
-      "summary": "Suwannee Valley Electric Cooperative's $93 million Rapid Fiber project is complete. 100% fiber-to-the-home internet is now available to all SVEC members across rural North Florida. Check availability and sign up at rapid-fiber.com or svec-coop.com/rapid-fiber-internet.",
-      "truth": "For years, rural North Florida had two choices: slow DSL or expensive satellite. Rapid Fiber changes that \u2014 it's a co-op built fiber network, not a big corporation cherry-picking profitable neighborhoods. Symmetrical gigabit speeds, no data caps, local support. If you're an SVEC member and still on DSL, you're leaving performance on the table.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ],
+      "summary": "Check availability at rapidfiber.net or call Suwannee Valley Electric Cooperative at (386) 362-2226 — fiber broadband is now live across the entire SVEC service area in Columbia, Hamilton, Lafayette, and Suwannee counties. Symmetrical gigabit speeds, no data caps.",
       "cta": {
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
       }
     },
     {
-      "id": "onyx-2026-12-10-tip-1",
+      "id": "t-2026-12-11-tip-1",
       "type": "tip",
-      "date": "2026-12-10",
-      "title": "Windows 11 Clipboard History (Win+V) Stores 25 Items Free \u2014 Never Lose Copied Text Again",
+      "date": "2026-12-11",
+      "title": "One USB Stick for Every ISO — Ventoy Creates Bootable Drives Free at ventoy.net",
       "tag": "Tech Tip",
-      "summary": "Press Windows+V to open clipboard history. Click \"Turn on\" to enable. It stores up to 25 items (text, links, images), lets you pin favorites, and syncs across your Windows devices. Configure at Settings > System > Clipboard.",
-      "truth": "Everyone has accidentally copied over something important and lost it forever. Clipboard History is built into Windows 11, free, and most people don't know it exists. I show this to customers and they use it daily \u2014 pinning their email address, common replies, reference numbers. It's the single most useful Windows feature nobody uses.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ],
+      "summary": "Download Ventoy free from ventoy.net, extract the ZIP, run Ventoy2Disk.exe, select your USB drive, click Install — then copy ISO files directly to the drive. Boot from the USB and pick any ISO from the menu. Works for Windows, Linux, rescue disks, and more.",
       "cta": {
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
       }
     },
     {
-      "id": "onyx-2026-12-09-tip-3",
-      "type": "tip",
-      "date": "2026-12-09",
-      "title": "Control Your PC by Voice Free \u2014 Windows 11 Voice Access Works Offline",
-      "tag": "Tech Tip",
-      "summary": "Press Win+Ctrl+S to start Voice Access setup. It downloads a speech model once, then works completely offline \u2014 no internet needed. You can open apps, click buttons, type text, scroll, and navigate Windows just by speaking. Free, built into Windows 11, and surprisingly accurate.",
-      "truth": "People think voice control is a gimmick or requires cloud AI. It's not, and it doesn't. I've set this up for customers with arthritis, injuries, or just tired hands \u2014 they're productive again in minutes. The offline model means your voice never leaves your PC.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#VoiceAccess",
-        "#Accessibility",
-        "#Windows11"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
+      "id": "t-2026-12-08-news1",
+      "type": "news",
+      "date": "2026-12-08",
+      "title": "Firefox 161 Lets You Delete History with One Click and Autofill Credit Card Codes — Free at firefox.com",
+      "tag": "Tech Note",
+      "summary": "Firefox 161 (released November 24, 2026) adds a fire button to the toolbar for instantly deleting browsing history, cookies, and cache — choose what to clear or wipe everything at once. It also now saves and autofills credit card security codes (CVV/CVC) for faster checkout. Both features are rolling out gradually. Download free at firefox.com or update in Firefox Settings → About Firefox."
     },
     {
-      "id": "onyx-2026-12-09-tip-2",
-      "type": "tip",
-      "date": "2026-12-09",
-      "title": "Windows Quick Assist Gives Free Remote Help \u2014 Press Ctrl+Win+Q to Connect",
-      "tag": "Tech Tip",
-      "summary": "Press Ctrl+Win+Q to open Quick Assist. Choose Get help, enter the 6-digit code from your helper, and pick View screen (they watch) or Full control (they fix). No third-party tool needed \u2014 it's built into Windows 11, encrypted, and you stay in control the whole time.",
-      "truth": "I've seen people pay $100+ for \"remote support\" scams when Windows already has a safe, free way to let someone you trust help you. Quick Assist logs everything, you approve every action, and it closes completely when you end the session.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#QuickAssist",
-        "#RemoteHelp",
-        "#Windows11"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-09-tip-1",
-      "type": "tip",
-      "date": "2026-12-09",
-      "title": "Run AI on Your PC Free and Offline \u2014 LM Studio Downloads at lm-studio.net",
-      "tag": "Tech Tip",
-      "summary": "Download LM Studio from lm-studio.net (Windows, Mac, Linux). Install it, click \"Discover,\" and pick a model like Llama 3.2 or Qwen 2.5. It downloads once, then runs entirely offline \u2014 no account, no cloud, no per-token fees. Your chats and documents never leave your computer.",
-      "truth": "People think AI requires a subscription. It doesn't. A 5-year-old laptop with 8GB RAM can run a capable local model. I show customers this every week \u2014 their jaws drop when they realize it's free and private.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#LocalAI",
-        "#LMStudio",
-        "#Privacy"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-08-post-2",
+      "id": "t-2026-12-08-tip1",
       "type": "tip",
       "date": "2026-12-08",
-      "title": "Xfinity Fiber Reaches 3,300+ Columbia County Homes \u2014 Check Your Address at xfinity.com/mytown",
+      "title": "Xfinity Fiber Reaches 3,300+ Columbia County Homes — Check Your Address at xfinity.com/mytown",
       "tag": "Tech Tip",
-      "summary": "Comcast announced August 25, 2026 that Xfinity fiber-powered internet now serves more than 3,300 homes and businesses in Columbia County, including Lake City, Ellisville, Fort White, Mikesville, Springville, Suwannee Valley, and Winfield. Construction continues to reach 2,000+ additional locations by end of 2026. Check availability for your exact address at xfinity.com/mytown \u2014 enter your address for construction timing and service details.",
-      "truth": "Fiber is the only internet that doesn't slow down when the whole neighborhood gets online. I've had customers on DSL and cable who thought \"this is just how it is\" \u2014 then they switch to fiber and realize they've been overpaying for a fraction of the speed.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#Xfinity",
-        "#FiberInternet",
-        "#ColumbiaCounty"
-      ]
+      "summary": "Comcast announced August 25, 2026 that Xfinity fiber-powered internet now serves more than 3,300 homes and businesses in Columbia County, including Lake City, Ellisville, Fort White, Mikesville, Springville, Suwannee Valley, and Winfield. Construction continues to reach 2,000+ additional locations by end of 2026. Check availability for your exact address at xfinity.com/mytown — enter your address for construction timing and service details."
+    },
+    {
+      "id": "t-2026-12-08-post4",
+      "type": "news",
+      "date": "2026-12-08",
+      "title": "Run AI on Your PC Free and Offline — LM Studio, Ollama, and Jan at lmstudio.ai, ollama.com, jan.ai",
+      "tag": "AI Tools",
+      "summary": "Three free tools let you run AI chatbots locally on Windows, Mac, or Linux with no account, no cloud, and no subscription. LM Studio (lmstudio.ai) offers a polished desktop app with a built-in model browser. Ollama (ollama.com) runs from the command line — install, then type ollama run llama3.2 to start. Jan (jan.ai) is open-source with a clean ChatGPT-style interface. All three download models on first use and run entirely on your hardware.",
+      "cta": {
+        "label": "Try LM Studio",
+        "href": "https://lmstudio.ai"
+      }
+    },
+    {
+      "id": "t-2026-12-08-post5",
+      "type": "news",
+      "date": "2026-12-08",
+      "title": "ShareX Beats Snipping Tool — Free Screenshot and Screen Recorder at getsharex.com",
+      "tag": "Free Software",
+      "summary": "ShareX (getsharex.com) is the free, open-source screenshot tool for Windows that captures full screen, active window, selected region, scrolling pages, and monitors — plus records screen to video or GIF. It includes OCR (text extraction), image editing with annotation tools, color picker, QR code reader, and automated upload to dozens of destinations. No ads, no account, no subscription.",
+      "cta": {
+        "label": "Download ShareX",
+        "href": "https://getsharex.com"
+      }
     }
   ],
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "word": {
-    "word": "Rootkit",
+    "word": "Proxy",
     "pos": "noun",
-    "definition": "Stealthy malware that hides deep in a system to keep itself and other attacks invisible.",
-    "example": "The scan found a rootkit buried in the boot sector.",
-    "date": "2026-12-10"
+    "definition": "A go-between server that fetches web content on your behalf, masking where the request came from.",
+    "example": "The office routes traffic through a proxy.",
+    "date": "2026-12-11"
   },
   "crossword": {
-    "title": "Math Test Vocabulary And Mabey Something Else",
-    "size": 22,
+    "title": "Math Unit 3",
+    "size": 25,
     "grid": [
-      ".d....................",
-      ".i........W...........",
-      ".f....v...i........Sum",
-      ".f.equation........a..",
-      ".e....r...n........a..",
-      "Mr.Brain..inequality..",
-      ".e....a...e.x......u..",
-      ".n....b.....p.m....j..",
-      ".c....l.....r.a....a..",
-      ".e..coefficient.......",
-      "............s.h.......",
-      ".......x-axis.........",
-      "............i.........",
-      "............o.........",
-      "............n.........",
-      "......................",
-      "......................",
-      "......................",
-      "......................",
-      "......................",
-      "......................",
-      "......................"
+      ".........c...............",
+      ".........h...............",
+      ".........a...............",
+      "....calculus.............",
+      ".........l...f...........",
+      ".....s...e..musical......",
+      "....respond..n...........",
+      ".....q...g...c...........",
+      ".....u...e.h.t.a.........",
+      ".shape.....a.i.l.........",
+      ".....n.....n.o.g.........",
+      ".....coincidence.........",
+      "middle.....s...b.........",
+      "a........geometry........",
+      "t..........m...a.........",
+      "h..prejudice.............",
+      "e..a.....................",
+      "m..t.....................",
+      "a..t.....................",
+      "t..e.....................",
+      "i..r.....................",
+      "c..n.....................",
+      "i........................",
+      "a........................",
+      "n........................"
     ],
     "clues": {
       "across": [
         {
-          "num": 4,
-          "row": 3,
-          "col": 20,
-          "len": 3,
-          "answer": "Sum",
-          "clue": "the answer to an addition problem."
+          "num": 2,
+          "row": 4,
+          "col": 5,
+          "len": 8,
+          "answer": "calculus",
+          "clue": "highest level of math"
         },
         {
           "num": 5,
-          "row": 4,
-          "col": 4,
-          "len": 8,
-          "answer": "equation",
-          "clue": "when a math problem has the answer to it for example 2*2=4"
+          "row": 6,
+          "col": 13,
+          "len": 7,
+          "answer": "musical",
+          "clue": "instrument like guitar piano.."
         },
         {
           "num": 6,
-          "row": 6,
-          "col": 1,
-          "len": 2,
-          "answer": "Mr",
-          "clue": ""
+          "row": 7,
+          "col": 5,
+          "len": 7,
+          "answer": "respond",
+          "clue": "to answer"
         },
         {
-          "num": 7,
-          "row": 6,
-          "col": 4,
+          "num": 9,
+          "row": 10,
+          "col": 2,
           "len": 5,
-          "answer": "Brain",
-          "clue": ""
+          "answer": "shape",
+          "clue": "square  rectangle triangle"
         },
         {
-          "num": 8,
-          "row": 6,
-          "col": 11,
-          "len": 10,
-          "answer": "inequality",
-          "clue": "when an expression or an equation is not equal"
+          "num": 10,
+          "row": 12,
+          "col": 6,
+          "len": 11,
+          "answer": "coincidence",
+          "clue": "something happened  in accident"
         },
         {
           "num": 11,
-          "row": 10,
-          "col": 5,
-          "len": 11,
-          "answer": "coefficient",
-          "clue": "the number next to a variable"
+          "row": 13,
+          "col": 1,
+          "len": 6,
+          "answer": "middle",
+          "clue": "class not poor not rich"
         },
         {
           "num": 12,
-          "row": 12,
-          "col": 8,
-          "len": 6,
-          "answer": "x-axis",
-          "clue": "the horizontal line on a graph or grid"
+          "row": 14,
+          "col": 10,
+          "len": 8,
+          "answer": "geometry",
+          "clue": "math about shapes"
+        },
+        {
+          "num": 13,
+          "row": 16,
+          "col": 4,
+          "len": 9,
+          "answer": "prejudice",
+          "clue": "to judge before knowing someone"
         }
       ],
       "down": [
         {
           "num": 1,
           "row": 1,
-          "col": 2,
-          "len": 10,
-          "answer": "difference",
-          "clue": "the answer to a division problem"
-        },
-        {
-          "num": 2,
-          "row": 2,
-          "col": 11,
-          "len": 6,
-          "answer": "Winnie",
-          "clue": "the person that is IN LOVE with Jesse"
+          "col": 10,
+          "len": 9,
+          "answer": "challenge",
+          "clue": "to do something  difficult"
         },
         {
           "num": 3,
-          "row": 3,
-          "col": 7,
+          "row": 5,
+          "col": 14,
           "len": 8,
-          "answer": "variable",
-          "clue": "a letter that is unknown"
+          "answer": "function",
+          "clue": "how something works"
         },
         {
           "num": 4,
-          "row": 3,
-          "col": 20,
-          "len": 7,
-          "answer": "Saayuja",
-          "clue": "best person at making crossword:)"
-        },
-        {
-          "num": 9,
           "row": 6,
-          "col": 13,
-          "len": 10,
-          "answer": "expression",
-          "clue": "when a math problem does not have the answer for example 2*2"
+          "col": 6,
+          "len": 8,
+          "answer": "sequence",
+          "clue": "in order 123456..."
         },
         {
-          "num": 10,
-          "row": 8,
-          "col": 15,
-          "len": 4,
-          "answer": "math",
-          "clue": "the awsome thing Mr.Brain"
+          "num": 7,
+          "row": 9,
+          "col": 12,
+          "len": 8,
+          "answer": "handsome",
+          "clue": "the word beautiful but for men"
+        },
+        {
+          "num": 8,
+          "row": 9,
+          "col": 16,
+          "len": 7,
+          "answer": "algebra",
+          "clue": "math about solving problem such a 87|7"
+        },
+        {
+          "num": 11,
+          "row": 13,
+          "col": 1,
+          "len": 13,
+          "answer": "mathematician",
+          "clue": "person who study math"
+        },
+        {
+          "num": 13,
+          "row": 16,
+          "col": 4,
+          "len": 7,
+          "answer": "pattern",
+          "clue": "repeated number"
         }
       ]
     },
     "category": "math",
-    "source_url": "https://crosswordlabs.com/view/math-test-vocabulary-and-mabey-something-else",
-    "slug": "math-test-vocabulary-and-mabey-something-else",
-    "fetched_at": "2026-07-14T19:24:14.142073+00:00",
-    "date": "2026-12-10"
+    "source_url": "https://crosswordlabs.com/view/math-unit-3-32",
+    "slug": "math-unit-3-32",
+    "fetched_at": "2026-07-14T19:11:18.266999+00:00",
+    "date": "2026-12-11"
   },
   "trivia": {
-    "q": "What does 'SSD' stand for, and how is it different from an HDD?",
-    "a": "Solid-State Drive. No moving parts, so it's far faster and more shock-proof than a spinning Hard Disk Drive.",
-    "category": "Hardware",
-    "date": "2026-12-10"
+    "q": "What's a 'phishing' email?",
+    "a": "A fake message that pretends to be your bank or boss to trick you into handing over passwords or money.",
+    "category": "Security",
+    "date": "2026-12-11"
   },
   "joke": {
-    "q": "Why don't computers ever win at Hide and Seek?",
-    "a": "Because they always leave a trace.",
-    "date": "2026-12-10"
+    "q": "What's the difference between a computer and a human?",
+    "a": "A human actually knows when it's out of memory.",
+    "date": "2026-12-11"
   },
   "poll": {
     "poll": {

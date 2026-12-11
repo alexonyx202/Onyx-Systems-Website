@@ -1,6 +1,64 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "id": "n-2026-12-11",
+      "type": "newsletter",
+      "date": "2026-12-11",
+      "title": "Critical Windows Flaw Under Mass Attack — Patch Now",
+      "tag": "Daily Brief",
+      "summary": "A critical Windows flaw is being actively exploited by dozens of hacker groups right now. The vulnerability — tracked as CVE-2026-142748 and named NemesIIS — affects the IIS web framework built into virtually all Windows versions. Attackers are using it to steal cloud login detai",
+      "comic": "Newsletter - 2026-12-11-comic-square.png",
+      "readMore": "https://onyxpc.us/#contact"
+    },
+    {
+      "id": "t-2026-12-11-news-1",
+      "type": "tech-note",
+      "date": "2026-12-11",
+      "title": "Windows 11 December Update Adds 6 New Features — Faster Search Modern Run Dialog and Better Windows Hello",
+      "tag": "Tech Note",
+      "summary": "Get KB5135566 free from Settings > Windows Update — it installs automatically or download from the Microsoft Update Catalog. New features include inline actions in Search, a modern Run dialog (enable at Settings > System > Advanced), and Windows Hello auto-brightness for facial recognition in dim light.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-11-news-2",
+      "type": "tech-note",
+      "date": "2026-12-11",
+      "title": "Firefox 161 Adds Per-Site VPN Classic Themes and Fire Button — Free Update at firefox.com",
+      "tag": "Tech Note",
+      "summary": "Open Firefox, click menu > Help > About Firefox to update free to 161.0.1 — new features include per-site VPN rules (toggle the built-in VPN on/off for individual sites), classic Firefox themes (OLED, Proton, solid colors), and a Fire button on regular windows to clear history fast.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-11-news-3",
+      "type": "tech-note",
+      "date": "2026-12-11",
+      "title": "Rapid Fiber Internet Now Available to All SVEC Members in North Florida — $93 Million Rollout Complete",
+      "tag": "Local",
+      "summary": "Check availability at rapidfiber.net or call Suwannee Valley Electric Cooperative at (386) 362-2226 — fiber broadband is now live across the entire SVEC service area in Columbia, Hamilton, Lafayette, and Suwannee counties. Symmetrical gigabit speeds, no data caps.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-11-tip-1",
+      "type": "tech-note",
+      "date": "2026-12-11",
+      "title": "One USB Stick for Every ISO — Ventoy Creates Bootable Drives Free at ventoy.net",
+      "tag": "Tech Tip",
+      "summary": "Download Ventoy free from ventoy.net, extract the ZIP, run Ventoy2Disk.exe, select your USB drive, click Install — then copy ISO files directly to the drive. Boot from the USB and pick any ISO from the menu. Works for Windows, Linux, rescue disks, and more.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
     {
       "id": "n-2026-12-10",
       "type": "newsletter",
@@ -69,64 +127,6 @@
       "cta": {
         "label": "Download ShareX",
         "href": "https://getsharex.com"
-      }
-    },
-    {
-      "id": "n-2026-12-07",
-      "type": "newsletter",
-      "date": "2026-12-07",
-      "title": "Fake QR Code Stickers on Parking Meters Steal Card Data — FTC Warning",
-      "tag": "Daily Brief",
-      "summary": "Scammers are pasting fake QR code stickers over real ones on parking",
-      "comic": "Newsletter - 2026-12-07-comic-square.png",
-      "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "t-2026-12-07-post2",
-      "type": "tech-note",
-      "date": "2026-12-07",
-      "title": "Chrome 158 Patches 21 Critical Graphics Flaws — Update Now via Help > About Google Chrome",
-      "tag": "Tech Note",
-      "summary": "Chrome 158 fixes 229 security holes, including 21 critical flaws in the ANGLE graphics engine used for 3D web content. Open Chrome, click the three-dot menu, choose Help, then About Google Chrome to check and install the update.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-07-post3",
-      "type": "tech-note",
-      "date": "2026-12-07",
-      "title": "Rapid Fiber Now Available to All SVEC Members Across North Florida — Check at rapid-fiber.com",
-      "tag": "Local",
-      "summary": "Suwannee Valley Electric Cooperative's $93 million Rapid Fiber project is complete. 100% fiber-to-the-home internet is now available to all SVEC members across rural North Florida. Check availability and sign up at rapid-fiber.com or svec-coop.com/rapid-fiber-internet.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-07-post4",
-      "type": "tech-note",
-      "date": "2026-12-07",
-      "title": "Firefox 161.0.1 Fixes Mac WebGL, Linux KDE Memory Leak, and Print Issues — Free at firefox.com",
-      "tag": "Tech Note",
-      "summary": "Firefox 161.0.1 (released December 2) fixes WebGL not working on older Macs (Mac mini Late 2014, 2015 MacBook Pro/Air), a severe memory leak on Linux KDE Plasma with AMD graphics, and images with CSS filters not printing. Update via the menu: Help > About Firefox.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-07-post5",
-      "type": "tech-note",
-      "date": "2026-12-07",
-      "title": "Windows 11 Clipboard History (Win+V) Stores 25 Items Free — Never Lose Copied Text Again",
-      "tag": "Tech Tip",
-      "summary": "Press Windows+V to open clipboard history. Click \"Turn on\" to enable. It stores up to 25 items (text, links, images), lets you pin favorites, and syncs across your Windows devices. Configure at Settings > System > Clipboard.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
       }
     }
   ]
