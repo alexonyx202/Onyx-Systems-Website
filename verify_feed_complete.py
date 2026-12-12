@@ -201,6 +201,9 @@ KNOWN_PRODUCTS = [
     "sharex",
     # Extended 2026-10-12: Today's Onyx Tech Notes real products (named + obtain method stated).
     "zammad", "cisa", "clay electric", "clayelectric",
+    # Extended 2026-12-12: WizTree (disk space analyzer, diskanalyzer.com) — real product
+    # named in today's Tech Tip headline, obtain method stated.
+    "wiztree", "diskanalyzer",
     # Extended 2026-10-13: Today's Onyx Tech Notes real products (named + obtain method stated).
     "clearwave", "clearwavefiber", "clearwavefiber.com", "xbox game bar", "game bar", "alert clay", "alertclay.org",
     # Extended 2026-10-21: Today's Onyx Tech Notes real products (named + obtain method stated).
@@ -359,7 +362,7 @@ def check_entry(fname, eid, headline, body, entry_type=None):
         "daily computer brief", "summer hours", "free diagnostic",
         "onsite", "open", "hours", "announcement", "welcome",
         "zero-days", "zero days", "ftc agent", "patch chrome",
-        "patch ", "alert",        "wants your money", "crashstealer",
+        "patch ", "patches", "alert",        "wants your money", "crashstealer",
         # Extended 2026-08-18: AmnesiaStealer fake-"download"-page browser-hijack
         # alert (BleepingComputer) is a security alert (exempt), like crashstealer.
         "take over your browser",

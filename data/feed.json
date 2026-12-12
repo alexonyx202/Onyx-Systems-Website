@@ -7,7 +7,7 @@
     "email": "john@onyxpc.us",
     "address": "757 SW State Rd 247, Ste 108, Lake City, FL 32025",
     "city": "Lake City, FL",
-    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM — flexible to fit your schedule.",
+    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM \u2014 flexible to fit your schedule.",
     "founded": 1997,
     "last_updated": "2026-11-20",
     "social": {
@@ -28,12 +28,24 @@
   ],
   "news": [
     {
+      "id": "onyx-2026-12-12-daily-brief",
+      "type": "newsletter",
+      "date": "2026-12-12",
+      "title": "CISA Adds Six Actively Exploited Vulnerabilities \u2014 Update WhatsApp, Linux, and .NET Framework Now",
+      "tag": "Daily Brief",
+      "excerpt": "CISA added six new actively exploited vulnerabilities on December 9, 2026, including CVE-2026-23871 in WhatsApp, CVE-2026-142748 in Microsoft .NET Framework (dubbed NemesIIS), and a Linux Kernel BPF race condition. Update WhatsApp at whatsapp.com, apply Windows Update for .NET patches, and update your Linux kernel via your distribution's package manager.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
       "id": "n-2026-12-11",
       "type": "newsletter",
       "date": "2026-12-11",
-      "title": "Critical Windows Flaw Under Mass Attack — Patch Now",
+      "title": "Critical Windows Flaw Under Mass Attack \u2014 Patch Now",
       "tag": "Daily Brief",
-      "summary": "A critical Windows flaw is being actively exploited by dozens of hacker groups right now. The vulnerability — tracked as CVE-2026-142748 and named NemesIIS — affects the IIS web framework built into virtually all Windows versions. Attackers are using it to steal cloud login detai",
+      "summary": "A critical Windows flaw is being actively exploited by dozens of hacker groups right now. The vulnerability \u2014 tracked as CVE-2026-142748 and named NemesIIS \u2014 affects the IIS web framework built into virtually all Windows versions. Attackers are using it to steal cloud login detai",
       "comic": "Newsletter - 2026-12-11-comic-square.png",
       "read_more": "https://onyxpc.us/#contact"
     },
@@ -43,7 +55,7 @@
       "date": "2026-12-10",
       "title": "QR Code Parking Scams Spread Across Florida",
       "tag": "Daily Brief",
-      "summary": "Criminals are placing counterfeit QR codes on parking meters and pay stations across Florida. When you scan the code, it opens a realistic payment page that steals your card details. The fake codes are stuck right over the real ones — nearly impossible to spot. Several Lake City ",
+      "summary": "Criminals are placing counterfeit QR codes on parking meters and pay stations across Florida. When you scan the code, it opens a realistic payment page that steals your card details. The fake codes are stuck right over the real ones \u2014 nearly impossible to spot. Several Lake City ",
       "comic": "2026-12-10-comic-square.jpg",
       "read_more": "https://onyxpc.us/#contact"
     },
@@ -51,9 +63,9 @@
       "id": "n-2026-12-09",
       "type": "newsletter",
       "date": "2026-12-09",
-      "title": "Four Zero-Days Exploited Now — Patch Tuesday Fixes 1,541 Flaws",
+      "title": "Four Zero-Days Exploited Now \u2014 Patch Tuesday Fixes 1,541 Flaws",
       "tag": "Daily Brief",
-      "summary": "Four zero-days are being exploited right now to install ransomware on unpatched computers. Microsoft's December security release fixes 1,541 flaws total — the largest ever. Two of the zero-days let attackers run ransomware code without any clicks. One steals email from Exchange S",
+      "summary": "Four zero-days are being exploited right now to install ransomware on unpatched computers. Microsoft's December security release fixes 1,541 flaws total \u2014 the largest ever. Two of the zero-days let attackers run ransomware code without any clicks. One steals email from Exchange S",
       "comic": "Newsletter - 2026-12-09-comic-square.png",
       "read_more": "https://onyxpc.us/#contact"
     },
@@ -61,21 +73,60 @@
       "id": "n-2026-12-08",
       "type": "newsletter",
       "date": "2026-12-08",
-      "title": "AI Voice Clones Are Calling Grandma — Here's How to Stop Them",
+      "title": "AI Voice Clones Are Calling Grandma \u2014 Here's How to Stop Them",
       "tag": "Daily Brief",
-      "summary": "Scammers now clone a family member's voice from just three seconds of audio — a social media video, a voicemail, a public recording. They call pretending to be a grandchild in an emergency: \"Grandma, they're in trouble, they need money right now.\" The voice sounds exactly right because AI made it.\n\nWhat to do: Hang up. Call the family member back on their real number. If you can't reach them, call another relative to verify. Never send money or gift cards based on a frantic phone call, no matter how real the voice sounds.\n\nThe rule: No legitimate emergency requires you to pay immediately with gift cards or wire transfers. That's always a scam.\n\nSource: FBI IC3 alert, Scamicide.com — December 2026; FTC Consumer Alert on AI voice scams — November 2026",
+      "summary": "Scammers now clone a family member's voice from just three seconds of audio \u2014 a social media video, a voicemail, a public recording. They call pretending to be a grandchild in an emergency: \"Grandma, they're in trouble, they need money right now.\" The voice sounds exactly right because AI made it.\n\nWhat to do: Hang up. Call the family member back on their real number. If you can't reach them, call another relative to verify. Never send money or gift cards based on a frantic phone call, no matter how real the voice sounds.\n\nThe rule: No legitimate emergency requires you to pay immediately with gift cards or wire transfers. That's always a scam.\n\nSource: FBI IC3 alert, Scamicide.com \u2014 December 2026; FTC Consumer Alert on AI voice scams \u2014 November 2026",
       "comic": "Newsletter - 2026-12-08-comic-square.png",
       "read_more": "https://onyxpc.us/#contact"
     }
   ],
   "posts": [
     {
+      "id": "onyx-2026-12-12-news-3",
+      "type": "news",
+      "date": "2026-12-12",
+      "title": "Firefox 161.0.1 Patches High-Severity Info Disclosure Bug \u2014 Free Update at firefox.com",
+      "tag": "Tech Note",
+      "summary": "Mozilla released Firefox 161.0.1 on December 2, 2026 fixing CVE-2026-147141, a high-severity information disclosure vulnerability in the Toolkit component. Update Firefox at firefox.com (open the menu, choose Help, then About Firefox) \u2014 it downloads and installs the update automatically.",
+      "truth": "Firefox doesn't get the attention Chrome does, but it's the browser I recommend for privacy. This Toolkit flaw lets a malicious site read data it shouldn't \u2014 passwords, form history, local storage. Mozilla rates it high severity. The fix is one click. If you use Firefox for banking or work, update today.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "onyx-2026-12-12-news-2",
+      "type": "news",
+      "date": "2026-12-12",
+      "title": "Chrome 159 Fixes 273 Security Flaws Including 6 Critical \u2014 Update at chrome://settings/help",
+      "tag": "Tech Note",
+      "summary": "Google rolled out Chrome 159 on December 8, 2026 with 273 security fixes including 6 critical vulnerabilities in ANGLE (graphics), Dawn (WebGPU), WebAudio, and ShapeDetection components. Update Chrome at chrome://settings/help (open the three-dot menu, choose Help, then About Google Chrome) \u2014 it will check and install automatically.",
+      "truth": "Chrome updates are the easiest security win there is. It takes 30 seconds, requires no restart on most machines, and patches the exact memory bugs attackers use to break out of the browser sandbox. Six critical flaws this month \u2014 all memory corruption in the graphics and audio stacks. If you're on Chrome 158 or older, you're exposed.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "onyx-2026-12-12-news-1",
+      "type": "news",
+      "date": "2026-12-12",
+      "title": "Microsoft December 2026 Patch Tuesday Fixes 1,541 Flaws \u2014 Run Windows Update Today",
+      "tag": "Tech Note",
+      "summary": "Microsoft released December 2026 Patch Tuesday on December 8 fixing 1,541 vulnerabilities including 105 Critical and 4 zero-days (2 actively exploited: CVE-2026-145693 Exchange Server spoofing, CVE-2026-139934 Azure API Management). Run Windows Update at Settings > Windows Update to install KB5135566.",
+      "truth": "Most people ignore updates until something breaks. I see it every week \u2014 a computer comes in crawling with malware that a simple Patch Tuesday would have stopped. The record-breaking 1,541 fixes this month isn't bloat; it's Microsoft finally using AI to catch what humans missed. Install it tonight.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
       "id": "t-2026-12-11-news-1",
       "type": "news",
       "date": "2026-12-11",
-      "title": "Windows 11 December Update Adds 6 New Features — Faster Search Modern Run Dialog and Better Windows Hello",
+      "title": "Windows 11 December Update Adds 6 New Features \u2014 Faster Search Modern Run Dialog and Better Windows Hello",
       "tag": "Tech Note",
-      "summary": "Get KB5135566 free from Settings > Windows Update — it installs automatically or download from the Microsoft Update Catalog. New features include inline actions in Search, a modern Run dialog (enable at Settings > System > Advanced), and Windows Hello auto-brightness for facial recognition in dim light.",
+      "summary": "Get KB5135566 free from Settings > Windows Update \u2014 it installs automatically or download from the Microsoft Update Catalog. New features include inline actions in Search, a modern Run dialog (enable at Settings > System > Advanced), and Windows Hello auto-brightness for facial recognition in dim light.",
       "cta": {
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
@@ -85,21 +136,22 @@
       "id": "t-2026-12-11-news-2",
       "type": "news",
       "date": "2026-12-11",
-      "title": "Firefox 161 Adds Per-Site VPN Classic Themes and Fire Button — Free Update at firefox.com",
+      "title": "Firefox 161 Adds Per-Site VPN Classic Themes and Fire Button \u2014 Free Update at firefox.com",
       "tag": "Tech Note",
-      "summary": "Open Firefox, click menu > Help > About Firefox to update free to 161.0.1 — new features include per-site VPN rules (toggle the built-in VPN on/off for individual sites), classic Firefox themes (OLED, Proton, solid colors), and a Fire button on regular windows to clear history fast.",
+      "summary": "Open Firefox, click menu > Help > About Firefox to update free to 161.0.1 \u2014 new features include per-site VPN rules (toggle the built-in VPN on/off for individual sites), classic Firefox themes (OLED, Proton, solid colors), and a Fire button on regular windows to clear history fast.",
       "cta": {
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
       }
     },
     {
-      "id": "t-2026-12-11-news-3",
-      "type": "news",
-      "date": "2026-12-11",
-      "title": "Rapid Fiber Internet Now Available to All SVEC Members in North Florida — $93 Million Rollout Complete",
-      "tag": "Local",
-      "summary": "Check availability at rapidfiber.net or call Suwannee Valley Electric Cooperative at (386) 362-2226 — fiber broadband is now live across the entire SVEC service area in Columbia, Hamilton, Lafayette, and Suwannee counties. Symmetrical gigabit speeds, no data caps.",
+      "id": "onyx-2026-12-12-tip-1",
+      "type": "tip",
+      "date": "2026-12-12",
+      "title": "Find What Is Eating Your Hard Drive Free \u2014 WizTree Scans NTFS Drives in Seconds at diskanalyzer.com",
+      "tag": "Tech Tip",
+      "summary": "WizTree is a free disk space analyzer that reads the NTFS Master File Table directly, showing you exactly which files and folders are using the most space in seconds \u2014 46x faster than WinDirStat. Download the free personal-use version at diskanalyzer.com, run a scan, and delete or move the space hogs.",
+      "truth": "\"Where did my space go?\" is the number one question I get. People delete downloads and empty the Recycle Bin but the drive stays full. WizTree finds the real culprits: old Windows Update caches (C:\\Windows\\SoftwareDistribution), massive log files, forgotten virtual machine disks, and duplicate backups. It's free, portable, and takes 10 seconds to run.",
       "cta": {
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
@@ -109,235 +161,204 @@
       "id": "t-2026-12-11-tip-1",
       "type": "tip",
       "date": "2026-12-11",
-      "title": "One USB Stick for Every ISO — Ventoy Creates Bootable Drives Free at ventoy.net",
+      "title": "One USB Stick for Every ISO \u2014 Ventoy Creates Bootable Drives Free at ventoy.net",
       "tag": "Tech Tip",
-      "summary": "Download Ventoy free from ventoy.net, extract the ZIP, run Ventoy2Disk.exe, select your USB drive, click Install — then copy ISO files directly to the drive. Boot from the USB and pick any ISO from the menu. Works for Windows, Linux, rescue disks, and more.",
+      "summary": "Download Ventoy free from ventoy.net, extract the ZIP, run Ventoy2Disk.exe, select your USB drive, click Install \u2014 then copy ISO files directly to the drive. Boot from the USB and pick any ISO from the menu. Works for Windows, Linux, rescue disks, and more.",
       "cta": {
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
       }
     },
     {
-      "id": "t-2026-12-08-news1",
-      "type": "news",
-      "date": "2026-12-08",
-      "title": "Firefox 161 Lets You Delete History with One Click and Autofill Credit Card Codes — Free at firefox.com",
-      "tag": "Tech Note",
-      "summary": "Firefox 161 (released November 24, 2026) adds a fire button to the toolbar for instantly deleting browsing history, cookies, and cache — choose what to clear or wipe everything at once. It also now saves and autofills credit card security codes (CVV/CVC) for faster checkout. Both features are rolling out gradually. Download free at firefox.com or update in Firefox Settings → About Firefox."
-    },
-    {
       "id": "t-2026-12-08-tip1",
       "type": "tip",
       "date": "2026-12-08",
-      "title": "Xfinity Fiber Reaches 3,300+ Columbia County Homes — Check Your Address at xfinity.com/mytown",
+      "title": "Xfinity Fiber Reaches 3,300+ Columbia County Homes \u2014 Check Your Address at xfinity.com/mytown",
       "tag": "Tech Tip",
-      "summary": "Comcast announced August 25, 2026 that Xfinity fiber-powered internet now serves more than 3,300 homes and businesses in Columbia County, including Lake City, Ellisville, Fort White, Mikesville, Springville, Suwannee Valley, and Winfield. Construction continues to reach 2,000+ additional locations by end of 2026. Check availability for your exact address at xfinity.com/mytown — enter your address for construction timing and service details."
-    },
-    {
-      "id": "t-2026-12-08-post4",
-      "type": "news",
-      "date": "2026-12-08",
-      "title": "Run AI on Your PC Free and Offline — LM Studio, Ollama, and Jan at lmstudio.ai, ollama.com, jan.ai",
-      "tag": "AI Tools",
-      "summary": "Three free tools let you run AI chatbots locally on Windows, Mac, or Linux with no account, no cloud, and no subscription. LM Studio (lmstudio.ai) offers a polished desktop app with a built-in model browser. Ollama (ollama.com) runs from the command line — install, then type ollama run llama3.2 to start. Jan (jan.ai) is open-source with a clean ChatGPT-style interface. All three download models on first use and run entirely on your hardware.",
-      "cta": {
-        "label": "Try LM Studio",
-        "href": "https://lmstudio.ai"
-      }
-    },
-    {
-      "id": "t-2026-12-08-post5",
-      "type": "news",
-      "date": "2026-12-08",
-      "title": "ShareX Beats Snipping Tool — Free Screenshot and Screen Recorder at getsharex.com",
-      "tag": "Free Software",
-      "summary": "ShareX (getsharex.com) is the free, open-source screenshot tool for Windows that captures full screen, active window, selected region, scrolling pages, and monitors — plus records screen to video or GIF. It includes OCR (text extraction), image editing with annotation tools, color picker, QR code reader, and automated upload to dozens of destinations. No ads, no account, no subscription.",
-      "cta": {
-        "label": "Download ShareX",
-        "href": "https://getsharex.com"
-      }
+      "summary": "Comcast announced August 25, 2026 that Xfinity fiber-powered internet now serves more than 3,300 homes and businesses in Columbia County, including Lake City, Ellisville, Fort White, Mikesville, Springville, Suwannee Valley, and Winfield. Construction continues to reach 2,000+ additional locations by end of 2026. Check availability for your exact address at xfinity.com/mytown \u2014 enter your address for construction timing and service details."
     }
   ],
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "word": {
-    "word": "Proxy",
+    "word": "Kernel",
     "pos": "noun",
-    "definition": "A go-between server that fetches web content on your behalf, masking where the request came from.",
-    "example": "The office routes traffic through a proxy.",
-    "date": "2026-12-11"
+    "definition": "The core of an operating system that manages memory, hardware, and running programs.",
+    "example": "A kernel panic froze the Mac mid-edit.",
+    "date": "2026-12-12"
   },
   "crossword": {
     "title": "Math Unit 3",
-    "size": 25,
+    "size": 26,
     "grid": [
-      ".........c...............",
-      ".........h...............",
-      ".........a...............",
-      "....calculus.............",
-      ".........l...f...........",
-      ".....s...e..musical......",
-      "....respond..n...........",
-      ".....q...g...c...........",
-      ".....u...e.h.t.a.........",
-      ".shape.....a.i.l.........",
-      ".....n.....n.o.g.........",
-      ".....coincidence.........",
-      "middle.....s...b.........",
-      "a........geometry........",
-      "t..........m...a.........",
-      "h..prejudice.............",
-      "e..a.....................",
-      "m..t.....................",
-      "a..t.....................",
-      "t..e.....................",
-      "i..r.....................",
-      "c..n.....................",
-      "i........................",
-      "a........................",
-      "n........................"
+      "....d...d.................",
+      "....i.height..............",
+      "....v...s.................",
+      "..r.i...c.................",
+      "..a.d...r.................",
+      "mathematician.............",
+      "..i.d...m.................",
+      "..o.....i.................",
+      "........n.................",
+      ".......handsome......c....",
+      "........t........r...a....",
+      "........i.f......equal...f",
+      "......geometry...s...c...r",
+      "........n.a...b..p...u...a",
+      "..........t...e..o...l...c",
+      ".........musicalinstrument",
+      "..........r...t..d...s...i",
+      "......shape..............o",
+      ".........................n",
+      "..........................",
+      "..........................",
+      "..........................",
+      "..........................",
+      "..........................",
+      "..........................",
+      ".........................."
     ],
     "clues": {
       "across": [
         {
-          "num": 2,
-          "row": 4,
-          "col": 5,
-          "len": 8,
-          "answer": "calculus",
-          "clue": "highest level of math"
+          "num": 3,
+          "row": 2,
+          "col": 7,
+          "len": 6,
+          "answer": "height",
+          "clue": "weight"
         },
         {
           "num": 5,
           "row": 6,
-          "col": 13,
-          "len": 7,
-          "answer": "musical",
-          "clue": "instrument like guitar piano.."
+          "col": 1,
+          "len": 13,
+          "answer": "mathematician",
+          "clue": "someone who studies math or science"
         },
         {
           "num": 6,
-          "row": 7,
-          "col": 5,
-          "len": 7,
-          "answer": "respond",
-          "clue": "to answer"
-        },
-        {
-          "num": 9,
           "row": 10,
-          "col": 2,
-          "len": 5,
-          "answer": "shape",
-          "clue": "square  rectangle triangle"
+          "col": 8,
+          "len": 8,
+          "answer": "handsome",
+          "clue": "beautiful(men,boy)"
         },
         {
           "num": 10,
           "row": 12,
-          "col": 6,
-          "len": 11,
-          "answer": "coincidence",
-          "clue": "something happened  in accident"
-        },
-        {
-          "num": 11,
-          "row": 13,
-          "col": 1,
-          "len": 6,
-          "answer": "middle",
-          "clue": "class not poor not rich"
+          "col": 18,
+          "len": 5,
+          "answer": "equal",
+          "clue": "="
         },
         {
           "num": 12,
-          "row": 14,
-          "col": 10,
+          "row": 13,
+          "col": 7,
           "len": 8,
           "answer": "geometry",
           "clue": "math about shapes"
         },
         {
-          "num": 13,
+          "num": 14,
           "row": 16,
-          "col": 4,
-          "len": 9,
-          "answer": "prejudice",
-          "clue": "to judge before knowing someone"
+          "col": 10,
+          "len": 17,
+          "answer": "musicalinstrument",
+          "clue": "guitar,piano,vilion"
+        },
+        {
+          "num": 15,
+          "row": 18,
+          "col": 7,
+          "len": 5,
+          "answer": "shape",
+          "clue": "circle"
         }
       ],
       "down": [
         {
           "num": 1,
           "row": 1,
-          "col": 10,
-          "len": 9,
-          "answer": "challenge",
-          "clue": "to do something  difficult"
+          "col": 5,
+          "len": 7,
+          "answer": "divided",
+          "clue": "6:2=3"
         },
         {
-          "num": 3,
-          "row": 5,
-          "col": 14,
-          "len": 8,
-          "answer": "function",
-          "clue": "how something works"
+          "num": 2,
+          "row": 1,
+          "col": 9,
+          "len": 14,
+          "answer": "discrimination",
+          "clue": "unfair judgment"
         },
         {
           "num": 4,
-          "row": 6,
-          "col": 6,
-          "len": 8,
-          "answer": "sequence",
-          "clue": "in order 123456..."
+          "row": 4,
+          "col": 3,
+          "len": 5,
+          "answer": "ratio",
+          "clue": "1:3"
         },
         {
           "num": 7,
-          "row": 9,
-          "col": 12,
+          "row": 10,
+          "col": 22,
           "len": 8,
-          "answer": "handsome",
-          "clue": "the word beautiful but for men"
+          "answer": "calculus",
+          "clue": "hard math"
         },
         {
           "num": 8,
-          "row": 9,
-          "col": 16,
+          "row": 11,
+          "col": 18,
           "len": 7,
-          "answer": "algebra",
-          "clue": "math about solving problem such a 87|7"
+          "answer": "respond",
+          "clue": "answer"
+        },
+        {
+          "num": 9,
+          "row": 12,
+          "col": 11,
+          "len": 7,
+          "answer": "feature",
+          "clue": "nose mouth"
         },
         {
           "num": 11,
-          "row": 13,
-          "col": 1,
-          "len": 13,
-          "answer": "mathematician",
-          "clue": "person who study math"
+          "row": 12,
+          "col": 26,
+          "len": 8,
+          "answer": "fraction",
+          "clue": "1/2=50%"
         },
         {
           "num": 13,
-          "row": 16,
-          "col": 4,
-          "len": 7,
-          "answer": "pattern",
-          "clue": "repeated number"
+          "row": 14,
+          "col": 15,
+          "len": 4,
+          "answer": "beat",
+          "clue": "the sound of music"
         }
       ]
     },
     "category": "math",
-    "source_url": "https://crosswordlabs.com/view/math-unit-3-32",
-    "slug": "math-unit-3-32",
-    "fetched_at": "2026-07-14T19:11:18.266999+00:00",
-    "date": "2026-12-11"
+    "source_url": "https://crosswordlabs.com/view/math-unit-3-33",
+    "slug": "math-unit-3-33",
+    "fetched_at": "2026-07-14T19:11:29.251864+00:00",
+    "date": "2026-12-12"
   },
   "trivia": {
-    "q": "What's a 'phishing' email?",
-    "a": "A fake message that pretends to be your bank or boss to trick you into handing over passwords or money.",
-    "category": "Security",
-    "date": "2026-12-11"
+    "q": "What does 'Open Source' mean?",
+    "a": "The source code is public and free to use, modify, and share \u2014 like Linux.",
+    "category": "Software",
+    "date": "2026-12-12"
   },
   "joke": {
-    "q": "What's the difference between a computer and a human?",
-    "a": "A human actually knows when it's out of memory.",
-    "date": "2026-12-11"
+    "q": "Why was the USB drive always invited to parties?",
+    "a": "Because it could store the whole conversation.",
+    "date": "2026-12-12"
   },
   "poll": {
     "poll": {
