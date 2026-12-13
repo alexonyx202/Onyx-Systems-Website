@@ -1,6 +1,64 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "id": "n-2026-12-13",
+      "type": "newsletter",
+      "date": "2026-12-13",
+      "title": "CISA Adds Six Actively Exploited Flaws — Ransomware Risk",
+      "tag": "Daily Brief",
+      "summary": "CISA just added six vulnerabilities to its Known Exploited Vulnerabilities catalog — meaning attackers are actively using them right now to install ransomware and steal data. The list includes a Microsoft .NET Framework code injection flaw, a Linux kernel race condition, a Cisco ",
+      "comic": "Newsletter - 2026-12-13-comic-square.png",
+      "readMore": "https://onyxpc.us/#contact"
+    },
+    {
+      "id": "t-2026-12-13-news-1",
+      "type": "tech-note",
+      "date": "2026-12-13",
+      "title": "Critical .NET Framework Flaw NemesIIS Lets Attackers Run Code on IIS Servers — Patch via Windows Update Now",
+      "tag": "Security",
+      "summary": "A critical remote code execution flaw in .NET Framework dubbed NemesIIS (CVE-2026-142748) lets unauthenticated attackers run code on IIS servers with ASP.NET by sending a single HTTP request. Patch it now via Windows Update (Settings > Windows Update > Check for updates) or the Microsoft Update Catalog at catalog.update.microsoft.com.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-13-news-2",
+      "type": "tech-note",
+      "date": "2026-12-13",
+      "title": "Firefox 162 Adds Arc Browser Import, HDR Fixes, and Strips Tracking from Copied Links — Free at firefox.com",
+      "tag": "Software/Browser",
+      "summary": "Firefox 162 released December 8 adds Arc browser space and favorites import, fixes HDR video appearing washed out on non-HDR displays, and now strips tracking parameters when you copy a link (set a shortcut in about:keyboard). Download free at firefox.com or update via Menu > Help > About Firefox.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-13-news-3",
+      "type": "tech-note",
+      "date": "2026-12-13",
+      "title": "Clay Electric Outage Texts Tell You the Power Is Out Before Your Neighbor Knows — Free at clayelectric.com",
+      "tag": "Local North Florida",
+      "summary": "Sign up free for Clay Electric outage texts and the online outage map at clayelectric.com. You will know the power is down before your neighbor does, and you can track restoration in real time. Works on any phone, no app needed.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-13-tip-1",
+      "type": "tech-note",
+      "date": "2026-12-13",
+      "title": "Accidentally Deleted a File? Recuva Recovers It Free — No Tech Skills Needed at recuva.com",
+      "tag": "Practical/Shop",
+      "summary": "Recuva undeletes files from hard drives, USB sticks, and memory cards — even after emptying the Recycle Bin. Free, simple wizard walks you through it. Download at recuva.com (choose the \"Free\" edition, not the Pro trial).",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
     {
       "id": "n-2026-12-12",
       "type": "newsletter",
@@ -78,54 +136,6 @@
       "summary": "Criminals are placing counterfeit QR codes on parking meters and pay stations across Florida. When you scan the code, it opens a realistic payment page that steals your card details. The fake codes are stuck right over the real ones — nearly impossible to spot. Several Lake City ",
       "comic": "2026-12-10-comic-square.jpg",
       "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "n-2026-12-09",
-      "type": "newsletter",
-      "date": "2026-12-09",
-      "title": "Four Zero-Days Exploited Now — Patch Tuesday Fixes 1,541 Flaws",
-      "tag": "Daily Brief",
-      "summary": "Four zero-days are being exploited right now to install ransomware on unpatched computers. Microsoft's December security release fixes 1,541 flaws total — the largest ever. Two of the zero-days let attackers run ransomware code without any clicks. One steals email from Exchange S",
-      "comic": "Newsletter - 2026-12-09-comic-square.png",
-      "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "n-2026-12-08",
-      "type": "newsletter",
-      "date": "2026-12-08",
-      "title": "AI Voice Clones Are Calling Grandma — Here's How to Stop Them",
-      "tag": "Daily Brief",
-      "summary": "Scammers now clone a family member's voice from just three seconds of audio — a social media video, a voicemail, a public recording. They call pretending to be a grandchild in an emergency: \"Grandma, they're in trouble, they need money right now.\" The voice sounds exactly right because AI made it.\n\nWhat to do: Hang up. Call the family member back on their real number. If you can't reach them, call another relative to verify. Never send money or gift cards based on a frantic phone call, no matter how real the voice sounds.\n\nThe rule: No legitimate emergency requires you to pay immediately with gift cards or wire transfers. That's always a scam.\n\nSource: FBI IC3 alert, Scamicide.com — December 2026; FTC Consumer Alert on AI voice scams — November 2026",
-      "comic": "Newsletter - 2026-12-08-comic-square.png",
-      "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "t-2026-12-08-news1",
-      "type": "tech-note",
-      "date": "2026-12-08",
-      "title": "Firefox 161 Lets You Delete History with One Click and Autofill Credit Card Codes — Free at firefox.com",
-      "tag": "Tech Note",
-      "summary": "Firefox 161 (released November 24, 2026) adds a fire button to the toolbar for instantly deleting browsing history, cookies, and cache — choose what to clear or wipe everything at once. It also now saves and autofills credit card security codes (CVV/CVC) for faster checkout. Both features are rolling out gradually. Download free at firefox.com or update in Firefox Settings → About Firefox."
-    },
-    {
-      "id": "t-2026-12-08-tip1",
-      "type": "tech-note",
-      "date": "2026-12-08",
-      "title": "Xfinity Fiber Reaches 3,300+ Columbia County Homes — Check Your Address at xfinity.com/mytown",
-      "tag": "Tech Tip",
-      "summary": "Comcast announced August 25, 2026 that Xfinity fiber-powered internet now serves more than 3,300 homes and businesses in Columbia County, including Lake City, Ellisville, Fort White, Mikesville, Springville, Suwannee Valley, and Winfield. Construction continues to reach 2,000+ additional locations by end of 2026. Check availability for your exact address at xfinity.com/mytown — enter your address for construction timing and service details."
-    },
-    {
-      "id": "t-2026-12-08-post4",
-      "type": "tech-note",
-      "date": "2026-12-08",
-      "title": "Run AI on Your PC Free and Offline — LM Studio, Ollama, and Jan at lmstudio.ai, ollama.com, jan.ai",
-      "tag": "AI Tools",
-      "summary": "Three free tools let you run AI chatbots locally on Windows, Mac, or Linux with no account, no cloud, and no subscription. LM Studio (lmstudio.ai) offers a polished desktop app with a built-in model browser. Ollama (ollama.com) runs from the command line — install, then type ollama run llama3.2 to start. Jan (jan.ai) is open-source with a clean ChatGPT-style interface. All three download models on first use and run entirely on your hardware.",
-      "cta": {
-        "label": "Try LM Studio",
-        "href": "https://lmstudio.ai"
-      }
     }
   ]
 }

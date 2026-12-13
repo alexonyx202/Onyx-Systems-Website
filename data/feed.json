@@ -28,6 +28,18 @@
   ],
   "news": [
     {
+      "id": "onyx-2026-12-13-daily-brief",
+      "type": "newsletter",
+      "date": "2026-12-13",
+      "title": "CISA Adds 6 Exploited Vulnerabilities to Catalog \u2014 WhatsApp, Linux Kernel, Cisco, .NET, F5",
+      "tag": "Daily Brief",
+      "excerpt": "CISA added six actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog on December 9: WhatsApp (CVE-2026-23871), Linux Kernel BPF (CVE-2026-52910), Cisco Secure Email (CVE-2026-131530), .NET Framework NemesIIS (CVE-2026-142748), and two F5 flaws (CVE-2026-144435, CVE-2026-145717). Update affected software immediately \u2014 check the full list at cisa.gov/known-exploited-vulnerabilities-catalog.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
       "id": "onyx-2026-12-12-daily-brief",
       "type": "newsletter",
       "date": "2026-12-12",
@@ -68,19 +80,48 @@
       "summary": "Four zero-days are being exploited right now to install ransomware on unpatched computers. Microsoft's December security release fixes 1,541 flaws total \u2014 the largest ever. Two of the zero-days let attackers run ransomware code without any clicks. One steals email from Exchange S",
       "comic": "Newsletter - 2026-12-09-comic-square.png",
       "read_more": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "n-2026-12-08",
-      "type": "newsletter",
-      "date": "2026-12-08",
-      "title": "AI Voice Clones Are Calling Grandma \u2014 Here's How to Stop Them",
-      "tag": "Daily Brief",
-      "summary": "Scammers now clone a family member's voice from just three seconds of audio \u2014 a social media video, a voicemail, a public recording. They call pretending to be a grandchild in an emergency: \"Grandma, they're in trouble, they need money right now.\" The voice sounds exactly right because AI made it.\n\nWhat to do: Hang up. Call the family member back on their real number. If you can't reach them, call another relative to verify. Never send money or gift cards based on a frantic phone call, no matter how real the voice sounds.\n\nThe rule: No legitimate emergency requires you to pay immediately with gift cards or wire transfers. That's always a scam.\n\nSource: FBI IC3 alert, Scamicide.com \u2014 December 2026; FTC Consumer Alert on AI voice scams \u2014 November 2026",
-      "comic": "Newsletter - 2026-12-08-comic-square.png",
-      "read_more": "https://onyxpc.us/#contact"
     }
   ],
   "posts": [
+    {
+      "id": "onyx-2026-12-13-news-3",
+      "type": "news",
+      "date": "2026-12-13",
+      "title": "Clay Electric Outage Texts Tell You the Power Is Out Before Your Neighbor Knows \u2014 Free at clayelectric.com",
+      "tag": "Local North Florida",
+      "summary": "Sign up free for Clay Electric outage texts and the online outage map at clayelectric.com. You will know the power is down before your neighbor does, and you can track restoration in real time. Works on any phone, no app needed.",
+      "truth": "Most folks wait until the lights flicker to wonder if it's just them. The outage text beats the neighbor's text every time \u2014 and you can shut down your computer properly before the battery dies.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "onyx-2026-12-13-news-2",
+      "type": "news",
+      "date": "2026-12-13",
+      "title": "Firefox 162 Adds Arc Browser Import, HDR Fixes, and Strips Tracking from Copied Links \u2014 Free at firefox.com",
+      "tag": "Software/Browser",
+      "summary": "Firefox 162 released December 8 adds Arc browser space and favorites import, fixes HDR video appearing washed out on non-HDR displays, and now strips tracking parameters when you copy a link (set a shortcut in about:keyboard). Download free at firefox.com or update via Menu > Help > About Firefox.",
+      "truth": "People stick with Chrome because it's what they know. But Firefox 162 importing Arc spaces is a big deal \u2014 Arc users get their whole setup moved over in one click, and they get better privacy without the Google tracking.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "onyx-2026-12-13-news-1",
+      "type": "news",
+      "date": "2026-12-13",
+      "title": "Critical .NET Framework Flaw NemesIIS Lets Attackers Run Code on IIS Servers \u2014 Patch via Windows Update Now",
+      "tag": "Security",
+      "summary": "A critical remote code execution flaw in .NET Framework dubbed NemesIIS (CVE-2026-142748) lets unauthenticated attackers run code on IIS servers with ASP.NET by sending a single HTTP request. Patch it now via Windows Update (Settings > Windows Update > Check for updates) or the Microsoft Update Catalog at catalog.update.microsoft.com.",
+      "truth": "Most people think server exploits only hit big companies. The truth: any Windows machine running IIS with ASP.NET exposed to the internet is a target \u2014 including that old Windows Server box in a closet running a small business app.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
     {
       "id": "onyx-2026-12-12-news-3",
       "type": "news",
@@ -108,37 +149,13 @@
       }
     },
     {
-      "id": "onyx-2026-12-12-news-1",
-      "type": "news",
-      "date": "2026-12-12",
-      "title": "Microsoft December 2026 Patch Tuesday Fixes 1,541 Flaws \u2014 Run Windows Update Today",
-      "tag": "Tech Note",
-      "summary": "Microsoft released December 2026 Patch Tuesday on December 8 fixing 1,541 vulnerabilities including 105 Critical and 4 zero-days (2 actively exploited: CVE-2026-145693 Exchange Server spoofing, CVE-2026-139934 Azure API Management). Run Windows Update at Settings > Windows Update to install KB5135566.",
-      "truth": "Most people ignore updates until something breaks. I see it every week \u2014 a computer comes in crawling with malware that a simple Patch Tuesday would have stopped. The record-breaking 1,541 fixes this month isn't bloat; it's Microsoft finally using AI to catch what humans missed. Install it tonight.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-11-news-1",
-      "type": "news",
-      "date": "2026-12-11",
-      "title": "Windows 11 December Update Adds 6 New Features \u2014 Faster Search Modern Run Dialog and Better Windows Hello",
-      "tag": "Tech Note",
-      "summary": "Get KB5135566 free from Settings > Windows Update \u2014 it installs automatically or download from the Microsoft Update Catalog. New features include inline actions in Search, a modern Run dialog (enable at Settings > System > Advanced), and Windows Hello auto-brightness for facial recognition in dim light.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-11-news-2",
-      "type": "news",
-      "date": "2026-12-11",
-      "title": "Firefox 161 Adds Per-Site VPN Classic Themes and Fire Button \u2014 Free Update at firefox.com",
-      "tag": "Tech Note",
-      "summary": "Open Firefox, click menu > Help > About Firefox to update free to 161.0.1 \u2014 new features include per-site VPN rules (toggle the built-in VPN on/off for individual sites), classic Firefox themes (OLED, Proton, solid colors), and a Fire button on regular windows to clear history fast.",
+      "id": "onyx-2026-12-13-tip-1",
+      "type": "tip",
+      "date": "2026-12-13",
+      "title": "Accidentally Deleted a File? Recuva Recovers It Free \u2014 No Tech Skills Needed at recuva.com",
+      "tag": "Practical/Shop",
+      "summary": "Recuva undeletes files from hard drives, USB sticks, and memory cards \u2014 even after emptying the Recycle Bin. Free, simple wizard walks you through it. Download at recuva.com (choose the \"Free\" edition, not the Pro trial).",
+      "truth": "People panic and download the first \"data recovery\" tool they see \u2014 usually a $70 scam that recovers nothing. Recuva has been free and honest for 15+ years. Run it from a USB stick so you don't overwrite the deleted file.",
       "cta": {
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
@@ -178,13 +195,13 @@
       "summary": "Comcast announced August 25, 2026 that Xfinity fiber-powered internet now serves more than 3,300 homes and businesses in Columbia County, including Lake City, Ellisville, Fort White, Mikesville, Springville, Suwannee Valley, and Winfield. Construction continues to reach 2,000+ additional locations by end of 2026. Check availability for your exact address at xfinity.com/mytown \u2014 enter your address for construction timing and service details."
     }
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "word": {
-    "word": "Kernel",
+    "word": "Patch",
     "pos": "noun",
-    "definition": "The core of an operating system that manages memory, hardware, and running programs.",
-    "example": "A kernel panic froze the Mac mid-edit.",
-    "date": "2026-12-12"
+    "definition": "A small update that fixes a bug or closes a security hole in software.",
+    "example": "Install the patch before the flaw gets exploited.",
+    "date": "2026-12-13"
   },
   "crossword": {
     "title": "Math Unit 3",
@@ -344,42 +361,46 @@
       ]
     },
     "category": "math",
-    "source_url": "https://crosswordlabs.com/view/math-unit-3-33",
-    "slug": "math-unit-3-33",
-    "fetched_at": "2026-07-14T19:11:29.251864+00:00",
-    "date": "2026-12-12"
+    "source_url": "https://crosswordlabs.com/view/math-unit-3-34",
+    "slug": "math-unit-3-34",
+    "fetched_at": "2026-07-14T19:11:29.831146+00:00",
+    "date": "2026-12-13"
   },
   "trivia": {
-    "q": "What does 'Open Source' mean?",
-    "a": "The source code is public and free to use, modify, and share \u2014 like Linux.",
-    "category": "Software",
-    "date": "2026-12-12"
+    "q": "What is the difference between a modem and a router?",
+    "a": "A modem brings the internet in from your provider; a router shares that connection with your devices.",
+    "category": "Network",
+    "date": "2026-12-13"
   },
   "joke": {
-    "q": "Why was the USB drive always invited to parties?",
-    "a": "Because it could store the whole conversation.",
-    "date": "2026-12-12"
+    "q": "How does a computer get drunk?",
+    "a": "It takes screenshots.",
+    "date": "2026-12-13"
   },
   "poll": {
     "poll": {
-      "weekOf": "2026-12-06",
-      "question": "Best time for a house call?",
+      "weekOf": "2026-12-13",
+      "question": "What's your biggest tech headache right now?",
       "options": [
         {
-          "id": "morning",
-          "label": "Morning"
+          "id": "slow",
+          "label": "Sluggish, slow computer"
         },
         {
-          "id": "after5",
-          "label": "After 5 PM"
+          "id": "virus",
+          "label": "Virus / pop-ups"
         },
         {
-          "id": "weekend",
-          "label": "Weekend"
+          "id": "wifi",
+          "label": "Wi-Fi that drops"
         },
         {
-          "id": "drop",
-          "label": "I'll drop it off"
+          "id": "data",
+          "label": "Scared I'll lose my files"
+        },
+        {
+          "id": "mac",
+          "label": "My Mac needs help"
         }
       ]
     }
