@@ -28,6 +28,24 @@
   ],
   "news": [
     {
+      "id": "onyx-2026-12-14-daily-brief",
+      "type": "newsletter",
+      "date": "2026-12-14",
+      "title": "Daily Brief \u2014 Microsoft Patch Tuesday Fixes 1,541 Flaws Including Four Zero-Days Exploited in Attacks",
+      "tag": "Daily Brief",
+      "excerpt": "Microsoft released December 2026 security updates on December 8 fixing a record 1,541 vulnerabilities across Windows, Office, Exchange, and Azure. Two zero-days were actively exploited \u2014 one in Azure API Management stealing API credentials, and one in Exchange Server targeting Outlook on the web. Two more were publicly disclosed: a Windows Narrator lock-screen bypass and an Entra Connect privilege escalation. Run Windows Update now at Settings > Windows Update to get KB5135566.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#DailyBrief"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
       "id": "onyx-2026-12-13-daily-brief",
       "type": "newsletter",
       "date": "2026-12-13",
@@ -70,19 +88,70 @@
       "summary": "Criminals are placing counterfeit QR codes on parking meters and pay stations across Florida. When you scan the code, it opens a realistic payment page that steals your card details. The fake codes are stuck right over the real ones \u2014 nearly impossible to spot. Several Lake City ",
       "comic": "2026-12-10-comic-square.jpg",
       "read_more": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "n-2026-12-09",
-      "type": "newsletter",
-      "date": "2026-12-09",
-      "title": "Four Zero-Days Exploited Now \u2014 Patch Tuesday Fixes 1,541 Flaws",
-      "tag": "Daily Brief",
-      "summary": "Four zero-days are being exploited right now to install ransomware on unpatched computers. Microsoft's December security release fixes 1,541 flaws total \u2014 the largest ever. Two of the zero-days let attackers run ransomware code without any clicks. One steals email from Exchange S",
-      "comic": "Newsletter - 2026-12-09-comic-square.png",
-      "read_more": "https://onyxpc.us/#contact"
     }
   ],
   "posts": [
+    {
+      "id": "onyx-2026-12-14-news-4",
+      "type": "news",
+      "date": "2026-12-14",
+      "title": "CISA Adds Six Actively Exploited Vulnerabilities to Catalog \u2014 WhatsApp, Linux Kernel, Cisco, Microsoft .NET, F5",
+      "tag": "Security",
+      "summary": "On December 9, 2026, CISA added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, all with evidence of active exploitation. Affected products: Meta WhatsApp (CVE-2026-23871), Linux Kernel BPF (CVE-2026-52910), Cisco Secure Email Gateway (CVE-2026-131530), Microsoft .NET Framework (CVE-2026-142748, \"NemesIIS\"), F5 AI Guardrails (CVE-2026-144435), and F5 BIG-IP APM (CVE-2026-145717). Check the KEV catalog at cisa.gov/known-exploited-vulnerabilities-catalog for details and apply vendor patches immediately.",
+      "truth": "The KEV catalog isn't just for government IT \u2014 it's a \"patch these *now*\" list for everyone. When CISA says a flaw is being exploited in the wild, that means criminals are actively using it. The Microsoft .NET bug (NemesIIS) lets attackers run code on IIS servers with a single HTTP request. If you run a Windows server with ASP.NET, you're in the crosshairs.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#CISA",
+        "#KEV",
+        "#VulnerabilityManagement"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "onyx-2026-12-14-news-3",
+      "type": "news",
+      "date": "2026-12-14",
+      "title": "Firefox 161.0.1 Fixes High-Severity Information Disclosure Bug \u2014 Free Update at firefox.com",
+      "tag": "Software/Browser",
+      "summary": "Update Firefox to 161.0.1 released December 2, 2026. The update patches a high-severity information disclosure vulnerability in the Toolkit component. Also fixed: WebGL failures on older Macs, CSS filter printing issues, insecure request upgrade failures, distorted popup menus and memory leaks on Linux KDE Plasma with AMD graphics, and unreadable PDF icons. Get it free at firefox.com or click the menu (\u2630) > Help > About Firefox to auto-update.",
+      "truth": "People treat browser updates like optional d\u00e9cor. They're not \u2014 your browser is the front door to everything you do online. A single unpatched flaw can hand over your passwords, sessions, and history. Firefox 161.0.1 fixes a bug that literally leaks data. Takes two minutes. Do it.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#Firefox",
+        "#BrowserSecurity"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "onyx-2026-12-14-news-2",
+      "type": "news",
+      "date": "2026-12-14",
+      "title": "Microsoft December 2026 Patch Tuesday Fixes 1,541 Flaws Including Four Zero-Days Exploited in Attacks",
+      "tag": "Security",
+      "summary": "Run Windows Update today at Settings > Windows Update to install KB5135566 (Windows 11 24H2/25H2/26H2) and KB5134642 (Windows 10 ESU). The December 8, 2026 Patch Tuesday addresses 1,541 vulnerabilities \u2014 105 rated Critical \u2014 including two actively exploited zero-days in Azure API Management and Exchange Server, plus two publicly disclosed flaws in Windows Narrator and Entra Connect. Also patched: a critical .NET Framework remote-code-execution bug (CVE-2026-142748, \"NemesIIS\") affecting IIS servers.",
+      "truth": "Most people skip updates because they're afraid something will break. In 28 years, I've seen way more computers ruined by *not* updating than by updating. The exploits fixed this month are already being used in real attacks \u2014 waiting is the bigger risk.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#WindowsUpdate",
+        "#Security"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
     {
       "id": "onyx-2026-12-13-news-3",
       "type": "news",
@@ -110,39 +179,21 @@
       }
     },
     {
-      "id": "onyx-2026-12-13-news-1",
-      "type": "news",
-      "date": "2026-12-13",
-      "title": "Critical .NET Framework Flaw NemesIIS Lets Attackers Run Code on IIS Servers \u2014 Patch via Windows Update Now",
-      "tag": "Security",
-      "summary": "A critical remote code execution flaw in .NET Framework dubbed NemesIIS (CVE-2026-142748) lets unauthenticated attackers run code on IIS servers with ASP.NET by sending a single HTTP request. Patch it now via Windows Update (Settings > Windows Update > Check for updates) or the Microsoft Update Catalog at catalog.update.microsoft.com.",
-      "truth": "Most people think server exploits only hit big companies. The truth: any Windows machine running IIS with ASP.NET exposed to the internet is a target \u2014 including that old Windows Server box in a closet running a small business app.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-12-news-3",
-      "type": "news",
-      "date": "2026-12-12",
-      "title": "Firefox 161.0.1 Patches High-Severity Info Disclosure Bug \u2014 Free Update at firefox.com",
-      "tag": "Tech Note",
-      "summary": "Mozilla released Firefox 161.0.1 on December 2, 2026 fixing CVE-2026-147141, a high-severity information disclosure vulnerability in the Toolkit component. Update Firefox at firefox.com (open the menu, choose Help, then About Firefox) \u2014 it downloads and installs the update automatically.",
-      "truth": "Firefox doesn't get the attention Chrome does, but it's the browser I recommend for privacy. This Toolkit flaw lets a malicious site read data it shouldn't \u2014 passwords, form history, local storage. Mozilla rates it high severity. The fix is one click. If you use Firefox for banking or work, update today.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-12-news-2",
-      "type": "news",
-      "date": "2026-12-12",
-      "title": "Chrome 159 Fixes 273 Security Flaws Including 6 Critical \u2014 Update at chrome://settings/help",
-      "tag": "Tech Note",
-      "summary": "Google rolled out Chrome 159 on December 8, 2026 with 273 security fixes including 6 critical vulnerabilities in ANGLE (graphics), Dawn (WebGPU), WebAudio, and ShapeDetection components. Update Chrome at chrome://settings/help (open the three-dot menu, choose Help, then About Google Chrome) \u2014 it will check and install automatically.",
-      "truth": "Chrome updates are the easiest security win there is. It takes 30 seconds, requires no restart on most machines, and patches the exact memory bugs attackers use to break out of the browser sandbox. Six critical flaws this month \u2014 all memory corruption in the graphics and audio stacks. If you're on Chrome 158 or older, you're exposed.",
+      "id": "onyx-2026-12-14-tip-1",
+      "type": "tip",
+      "date": "2026-12-14",
+      "title": "Find Any File Instantly Free with Everything Search \u2014 Indexes Your Whole Drive in Seconds",
+      "tag": "Practical/Shop",
+      "summary": "Stop digging through folders. Download Everything Search free at voidtools.com \u2014 it indexes every file on your NTFS drive in seconds and shows results as you type. No waiting for Windows Search to crawl. Works on Windows 11, 10, 8, 7. Portable version available (no install needed). Just download, run, type a name or partial name, and see every match instantly. Supports wildcards, regex, and path searches.",
+      "truth": "I watch customers spend ten minutes hunting for a PDF they saved \"somewhere.\" Everything Search finds it in one second. It's the single most useful free tool I put on every machine. Windows Search is slow because it indexes content; Everything only indexes names \u2014 and that's usually all you need.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#EverythingSearch",
+        "#FileSearch",
+        "#Productivity"
+      ],
       "cta": {
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
@@ -195,187 +246,190 @@
       "summary": "Comcast announced August 25, 2026 that Xfinity fiber-powered internet now serves more than 3,300 homes and businesses in Columbia County, including Lake City, Ellisville, Fort White, Mikesville, Springville, Suwannee Valley, and Winfield. Construction continues to reach 2,000+ additional locations by end of 2026. Check availability for your exact address at xfinity.com/mytown \u2014 enter your address for construction timing and service details."
     }
   ],
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "word": {
-    "word": "Patch",
-    "pos": "noun",
-    "definition": "A small update that fixes a bug or closes a security hole in software.",
-    "example": "Install the patch before the flaw gets exploited.",
-    "date": "2026-12-13"
+    "word": "Overclock",
+    "pos": "verb",
+    "definition": "To run a chip faster than its stock speed for more performance \u2014 at the cost of heat and stability.",
+    "example": "He overclocked the GPU for a few extra frames.",
+    "date": "2026-12-14"
   },
   "crossword": {
     "title": "Math Unit 3",
-    "size": 26,
+    "size": 29,
     "grid": [
-      "....d...d.................",
-      "....i.height..............",
-      "....v...s.................",
-      "..r.i...c.................",
-      "..a.d...r.................",
-      "mathematician.............",
-      "..i.d...m.................",
-      "..o.....i.................",
-      "........n.................",
-      ".......handsome......c....",
-      "........t........r...a....",
-      "........i.f......equal...f",
-      "......geometry...s...c...r",
-      "........n.a...b..p...u...a",
-      "..........t...e..o...l...c",
-      ".........musicalinstrument",
-      "..........r...t..d...s...i",
-      "......shape..............o",
-      ".........................n",
-      "..........................",
-      "..........................",
-      "..........................",
-      "..........................",
-      "..........................",
-      "..........................",
-      ".........................."
+      "........calculus.............",
+      "........o....................",
+      "........i....................",
+      "......handsome...............",
+      "........c....................",
+      "g.....g.i......s......p..f...",
+      "u.shape.d......i....challenge",
+      "i.....o.e......m...m..t..a...",
+      "discrimination.i.height..t...",
+      "e.....e.c......l...d..e..u...",
+      "l...mathematician..d..r..r...",
+      "i.....r........r...l..n..e...",
+      "n.....y.......divided........",
+      "e..............t.............",
+      "...............y.............",
+      ".............................",
+      ".............................",
+      ".............................",
+      ".............................",
+      ".............................",
+      ".............................",
+      ".............................",
+      ".............................",
+      ".............................",
+      ".............................",
+      ".............................",
+      ".............................",
+      ".............................",
+      "............................."
     ],
     "clues": {
       "across": [
         {
-          "num": 3,
-          "row": 2,
+          "num": 1,
+          "row": 1,
+          "col": 9,
+          "len": 8,
+          "answer": "calculus",
+          "clue": "the highest level of math that goes after algebra 2"
+        },
+        {
+          "num": 2,
+          "row": 4,
           "col": 7,
+          "len": 8,
+          "answer": "handsome",
+          "clue": "beautiful men"
+        },
+        {
+          "num": 8,
+          "row": 7,
+          "col": 3,
+          "len": 5,
+          "answer": "shape",
+          "clue": "square, triangle, circle"
+        },
+        {
+          "num": 9,
+          "row": 7,
+          "col": 21,
+          "len": 9,
+          "answer": "challenge",
+          "clue": "something difficult"
+        },
+        {
+          "num": 11,
+          "row": 9,
+          "col": 1,
+          "len": 14,
+          "answer": "discrimination",
+          "clue": "unfair judgement that based on race"
+        },
+        {
+          "num": 12,
+          "row": 9,
+          "col": 18,
           "len": 6,
           "answer": "height",
           "clue": "weight"
         },
         {
-          "num": 5,
-          "row": 6,
-          "col": 1,
+          "num": 13,
+          "row": 11,
+          "col": 5,
           "len": 13,
           "answer": "mathematician",
-          "clue": "someone who studies math or science"
-        },
-        {
-          "num": 6,
-          "row": 10,
-          "col": 8,
-          "len": 8,
-          "answer": "handsome",
-          "clue": "beautiful(men,boy)"
-        },
-        {
-          "num": 10,
-          "row": 12,
-          "col": 18,
-          "len": 5,
-          "answer": "equal",
-          "clue": "="
-        },
-        {
-          "num": 12,
-          "row": 13,
-          "col": 7,
-          "len": 8,
-          "answer": "geometry",
-          "clue": "math about shapes"
+          "clue": "person who studies math"
         },
         {
           "num": 14,
-          "row": 16,
-          "col": 10,
-          "len": 17,
-          "answer": "musicalinstrument",
-          "clue": "guitar,piano,vilion"
-        },
-        {
-          "num": 15,
-          "row": 18,
-          "col": 7,
-          "len": 5,
-          "answer": "shape",
-          "clue": "circle"
+          "row": 13,
+          "col": 15,
+          "len": 7,
+          "answer": "divided",
+          "clue": "to separate into parts"
         }
       ],
       "down": [
         {
           "num": 1,
           "row": 1,
-          "col": 5,
-          "len": 7,
-          "answer": "divided",
-          "clue": "6:2=3"
+          "col": 9,
+          "len": 11,
+          "answer": "coincidence",
+          "clue": "but chance, not planned"
         },
         {
-          "num": 2,
-          "row": 1,
-          "col": 9,
-          "len": 14,
-          "answer": "discrimination",
-          "clue": "unfair judgment"
+          "num": 3,
+          "row": 6,
+          "col": 1,
+          "len": 9,
+          "answer": "guideline",
+          "clue": "rule"
         },
         {
           "num": 4,
-          "row": 4,
-          "col": 3,
-          "len": 5,
-          "answer": "ratio",
-          "clue": "1:3"
+          "row": 6,
+          "col": 7,
+          "len": 8,
+          "answer": "geometry",
+          "clue": "math were you learn about shapes"
+        },
+        {
+          "num": 5,
+          "row": 6,
+          "col": 16,
+          "len": 10,
+          "answer": "similarity",
+          "clue": "many things in common"
+        },
+        {
+          "num": 6,
+          "row": 6,
+          "col": 23,
+          "len": 7,
+          "answer": "pattern",
+          "clue": "repeated numbers"
         },
         {
           "num": 7,
-          "row": 10,
-          "col": 22,
-          "len": 8,
-          "answer": "calculus",
-          "clue": "hard math"
-        },
-        {
-          "num": 8,
-          "row": 11,
-          "col": 18,
-          "len": 7,
-          "answer": "respond",
-          "clue": "answer"
-        },
-        {
-          "num": 9,
-          "row": 12,
-          "col": 11,
+          "row": 6,
+          "col": 26,
           "len": 7,
           "answer": "feature",
-          "clue": "nose mouth"
+          "clue": "different parts of face"
         },
         {
-          "num": 11,
-          "row": 12,
-          "col": 26,
-          "len": 8,
-          "answer": "fraction",
-          "clue": "1/2=50%"
-        },
-        {
-          "num": 13,
-          "row": 14,
-          "col": 15,
-          "len": 4,
-          "answer": "beat",
-          "clue": "the sound of music"
+          "num": 10,
+          "row": 8,
+          "col": 20,
+          "len": 6,
+          "answer": "middle",
+          "clue": "class working class"
         }
       ]
     },
     "category": "math",
-    "source_url": "https://crosswordlabs.com/view/math-unit-3-34",
-    "slug": "math-unit-3-34",
-    "fetched_at": "2026-07-14T19:11:29.831146+00:00",
-    "date": "2026-12-13"
+    "source_url": "https://crosswordlabs.com/view/math-unit-3-39",
+    "slug": "math-unit-3-39",
+    "fetched_at": "2026-07-14T19:18:38.498914+00:00",
+    "date": "2026-12-14"
   },
   "trivia": {
-    "q": "What is the difference between a modem and a router?",
-    "a": "A modem brings the internet in from your provider; a router shares that connection with your devices.",
-    "category": "Network",
-    "date": "2026-12-13"
+    "q": "What does 'BIOS' stand for?",
+    "a": "Basic Input/Output System \u2014 the firmware that starts your hardware and hands off to the OS.",
+    "category": "Hardware",
+    "date": "2026-12-14"
   },
   "joke": {
-    "q": "How does a computer get drunk?",
-    "a": "It takes screenshots.",
-    "date": "2026-12-13"
+    "q": "Why did the IT guy bring a ladder to work?",
+    "a": "To reach the cloud.",
+    "date": "2026-12-14"
   },
   "poll": {
     "poll": {
