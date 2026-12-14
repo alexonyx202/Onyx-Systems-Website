@@ -1,163 +1,166 @@
 {
   "title": "Math Unit 3",
-  "size": 26,
+  "size": 29,
   "grid": [
-    "....d...d.................",
-    "....i.height..............",
-    "....v...s.................",
-    "..r.i...c.................",
-    "..a.d...r.................",
-    "mathematician.............",
-    "..i.d...m.................",
-    "..o.....i.................",
-    "........n.................",
-    ".......handsome......c....",
-    "........t........r...a....",
-    "........i.f......equal...f",
-    "......geometry...s...c...r",
-    "........n.a...b..p...u...a",
-    "..........t...e..o...l...c",
-    ".........musicalinstrument",
-    "..........r...t..d...s...i",
-    "......shape..............o",
-    ".........................n",
-    "..........................",
-    "..........................",
-    "..........................",
-    "..........................",
-    "..........................",
-    "..........................",
-    ".........................."
+    "........calculus.............",
+    "........o....................",
+    "........i....................",
+    "......handsome...............",
+    "........c....................",
+    "g.....g.i......s......p..f...",
+    "u.shape.d......i....challenge",
+    "i.....o.e......m...m..t..a...",
+    "discrimination.i.height..t...",
+    "e.....e.c......l...d..e..u...",
+    "l...mathematician..d..r..r...",
+    "i.....r........r...l..n..e...",
+    "n.....y.......divided........",
+    "e..............t.............",
+    "...............y.............",
+    ".............................",
+    ".............................",
+    ".............................",
+    ".............................",
+    ".............................",
+    ".............................",
+    ".............................",
+    ".............................",
+    ".............................",
+    ".............................",
+    ".............................",
+    ".............................",
+    ".............................",
+    "............................."
   ],
   "clues": {
     "across": [
       {
-        "num": 3,
-        "row": 2,
+        "num": 1,
+        "row": 1,
+        "col": 9,
+        "len": 8,
+        "answer": "calculus",
+        "clue": "the highest level of math that goes after algebra 2"
+      },
+      {
+        "num": 2,
+        "row": 4,
         "col": 7,
+        "len": 8,
+        "answer": "handsome",
+        "clue": "beautiful men"
+      },
+      {
+        "num": 8,
+        "row": 7,
+        "col": 3,
+        "len": 5,
+        "answer": "shape",
+        "clue": "square, triangle, circle"
+      },
+      {
+        "num": 9,
+        "row": 7,
+        "col": 21,
+        "len": 9,
+        "answer": "challenge",
+        "clue": "something difficult"
+      },
+      {
+        "num": 11,
+        "row": 9,
+        "col": 1,
+        "len": 14,
+        "answer": "discrimination",
+        "clue": "unfair judgement that based on race"
+      },
+      {
+        "num": 12,
+        "row": 9,
+        "col": 18,
         "len": 6,
         "answer": "height",
         "clue": "weight"
       },
       {
-        "num": 5,
-        "row": 6,
-        "col": 1,
+        "num": 13,
+        "row": 11,
+        "col": 5,
         "len": 13,
         "answer": "mathematician",
-        "clue": "someone who studies math or science"
-      },
-      {
-        "num": 6,
-        "row": 10,
-        "col": 8,
-        "len": 8,
-        "answer": "handsome",
-        "clue": "beautiful(men,boy)"
-      },
-      {
-        "num": 10,
-        "row": 12,
-        "col": 18,
-        "len": 5,
-        "answer": "equal",
-        "clue": "="
-      },
-      {
-        "num": 12,
-        "row": 13,
-        "col": 7,
-        "len": 8,
-        "answer": "geometry",
-        "clue": "math about shapes"
+        "clue": "person who studies math"
       },
       {
         "num": 14,
-        "row": 16,
-        "col": 10,
-        "len": 17,
-        "answer": "musicalinstrument",
-        "clue": "guitar,piano,vilion"
-      },
-      {
-        "num": 15,
-        "row": 18,
-        "col": 7,
-        "len": 5,
-        "answer": "shape",
-        "clue": "circle"
+        "row": 13,
+        "col": 15,
+        "len": 7,
+        "answer": "divided",
+        "clue": "to separate into parts"
       }
     ],
     "down": [
       {
         "num": 1,
         "row": 1,
-        "col": 5,
-        "len": 7,
-        "answer": "divided",
-        "clue": "6:2=3"
+        "col": 9,
+        "len": 11,
+        "answer": "coincidence",
+        "clue": "but chance, not planned"
       },
       {
-        "num": 2,
-        "row": 1,
-        "col": 9,
-        "len": 14,
-        "answer": "discrimination",
-        "clue": "unfair judgment"
+        "num": 3,
+        "row": 6,
+        "col": 1,
+        "len": 9,
+        "answer": "guideline",
+        "clue": "rule"
       },
       {
         "num": 4,
-        "row": 4,
-        "col": 3,
-        "len": 5,
-        "answer": "ratio",
-        "clue": "1:3"
+        "row": 6,
+        "col": 7,
+        "len": 8,
+        "answer": "geometry",
+        "clue": "math were you learn about shapes"
+      },
+      {
+        "num": 5,
+        "row": 6,
+        "col": 16,
+        "len": 10,
+        "answer": "similarity",
+        "clue": "many things in common"
+      },
+      {
+        "num": 6,
+        "row": 6,
+        "col": 23,
+        "len": 7,
+        "answer": "pattern",
+        "clue": "repeated numbers"
       },
       {
         "num": 7,
-        "row": 10,
-        "col": 22,
-        "len": 8,
-        "answer": "calculus",
-        "clue": "hard math"
-      },
-      {
-        "num": 8,
-        "row": 11,
-        "col": 18,
-        "len": 7,
-        "answer": "respond",
-        "clue": "answer"
-      },
-      {
-        "num": 9,
-        "row": 12,
-        "col": 11,
+        "row": 6,
+        "col": 26,
         "len": 7,
         "answer": "feature",
-        "clue": "nose mouth"
+        "clue": "different parts of face"
       },
       {
-        "num": 11,
-        "row": 12,
-        "col": 26,
-        "len": 8,
-        "answer": "fraction",
-        "clue": "1/2=50%"
-      },
-      {
-        "num": 13,
-        "row": 14,
-        "col": 15,
-        "len": 4,
-        "answer": "beat",
-        "clue": "the sound of music"
+        "num": 10,
+        "row": 8,
+        "col": 20,
+        "len": 6,
+        "answer": "middle",
+        "clue": "class working class"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math-unit-3-34",
-  "slug": "math-unit-3-34",
-  "fetched_at": "2026-07-14T19:11:29.831146+00:00",
-  "date": "2026-12-13"
+  "source_url": "https://crosswordlabs.com/view/math-unit-3-39",
+  "slug": "math-unit-3-39",
+  "fetched_at": "2026-07-14T19:18:38.498914+00:00",
+  "date": "2026-12-14"
 }
