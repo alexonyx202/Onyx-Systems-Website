@@ -28,6 +28,21 @@
   ],
   "news": [
     {
+      "id": "onyx-2026-12-16-daily-brief-auto",
+      "type": "newsletter",
+      "date": "2026-12-16",
+      "title": "CISA Adds Four Actively Exploited Vulnerabilities — Update Windows and Apps Now",
+      "tag": "Daily Brief",
+      "excerpt": "CISA added 4 actively exploited flaws (3 Ping Identity + 1 Vite) to the Known Exploited Vulnerabilities catalog on Dec 4 and Dec 11. Patch Windows via Settings > Windows Update and update your apps.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#DailyBrief"
+      ],
+      "read_more": "#contact"
+    },
+    {
       "id": "onyx-2026-12-15-daily-brief-auto",
       "type": "newsletter",
       "date": "2026-12-15",
@@ -98,6 +113,42 @@
     }
   ],
   "posts": [
+    {
+      "id": "onyx-2026-12-16-post-1",
+      "type": "news",
+      "date": "2026-12-16",
+      "title": "Fake Invoice Emails Are Flooding Inboxes — Here's How to Spot the Scam",
+      "tag": "Tech Note",
+      "summary": "Scammers send fake invoices for services you never ordered. Don't click links or call numbers in the email. Verify by logging into the real site directly or calling the company's known number. Report to reportfraud.ftc.gov.",
+      "truth": "I see this every week — someone pays a fake $300 \"renewal\" before realizing it's a scam. The invoice looks real, the logo matches, but the payment link goes to a criminal.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "onyx-2026-12-16-post-2",
+      "type": "tip",
+      "date": "2026-12-16",
+      "title": "Windows Storage Sense Cleans Up 5–50 GB Automatically — Turn It On in 30 Seconds",
+      "tag": "Tech Tip",
+      "summary": "Open Settings > System > Storage > Storage Sense and turn it on. It automatically deletes temp files, old downloads, and empties the Recycle Bin on a schedule you set. Free, built into Windows, no download needed.",
+      "truth": "Most customers' C: drives are full of junk they didn't know was there. Storage Sense handles it silently while you work.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
     {
       "id": "onyx-2026-12-15-post-1",
       "type": "news",
@@ -260,7 +311,7 @@
       }
     }
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "word": {
     "word": "Overclock",
     "pos": "verb",
