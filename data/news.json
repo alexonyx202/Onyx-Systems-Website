@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "id": "n-2026-12-17",
+      "type": "newsletter",
+      "date": "2026-12-17",
+      "title": "That 'Verify You're Human' Box Is a Trap — Microsoft Warns of New ClickFix Campaign",
+      "tag": "Daily Brief",
+      "summary": "Microsoft Threat Intelligence revealed December 8 a new ClickFix campaign that uses fake CAPTCHA boxes to trick people into running malicious PowerShell commands. You visit a website — often one showing cryptocurrency prices — and a \"verify you're human\" box appears. Instead of c",
+      "comic": "Newsletter - 2026-12-17-comic-square.png",
+      "readMore": "https://onyxpc.us/#contact"
+    },
+    {
+      "id": "t-2026-12-17",
+      "type": "tech-note",
+      "date": "2026-12-17",
+      "title": "CISA Adds 10 Actively Exploited Vulnerabilities This Week — Update Your Software Now",
+      "tag": "Security Alert",
+      "summary": "CISA added 10 new vulnerabilities to its Known Exploited Vulnerabilities catalog on December 9 and 10 — including flaws in WhatsApp, Linux kernel, Microsoft .NET, Cisco, F5, Palo Alto, JetBrains, and Fortinet. Update Windows at Settings > Windows Update, update browsers at their About pages, and patch network gear from vendor advisories.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-17-post2",
+      "type": "tech-note",
+      "date": "2026-12-17",
+      "title": "Firefox 162 Imports Your Arc Browser Data Free — Spaces, Favorites, History Come Over Automatically",
+      "tag": "Tech Note",
+      "summary": "Firefox 162 released December 8 adds one-click import from the Arc browser (which is ending service). Open Firefox > Menu > Bookmarks > Import Data > Select Arc > Choose what to bring over. Free download at firefox.com.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-17-post3",
+      "type": "tech-note",
+      "date": "2026-12-17",
+      "title": "Comcast Construction Update: 2,000 More Columbia County Homes Getting Fiber by Year End",
+      "tag": "Local North Florida",
+      "summary": "Comcast has connected 3,300+ premises in Columbia County so far, with 2,000+ more under construction for completion by end of 2026. Communities include Ellisville, Fort White, Mikesville, Springville, Suwannee Valley, Winfield. Check availability at xfinity.com.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-17-post4",
+      "type": "tech-note",
+      "date": "2026-12-17",
+      "title": "Test Suspicious Files Safely in Windows Sandbox — Built-In, Free, No Download Needed",
+      "tag": "Tech Tip",
+      "summary": "Windows 11 Pro/Enterprise includes Windows Sandbox — a disposable PC inside your PC. Enable at Settings > Apps > Optional Features > More Windows Features > Windows Sandbox. Restart. Open Sandbox from Start, drag suspicious files in, test safely. Closes clean every time.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-17-post5",
+      "type": "tech-note",
+      "date": "2026-12-17",
+      "title": "Passkeys Replace Passwords on Your Most Important Accounts — Turn Them On in Google, Microsoft, Apple Settings",
+      "tag": "Tech Tip",
+      "summary": "Passkeys let you sign in with your face, fingerprint, or PIN instead of passwords. Enable in Google Account > Security > Passkeys, Microsoft Account > Security > Advanced security options > Passkeys, Apple ID > Sign-In & Security > Passkeys. Works across devices via Windows Hello, iCloud Keychain, Google Password Manager.",
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
     {
       "id": "t-2026-12-16",
       "type": "tech-note",
@@ -66,72 +136,6 @@
       "title": "Firefox 161 Fire Button Deletes Your Browsing Data in One Click — Free at firefox.com",
       "tag": "Tech Note",
       "summary": "Firefox 161 adds a Fire Button (🔥) to the toolbar that deletes browsing data, history, and cookies in one click while keeping pinned tabs. Free update at firefox.com or Settings > About Firefox."
-    },
-    {
-      "id": "t-2026-12-15-tip1",
-      "type": "tech-note",
-      "date": "2026-12-15",
-      "title": "Back Up Your Entire PC Free — Veeam Agent Free Creates Bootable Recovery Media at veeam.com",
-      "tag": "Tech Tip",
-      "summary": "Veeam Agent Free backs up your whole computer to an external drive or NAS and creates bootable recovery media (USB, DVD, or ISO). Download free at veeam.com/products/free/microsoft-windows."
-    },
-    {
-      "id": "n-2026-12-14",
-      "type": "newsletter",
-      "date": "2026-12-14",
-      "title": "AI Bank Scam Alert: Fake Warnings Steal $400K+",
-      "tag": "Daily Brief",
-      "summary": "Scammers are using AI-generated fake bank warnings to trick people into",
-      "comic": "Newsletter - 2026-12-14-comic-square.png",
-      "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "t-2026-12-14-news-2",
-      "type": "tech-note",
-      "date": "2026-12-14",
-      "title": "Microsoft December 2026 Patch Tuesday Fixes 1,541 Flaws Including Four Zero-Days Exploited in Attacks",
-      "tag": "Security",
-      "summary": "Run Windows Update today at Settings > Windows Update to install KB5135566 (Windows 11 24H2/25H2/26H2) and KB5134642 (Windows 10 ESU). The December 8, 2026 Patch Tuesday addresses 1,541 vulnerabilities — 105 rated Critical — including two actively exploited zero-days in Azure API Management and Exchange Server, plus two publicly disclosed flaws in Windows Narrator and Entra Connect. Also patched: a critical .NET Framework remote-code-execution bug (CVE-2026-142748, \"NemesIIS\") affecting IIS servers.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-14-news-3",
-      "type": "tech-note",
-      "date": "2026-12-14",
-      "title": "Firefox 161.0.1 Fixes High-Severity Information Disclosure Bug — Free Update at firefox.com",
-      "tag": "Software/Browser",
-      "summary": "Update Firefox to 161.0.1 released December 2, 2026. The update patches a high-severity information disclosure vulnerability in the Toolkit component. Also fixed: WebGL failures on older Macs, CSS filter printing issues, insecure request upgrade failures, distorted popup menus and memory leaks on Linux KDE Plasma with AMD graphics, and unreadable PDF icons. Get it free at firefox.com or click the menu (☰) > Help > About Firefox to auto-update.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-14-news-4",
-      "type": "tech-note",
-      "date": "2026-12-14",
-      "title": "CISA Adds Six Actively Exploited Vulnerabilities to Catalog — WhatsApp, Linux Kernel, Cisco, Microsoft .NET, F5",
-      "tag": "Security",
-      "summary": "On December 9, 2026, CISA added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, all with evidence of active exploitation. Affected products: Meta WhatsApp (CVE-2026-23871), Linux Kernel BPF (CVE-2026-52910), Cisco Secure Email Gateway (CVE-2026-131530), Microsoft .NET Framework (CVE-2026-142748, \"NemesIIS\"), F5 AI Guardrails (CVE-2026-144435), and F5 BIG-IP APM (CVE-2026-145717). Check the KEV catalog at cisa.gov/known-exploited-vulnerabilities-catalog for details and apply vendor patches immediately.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-14-tip-1",
-      "type": "tech-note",
-      "date": "2026-12-14",
-      "title": "Find Any File Instantly Free with Everything Search — Indexes Your Whole Drive in Seconds",
-      "tag": "Practical/Shop",
-      "summary": "Stop digging through folders. Download Everything Search free at voidtools.com — it indexes every file on your NTFS drive in seconds and shows results as you type. No waiting for Windows Search to crawl. Works on Windows 11, 10, 8, 7. Portable version available (no install needed). Just download, run, type a name or partial name, and see every match instantly. Supports wildcards, regex, and path searches.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
     }
   ]
 }

@@ -7,7 +7,7 @@
     "email": "john@onyxpc.us",
     "address": "757 SW State Rd 247, Ste 108, Lake City, FL 32025",
     "city": "Lake City, FL",
-    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM — flexible to fit your schedule.",
+    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM \u2014 flexible to fit your schedule.",
     "founded": 1997,
     "last_updated": "2026-11-20",
     "social": {
@@ -28,99 +28,67 @@
   ],
   "news": [
     {
-      "id": "onyx-2026-12-16-daily-brief-auto",
+      "id": "n-2026-12-17",
       "type": "newsletter",
-      "date": "2026-12-16",
-      "title": "CISA Adds Four Actively Exploited Vulnerabilities — Update Windows and Apps Now",
+      "date": "2026-12-17",
+      "title": "That 'Verify You're Human' Box Is a Trap \u2014 Microsoft Warns of New ClickFix Campaign",
       "tag": "Daily Brief",
-      "excerpt": "CISA added 4 actively exploited flaws (3 Ping Identity + 1 Vite) to the Known Exploited Vulnerabilities catalog on Dec 4 and Dec 11. Patch Windows via Settings > Windows Update and update your apps.",
+      "excerpt": "Microsoft Threat Intelligence revealed December 8 a new ClickFix campaign that uses fake CAPTCHA boxes to trick people into running malicious PowerShell commands. You visit a website \u2014 often one showing cryptocurrency prices \u2014 and a \"verify you're human\" box appears. Instead of c",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
         "#ComputerRepair",
         "#DailyBrief"
       ],
-      "read_more": "#contact"
+      "read_more": "https://onyxpc.us/#contact",
+      "image": null,
+      "comic": "assets/img/news/2026-12-17-comic-square.jpg"
     },
     {
-      "id": "onyx-2026-12-15-daily-brief-auto",
+      "id": "n-2026-12-15",
       "type": "newsletter",
       "date": "2026-12-15",
-      "title": "Old Routers Are a Hacker's Open Door — Replace Yours Now",
+      "title": "Old Routers Are a Hacker's Open Door \u2014 Replace Yours Now",
       "tag": "Daily Brief",
-      "excerpt": "That old router in your closet is a security nightmare. Security experts say any Wi-Fi device that no longer gets firmware updates is an open backdoor for AI-powered attacks — and attackers are scanning for them at scale. If your router is more than 3-4 years old, or the manufacturer has stopped releasing updates, it cannot be patched. The only fix is to replace it. Check your router's support page today: search the model number plus \"firmware\" or \"end of life.\" If the latest update is from 2022 or earlier, buy a new one. A modern router with automatic updates costs $80-120 and protects everything on your network.",
+      "excerpt": "That old router in your closet is a security nightmare. Security experts say any Wi-Fi device that no longer gets firmware updates is an open backdoor for AI-powered attacks \u2014 and attackers are scanning for them at scale. If your router is more than 3-4 years old, or the manufacturer has stopped releasing updates, it cannot be patched. The only fix is to replace it. Check your router's support page today: search the model number plus \"firmware\" or \"end of life.\" If the latest update is from 2022 or earlier, buy a new one. A modern router with automatic updates costs $80-120 and protects everything on your network.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
         "#ComputerRepair",
         "#DailyBrief"
       ],
-      "image": "assets/img/news/2026-12-15-composite.jpg",
-      "comic": "assets/img/news/2026-12-15-comic-square.jpg",
-      "read_more": "#contact"
-    },
-    {
-      "id": "onyx-2026-12-14-daily-brief",
-      "type": "newsletter",
-      "date": "2026-12-14",
-      "title": "Daily Brief — Microsoft Patch Tuesday Fixes 1,541 Flaws Including Four Zero-Days Exploited in Attacks",
-      "tag": "Daily Brief",
-      "excerpt": "Microsoft released December 2026 security updates on December 8 fixing a record 1,541 vulnerabilities across Windows, Office, Exchange, and Azure. Two zero-days were actively exploited — one in Azure API Management stealing API credentials, and one in Exchange Server targeting Outlook on the web. Two more were publicly disclosed: a Windows Narrator lock-screen bypass and an Entra Connect privilege escalation. Run Windows Update now at Settings > Windows Update to get KB5135566.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#DailyBrief"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-13-daily-brief",
-      "type": "newsletter",
-      "date": "2026-12-13",
-      "title": "CISA Adds 6 Exploited Vulnerabilities to Catalog — WhatsApp, Linux Kernel, Cisco, .NET, F5",
-      "tag": "Daily Brief",
-      "excerpt": "CISA added six actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog on December 9: WhatsApp (CVE-2026-23871), Linux Kernel BPF (CVE-2026-52910), Cisco Secure Email (CVE-2026-131530), .NET Framework NemesIIS (CVE-2026-142748), and two F5 flaws (CVE-2026-144435, CVE-2026-145717). Update affected software immediately — check the full list at cisa.gov/known-exploited-vulnerabilities-catalog.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-12-daily-brief",
-      "type": "newsletter",
-      "date": "2026-12-12",
-      "title": "CISA Adds Six Actively Exploited Vulnerabilities — Update WhatsApp, Linux, and .NET Framework Now",
-      "tag": "Daily Brief",
-      "excerpt": "CISA added six new actively exploited vulnerabilities on December 9, 2026, including CVE-2026-23871 in WhatsApp, CVE-2026-142748 in Microsoft .NET Framework (dubbed NemesIIS), and a Linux Kernel BPF race condition. Update WhatsApp at whatsapp.com, apply Windows Update for .NET patches, and update your Linux kernel via your distribution's package manager.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "n-2026-12-11",
-      "type": "newsletter",
-      "date": "2026-12-11",
-      "title": "Critical Windows Flaw Under Mass Attack — Patch Now",
-      "tag": "Daily Brief",
-      "summary": "A critical Windows flaw is being actively exploited by dozens of hacker groups right now. The vulnerability — tracked as CVE-2026-142748 and named NemesIIS — affects the IIS web framework built into virtually all Windows versions. Attackers are using it to steal cloud login detai",
-      "comic": "Newsletter - 2026-12-11-comic-square.png",
-      "read_more": "https://onyxpc.us/#contact"
+      "read_more": "https://onyxpc.us/#contact",
+      "image": null,
+      "comic": "assets/img/news/2026-12-15-comic-square.jpg"
     }
   ],
   "posts": [
     {
-      "id": "onyx-2026-12-16-post-1",
+      "id": "t-2026-12-17",
       "type": "news",
-      "date": "2026-12-16",
-      "title": "Fake Invoice Emails Are Flooding Inboxes — Here's How to Spot the Scam",
+      "date": "2026-12-17",
+      "title": "CISA Adds 10 Actively Exploited Vulnerabilities This Week \u2014 Update Your Software Now",
+      "tag": "Security Alert",
+      "summary": "CISA added 10 new vulnerabilities to its Known Exploited Vulnerabilities catalog on December 9 and 10 \u2014 including flaws in WhatsApp, Linux kernel, Microsoft .NET, Cisco, F5, Palo Alto, JetBrains, and Fortinet. Update Windows at Settings > Windows Update, update browsers at their About pages, and patch network gear from vendor advisories.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-17-post2",
+      "type": "news",
+      "date": "2026-12-17",
+      "title": "Firefox 162 Imports Your Arc Browser Data Free \u2014 Spaces, Favorites, History Come Over Automatically",
       "tag": "Tech Note",
-      "summary": "Scammers send fake invoices for services you never ordered. Don't click links or call numbers in the email. Verify by logging into the real site directly or calling the company's known number. Report to reportfraud.ftc.gov.",
-      "truth": "I see this every week — someone pays a fake $300 \"renewal\" before realizing it's a scam. The invoice looks real, the logo matches, but the payment link goes to a criminal.",
+      "summary": "Firefox 162 released December 8 adds one-click import from the Arc browser (which is ending service). Open Firefox > Menu > Bookmarks > Import Data > Select Arc > Choose what to bring over. Free download at firefox.com.",
+      "truth": "",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
@@ -132,140 +100,17 @@
       }
     },
     {
-      "id": "onyx-2026-12-16-post-2",
-      "type": "tip",
-      "date": "2026-12-16",
-      "title": "Windows Storage Sense Cleans Up 5–50 GB Automatically — Turn It On in 30 Seconds",
-      "tag": "Tech Tip",
-      "summary": "Open Settings > System > Storage > Storage Sense and turn it on. It automatically deletes temp files, old downloads, and empties the Recycle Bin on a schedule you set. Free, built into Windows, no download needed.",
-      "truth": "Most customers' C: drives are full of junk they didn't know was there. Storage Sense handles it silently while you work.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-15-post-1",
+      "id": "t-2026-12-17-post3",
       "type": "news",
-      "date": "2026-12-15",
-      "title": "Firefox 161 Fire Button Deletes Your Browsing Data in One Click — Free at firefox.com",
-      "tag": "Tech Note",
-      "summary": "Firefox 161 adds a Fire Button (🔥) to the toolbar that deletes browsing data, history, and cookies in one click while keeping pinned tabs. Free update at firefox.com or Settings > About Firefox.",
-      "truth": "Most people never clear their browser data because it's buried in menus. Putting it on the toolbar changes that — I've seen customers' browsers speed up noticeably after one click.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ]
-    },
-    {
-      "id": "onyx-2026-12-14-news-4",
-      "type": "news",
-      "date": "2026-12-14",
-      "title": "CISA Adds Six Actively Exploited Vulnerabilities to Catalog — WhatsApp, Linux Kernel, Cisco, Microsoft .NET, F5",
-      "tag": "Security",
-      "summary": "On December 9, 2026, CISA added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, all with evidence of active exploitation. Affected products: Meta WhatsApp (CVE-2026-23871), Linux Kernel BPF (CVE-2026-52910), Cisco Secure Email Gateway (CVE-2026-131530), Microsoft .NET Framework (CVE-2026-142748, \"NemesIIS\"), F5 AI Guardrails (CVE-2026-144435), and F5 BIG-IP APM (CVE-2026-145717). Check the KEV catalog at cisa.gov/known-exploited-vulnerabilities-catalog for details and apply vendor patches immediately.",
-      "truth": "The KEV catalog isn't just for government IT — it's a \"patch these *now*\" list for everyone. When CISA says a flaw is being exploited in the wild, that means criminals are actively using it. The Microsoft .NET bug (NemesIIS) lets attackers run code on IIS servers with a single HTTP request. If you run a Windows server with ASP.NET, you're in the crosshairs.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#CISA",
-        "#KEV",
-        "#VulnerabilityManagement"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-14-news-3",
-      "type": "news",
-      "date": "2026-12-14",
-      "title": "Firefox 161.0.1 Fixes High-Severity Information Disclosure Bug — Free Update at firefox.com",
-      "tag": "Software/Browser",
-      "summary": "Update Firefox to 161.0.1 released December 2, 2026. The update patches a high-severity information disclosure vulnerability in the Toolkit component. Also fixed: WebGL failures on older Macs, CSS filter printing issues, insecure request upgrade failures, distorted popup menus and memory leaks on Linux KDE Plasma with AMD graphics, and unreadable PDF icons. Get it free at firefox.com or click the menu (☰) > Help > About Firefox to auto-update.",
-      "truth": "People treat browser updates like optional décor. They're not — your browser is the front door to everything you do online. A single unpatched flaw can hand over your passwords, sessions, and history. Firefox 161.0.1 fixes a bug that literally leaks data. Takes two minutes. Do it.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#Firefox",
-        "#BrowserSecurity"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-14-news-2",
-      "type": "news",
-      "date": "2026-12-14",
-      "title": "Microsoft December 2026 Patch Tuesday Fixes 1,541 Flaws Including Four Zero-Days Exploited in Attacks",
-      "tag": "Security",
-      "summary": "Run Windows Update today at Settings > Windows Update to install KB5135566 (Windows 11 24H2/25H2/26H2) and KB5134642 (Windows 10 ESU). The December 8, 2026 Patch Tuesday addresses 1,541 vulnerabilities — 105 rated Critical — including two actively exploited zero-days in Azure API Management and Exchange Server, plus two publicly disclosed flaws in Windows Narrator and Entra Connect. Also patched: a critical .NET Framework remote-code-execution bug (CVE-2026-142748, \"NemesIIS\") affecting IIS servers.",
-      "truth": "Most people skip updates because they're afraid something will break. In 28 years, I've seen way more computers ruined by *not* updating than by updating. The exploits fixed this month are already being used in real attacks — waiting is the bigger risk.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#WindowsUpdate",
-        "#Security"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-13-news-3",
-      "type": "news",
-      "date": "2026-12-13",
-      "title": "Clay Electric Outage Texts Tell You the Power Is Out Before Your Neighbor Knows — Free at clayelectric.com",
+      "date": "2026-12-17",
+      "title": "Comcast Construction Update: 2,000 More Columbia County Homes Getting Fiber by Year End",
       "tag": "Local North Florida",
-      "summary": "Sign up free for Clay Electric outage texts and the online outage map at clayelectric.com. You will know the power is down before your neighbor does, and you can track restoration in real time. Works on any phone, no app needed.",
-      "truth": "Most folks wait until the lights flicker to wonder if it's just them. The outage text beats the neighbor's text every time — and you can shut down your computer properly before the battery dies.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "onyx-2026-12-15-post-2",
-      "type": "tip",
-      "date": "2026-12-15",
-      "title": "Back Up Your Entire PC Free — Veeam Agent Free Creates Bootable Recovery Media at veeam.com",
-      "tag": "Tech Tip",
-      "summary": "Veeam Agent Free backs up your whole computer to an external drive or NAS and creates bootable recovery media (USB, DVD, or ISO). Download free at veeam.com/products/free/microsoft-windows.",
-      "truth": "Customers ask \"what backup should I use?\" and the answer is always image-based. File-only backups miss the OS, programs, and settings. Veeam Free does full images — same tech as their enterprise product.",
+      "summary": "Comcast has connected 3,300+ premises in Columbia County so far, with 2,000+ more under construction for completion by end of 2026. Communities include Ellisville, Fort White, Mikesville, Springville, Suwannee Valley, Winfield. Check availability at xfinity.com.",
+      "truth": "",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
         "#ComputerRepair"
-      ]
-    },
-    {
-      "id": "onyx-2026-12-14-tip-1",
-      "type": "tip",
-      "date": "2026-12-14",
-      "title": "Find Any File Instantly Free with Everything Search — Indexes Your Whole Drive in Seconds",
-      "tag": "Practical/Shop",
-      "summary": "Stop digging through folders. Download Everything Search free at voidtools.com — it indexes every file on your NTFS drive in seconds and shows results as you type. No waiting for Windows Search to crawl. Works on Windows 11, 10, 8, 7. Portable version available (no install needed). Just download, run, type a name or partial name, and see every match instantly. Supports wildcards, regex, and path searches.",
-      "truth": "I watch customers spend ten minutes hunting for a PDF they saved \"somewhere.\" Everything Search finds it in one second. It's the single most useful free tool I put on every machine. Windows Search is slow because it indexes content; Everything only indexes names — and that's usually all you need.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#EverythingSearch",
-        "#FileSearch",
-        "#Productivity"
       ],
       "cta": {
         "label": "Call (386) 755-7772",
@@ -273,228 +118,302 @@
       }
     },
     {
-      "id": "onyx-2026-12-13-tip-1",
+      "id": "t-2026-12-17-post4",
       "type": "tip",
-      "date": "2026-12-13",
-      "title": "Accidentally Deleted a File? Recuva Recovers It Free — No Tech Skills Needed at recuva.com",
-      "tag": "Practical/Shop",
-      "summary": "Recuva undeletes files from hard drives, USB sticks, and memory cards — even after emptying the Recycle Bin. Free, simple wizard walks you through it. Download at recuva.com (choose the \"Free\" edition, not the Pro trial).",
-      "truth": "People panic and download the first \"data recovery\" tool they see — usually a $70 scam that recovers nothing. Recuva has been free and honest for 15+ years. Run it from a USB stick so you don't overwrite the deleted file.",
+      "date": "2026-12-17",
+      "title": "Test Suspicious Files Safely in Windows Sandbox \u2014 Built-In, Free, No Download Needed",
+      "tag": "Tech Tip",
+      "summary": "Windows 11 Pro/Enterprise includes Windows Sandbox \u2014 a disposable PC inside your PC. Enable at Settings > Apps > Optional Features > More Windows Features > Windows Sandbox. Restart. Open Sandbox from Start, drag suspicious files in, test safely. Closes clean every time.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ],
       "cta": {
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
       }
     },
     {
-      "id": "onyx-2026-12-12-tip-1",
+      "id": "t-2026-12-17-post5",
       "type": "tip",
-      "date": "2026-12-12",
-      "title": "Find What Is Eating Your Hard Drive Free — WizTree Scans NTFS Drives in Seconds at diskanalyzer.com",
+      "date": "2026-12-17",
+      "title": "Passkeys Replace Passwords on Your Most Important Accounts \u2014 Turn Them On in Google, Microsoft, Apple Settings",
       "tag": "Tech Tip",
-      "summary": "WizTree is a free disk space analyzer that reads the NTFS Master File Table directly, showing you exactly which files and folders are using the most space in seconds — 46x faster than WinDirStat. Download the free personal-use version at diskanalyzer.com, run a scan, and delete or move the space hogs.",
-      "truth": "\"Where did my space go?\" is the number one question I get. People delete downloads and empty the Recycle Bin but the drive stays full. WizTree finds the real culprits: old Windows Update caches (C:\\Windows\\SoftwareDistribution), massive log files, forgotten virtual machine disks, and duplicate backups. It's free, portable, and takes 10 seconds to run.",
+      "summary": "Passkeys let you sign in with your face, fingerprint, or PIN instead of passwords. Enable in Google Account > Security > Passkeys, Microsoft Account > Security > Advanced security options > Passkeys, Apple ID > Sign-In & Security > Passkeys. Works across devices via Windows Hello, iCloud Keychain, Google Password Manager.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ],
       "cta": {
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
       }
     },
     {
-      "id": "t-2026-12-11-tip-1",
+      "id": "t-2026-12-16",
+      "type": "news",
+      "date": "2026-12-16",
+      "title": "Fake Invoice Emails Are Flooding Inboxes \u2014 Here's How to Spot the Scam",
+      "tag": "Security",
+      "summary": "Scammers send fake invoices for services you never ordered. Don't click links or call numbers in the email. Verify by logging into the real site directly or calling the company's known number. Report to reportfraud.ftc.gov.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-16-tip",
       "type": "tip",
-      "date": "2026-12-11",
-      "title": "One USB Stick for Every ISO — Ventoy Creates Bootable Drives Free at ventoy.net",
-      "tag": "Tech Tip",
-      "summary": "Download Ventoy free from ventoy.net, extract the ZIP, run Ventoy2Disk.exe, select your USB drive, click Install — then copy ISO files directly to the drive. Boot from the USB and pick any ISO from the menu. Works for Windows, Linux, rescue disks, and more.",
+      "date": "2026-12-16",
+      "title": "Windows Storage Sense Cleans Up 5\u201350 GB Automatically \u2014 Turn It On in 30 Seconds",
+      "tag": "Tip",
+      "summary": "Open Settings > System > Storage > Storage Sense and turn it on. It automatically deletes temp files, old downloads, and empties the Recycle Bin on a schedule you set. Free, built into Windows, no download needed.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-16-powertoys",
+      "type": "news",
+      "date": "2026-12-16",
+      "title": "Get 30+ Free Windows Power Tools in One Install \u2014 Microsoft PowerToys at aka.ms/powertoys",
+      "tag": "Offer",
+      "summary": "Install Microsoft PowerToys free from the Microsoft Store or github.com/microsoft/PowerToys. It adds 30+ utilities: FancyZones for window layouts, PowerRename for bulk file renaming, Color Picker, Text Extractor OCR, and more.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-16-library",
+      "type": "news",
+      "date": "2026-12-16",
+      "title": "Your Lake City Library Card Unlocks Free Career Certificates, eBooks, and Tech Help",
+      "tag": "Offer",
+      "summary": "Get a free Columbia County Public Library card at any branch or online at ccpl.aspendiscovery.org. It unlocks LinkedIn Learning courses, Google Career Certificates, Libby for eBooks/audiobooks, and free computer access at three locations.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-15-news1",
+      "type": "news",
+      "date": "2026-12-15",
+      "title": "Firefox 161 Fire Button Deletes Your Browsing Data in One Click \u2014 Free at firefox.com",
+      "tag": "Tech Note",
+      "summary": "Firefox 161 adds a Fire Button (\ud83d\udd25) to the toolbar that deletes browsing data, history, and cookies in one click while keeping pinned tabs. Free update at firefox.com or Settings > About Firefox.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ],
       "cta": {
         "label": "Call (386) 755-7772",
         "href": "tel:+13867557772"
       }
     }
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "word": {
-    "word": "Overclock",
-    "pos": "verb",
-    "definition": "To run a chip faster than its stock speed for more performance — at the cost of heat and stability.",
-    "example": "He overclocked the GPU for a few extra frames.",
-    "date": "2026-12-14"
+    "word": "Compiler",
+    "pos": "noun",
+    "definition": "A program that turns human-readable code into machine language the CPU can run.",
+    "example": "The compiler caught the typo before it ever ran.",
+    "date": "2026-12-17"
   },
   "crossword": {
     "title": "Math Unit 3",
-    "size": 29,
+    "size": 23,
     "grid": [
-      "........calculus.............",
-      "........o....................",
-      "........i....................",
-      "......handsome...............",
-      "........c....................",
-      "g.....g.i......s......p..f...",
-      "u.shape.d......i....challenge",
-      "i.....o.e......m...m..t..a...",
-      "discrimination.i.height..t...",
-      "e.....e.c......l...d..e..u...",
-      "l...mathematician..d..r..r...",
-      "i.....r........r...l..n..e...",
-      "n.....y.......divided........",
-      "e..............t.............",
-      "...............y.............",
-      ".............................",
-      ".............................",
-      ".............................",
-      ".............................",
-      ".............................",
-      ".............................",
-      ".............................",
-      ".............................",
-      ".............................",
-      ".............................",
-      ".............................",
-      ".............................",
-      ".............................",
-      "............................."
+      "...........d...........",
+      "...........i...........",
+      "...........v...........",
+      ".........Height........",
+      "...........d.....R.....",
+      "...........e.....e.....",
+      "........Middleclass.M..",
+      "........u........p..a..",
+      "......m.ShaPe..Geometry",
+      "......u.i..l.....n..h..",
+      "......s.c..a.....d..e..",
+      "......i.a..s........m..",
+      "......c.l..t........a..",
+      "Algebra.i..i........t..",
+      "......l.n..c........i..",
+      "....F.n.s...........c..",
+      "....e.o.t...........i..",
+      "...pattern..........a..",
+      "....t.e.u...........n..",
+      "....u...m..............",
+      "....r...e..............",
+      "...sequence............",
+      "........t.............."
     ],
     "clues": {
       "across": [
         {
-          "num": 1,
-          "row": 1,
-          "col": 9,
-          "len": 8,
-          "answer": "calculus",
-          "clue": "the highest level of math that goes after algebra 2"
-        },
-        {
           "num": 2,
           "row": 4,
-          "col": 7,
-          "len": 8,
-          "answer": "handsome",
-          "clue": "beautiful men"
+          "col": 10,
+          "len": 6,
+          "answer": "Height",
+          "clue": "a distance from bottom to top."
         },
         {
-          "num": 8,
+          "num": 4,
           "row": 7,
-          "col": 3,
+          "col": 9,
+          "len": 11,
+          "answer": "Middleclass",
+          "clue": "People that are not poor and not rich."
+        },
+        {
+          "num": 7,
+          "row": 9,
+          "col": 9,
           "len": 5,
-          "answer": "shape",
-          "clue": "square, triangle, circle"
+          "answer": "ShaPe",
+          "clue": "Example: square, triangle, circle."
         },
         {
           "num": 9,
-          "row": 7,
-          "col": 21,
-          "len": 9,
-          "answer": "challenge",
-          "clue": "something difficult"
+          "row": 9,
+          "col": 16,
+          "len": 8,
+          "answer": "Geometry",
+          "clue": "math that includes shapes: triangle, square."
         },
         {
-          "num": 11,
-          "row": 9,
+          "num": 10,
+          "row": 14,
           "col": 1,
-          "len": 14,
-          "answer": "discrimination",
-          "clue": "unfair judgement that based on race"
+          "len": 7,
+          "answer": "Algebra",
+          "clue": "math that includes division or multiplication."
         },
         {
           "num": 12,
-          "row": 9,
-          "col": 18,
-          "len": 6,
-          "answer": "height",
-          "clue": "weight"
+          "row": 18,
+          "col": 4,
+          "len": 7,
+          "answer": "pattern",
+          "clue": "4445444544454445"
         },
         {
           "num": 13,
-          "row": 11,
-          "col": 5,
-          "len": 13,
-          "answer": "mathematician",
-          "clue": "person who studies math"
-        },
-        {
-          "num": 14,
-          "row": 13,
-          "col": 15,
-          "len": 7,
-          "answer": "divided",
-          "clue": "to separate into parts"
+          "row": 22,
+          "col": 4,
+          "len": 8,
+          "answer": "sequence",
+          "clue": "1 3 5 7 9 11 . . ."
         }
       ],
       "down": [
         {
           "num": 1,
           "row": 1,
-          "col": 9,
-          "len": 11,
-          "answer": "coincidence",
-          "clue": "but chance, not planned"
+          "col": 12,
+          "len": 7,
+          "answer": "divided",
+          "clue": "Something that sliced in parts"
         },
         {
           "num": 3,
-          "row": 6,
-          "col": 1,
-          "len": 9,
-          "answer": "guideline",
-          "clue": "rule"
+          "row": 5,
+          "col": 18,
+          "len": 7,
+          "answer": "Respond",
+          "clue": "to answer a question."
         },
         {
           "num": 4,
-          "row": 6,
-          "col": 7,
-          "len": 8,
-          "answer": "geometry",
-          "clue": "math were you learn about shapes"
+          "row": 7,
+          "col": 9,
+          "len": 17,
+          "answer": "MuSicalinstrument",
+          "clue": "Example: Piano, guitar."
         },
         {
           "num": 5,
-          "row": 6,
-          "col": 16,
-          "len": 10,
-          "answer": "similarity",
-          "clue": "many things in common"
+          "row": 7,
+          "col": 21,
+          "len": 13,
+          "answer": "Mathematician",
+          "clue": "Person who study math."
         },
         {
           "num": 6,
-          "row": 6,
-          "col": 23,
-          "len": 7,
-          "answer": "pattern",
-          "clue": "repeated numbers"
+          "row": 9,
+          "col": 7,
+          "len": 11,
+          "answer": "musicalnote",
+          "clue": "note that singer use to sing."
         },
         {
-          "num": 7,
-          "row": 6,
-          "col": 26,
+          "num": 8,
+          "row": 9,
+          "col": 12,
           "len": 7,
-          "answer": "feature",
-          "clue": "different parts of face"
+          "answer": "Plastic",
+          "clue": "surgery A medical operation to fix part of face."
         },
         {
-          "num": 10,
-          "row": 8,
-          "col": 20,
-          "len": 6,
-          "answer": "middle",
-          "clue": "class working class"
+          "num": 11,
+          "row": 16,
+          "col": 5,
+          "len": 7,
+          "answer": "Feature",
+          "clue": "Something that is in your face nose, mouth or eyes."
         }
       ]
     },
     "category": "math",
-    "source_url": "https://crosswordlabs.com/view/math-unit-3-39",
-    "slug": "math-unit-3-39",
-    "fetched_at": "2026-07-14T19:18:38.498914+00:00",
-    "date": "2026-12-14"
+    "source_url": "https://crosswordlabs.com/view/math-unit-3-44",
+    "slug": "math-unit-3-44",
+    "fetched_at": "2026-07-14T19:22:31.053478+00:00",
+    "date": "2026-12-17"
   },
   "trivia": {
-    "q": "What does 'BIOS' stand for?",
-    "a": "Basic Input/Output System — the firmware that starts your hardware and hands off to the OS.",
-    "category": "Hardware",
-    "date": "2026-12-14"
+    "q": "What does 'IP' stand for in an IP address?",
+    "a": "Internet Protocol \u2014 the address that identifies your device on a network.",
+    "category": "Network",
+    "date": "2026-12-17"
   },
   "joke": {
-    "q": "Why did the IT guy bring a ladder to work?",
-    "a": "To reach the cloud.",
-    "date": "2026-12-14"
+    "q": "What's a tech's favorite dance?",
+    "a": "The algorithm.",
+    "date": "2026-12-17"
   },
   "poll": {
     "poll": {
