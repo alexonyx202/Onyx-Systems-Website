@@ -469,23 +469,29 @@ def check_entry(fname, eid, headline, body, entry_type=None):
         # (don't scan random codes on public fixtures; use official app or keypad).
         "parking meter", "qr code", "fake code",
         # Extended 2026-11-02: package delivery text/email phishing alert (USPS/UPS/FedEx
-            # impersonation — fake delivery failure messages with credential-stealing links).
-            # Security alert: no product to name, action IS stated (don't click; go to the
-            # carrier's real website/app and check tracking there).
-            "package delivery", "delivery failed", "reschedule delivery",
-            # Extended 2026-10-12: Today's Daily Brief — fake ransomware recovery service
-            # scam (DoJ charges MonsterCloud). Security alert: no product to name, action
-            # stated (restore from backup, report to IC3.gov).
-            "ransomware recovery", "monstercloud", "doj charges",
-            # Extended 2026-10-12: Today's Zammad CISA alert — security alert, CVE numbers
-            # in summary are part of the alert details, not product promotion.
-            "cisa adds", "zammad vulnerabilities",
-            # Extended 2026-11-16: Today's Daily Brief Summary — fake virus popup scam alert.
-            # Security alert: no product to name, action IS stated (close tab, force restart).
-            "fake virus", "virus popup", "virus popups",
-            # Extended 2026-11-29: Today's Daily Brief — fake virus detected popup scam alert.
-            # Security alert: no product to name, action IS stated (close tab, force restart).
-            "virus detected", "total fake",
+        # impersonation — fake delivery failure messages with credential-stealing links).
+        # Security alert: no product to name, action IS stated (don't click; go to the
+        # carrier's real website/app and check tracking there).
+        "package delivery", "delivery failed", "reschedule delivery",
+        # Extended 2026-10-12: Today's Daily Brief — fake ransomware recovery service
+        # scam (DoJ charges MonsterCloud). Security alert: no product to name, action
+        # stated (restore from backup, report to IC3.gov).
+        "ransomware recovery", "monstercloud", "doj charges",
+        # Extended 2026-10-12: Today's Zammad CISA alert — security alert, CVE numbers
+        # in summary are part of the alert details, not product promotion.
+        "cisa adds", "zammad vulnerabilities",
+        # Extended 2026-11-16: Today's Daily Brief Summary — fake virus popup scam alert.
+        # Security alert: no product to name, action IS stated (close tab, force restart).
+        "fake virus", "virus popup", "virus popups",
+        # Extended 2026-11-29: Today's Daily Brief — fake virus detected popup scam alert.
+        # Security alert: no product to name, action IS stated (close tab, force restart).
+        "virus detected", "total fake",
+        # Extended 2026-12-18: Today's Daily Brief — fake job offer scam alert on LinkedIn.
+        # Security alert: no product to name, action IS stated (don't pay; report to FTC).
+        "fake job", "job offer", "linkedin",
+        # Extended 2026-12-18: Today's Tech Tip — Windows battery report via powercfg.
+        # How-to tip for a built-in Windows feature; "Command Prompt" is the actual app name.
+        "battery report", "powercfg",
     ]
     if any(s in low for s in SKIP):
         return fails

@@ -28,6 +28,22 @@
   ],
   "news": [
     {
+      "id": "n-2026-12-18",
+      "type": "newsletter",
+      "date": "2026-12-18",
+      "title": "Fake Job Offers on LinkedIn Ask for Money Up Front \u2014 Don't Pay",
+      "tag": "Daily Brief",
+      "excerpt": "Fake job offers are flooding LinkedIn and job boards. Scammers post convincing listings for remote work, then ask you to pay for \"equipment,\" \"training,\" or \"background checks\" before you start. Some send a fake check and ask you to buy gift cards or wire money back. The job does",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#DailyBrief"
+      ],
+      "readMore": "https://onyxpc.us/#contact",
+      "comic": "Newsletter - 2026-12-18-comic-square.png"
+    },
+    {
       "id": "n-2026-12-17",
       "type": "newsletter",
       "date": "2026-12-17",
@@ -63,6 +79,25 @@
     }
   ],
   "posts": [
+    {
+      "id": "onyx-2026-12-18-news-1",
+      "type": "news",
+      "date": "2026-12-18",
+      "title": "CISA Adds 22 Actively Exploited Vulnerabilities \u2014 Patch Cisco, SAP, FortiWeb, Microsoft, Apple Now",
+      "tag": "Security Alert",
+      "summary": "On December 16, 2026, CISA added 22 vulnerabilities to its Known Exploited Vulnerabilities catalog with evidence of active exploitation. Affected products include Cisco ASA/FTD, SAP NetWeaver, Fortinet FortiWeb, Microsoft Exchange, and Apple. Apply vendor patches immediately \u2014 due dates start December 19. Source: CISA.gov, December 16, 2026.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#SecurityAlert"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
     {
       "id": "t-2026-12-17",
       "type": "news",
@@ -118,42 +153,6 @@
       }
     },
     {
-      "id": "t-2026-12-17-post4",
-      "type": "tip",
-      "date": "2026-12-17",
-      "title": "Test Suspicious Files Safely in Windows Sandbox \u2014 Built-In, Free, No Download Needed",
-      "tag": "Tech Tip",
-      "summary": "Windows 11 Pro/Enterprise includes Windows Sandbox \u2014 a disposable PC inside your PC. Enable at Settings > Apps > Optional Features > More Windows Features > Windows Sandbox. Restart. Open Sandbox from Start, drag suspicious files in, test safely. Closes clean every time.",
-      "truth": "",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-17-post5",
-      "type": "tip",
-      "date": "2026-12-17",
-      "title": "Passkeys Replace Passwords on Your Most Important Accounts \u2014 Turn Them On in Google, Microsoft, Apple Settings",
-      "tag": "Tech Tip",
-      "summary": "Passkeys let you sign in with your face, fingerprint, or PIN instead of passwords. Enable in Google Account > Security > Passkeys, Microsoft Account > Security > Advanced security options > Passkeys, Apple ID > Sign-In & Security > Passkeys. Works across devices via Windows Hello, iCloud Keychain, Google Password Manager.",
-      "truth": "",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair"
-      ],
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
       "id": "t-2026-12-16",
       "type": "news",
       "date": "2026-12-16",
@@ -172,17 +171,20 @@
       }
     },
     {
-      "id": "t-2026-12-16-tip",
+      "id": "onyx-2026-12-18-tip-5",
       "type": "tip",
-      "date": "2026-12-16",
-      "title": "Windows Storage Sense Cleans Up 5\u201350 GB Automatically \u2014 Turn It On in 30 Seconds",
-      "tag": "Tip",
-      "summary": "Open Settings > System > Storage > Storage Sense and turn it on. It automatically deletes temp files, old downloads, and empties the Recycle Bin on a schedule you set. Free, built into Windows, no download needed.",
-      "truth": "",
+      "date": "2026-12-18",
+      "title": "Check Your Laptop Battery Health Free \u2014 Windows Built-In Battery Report with powercfg",
+      "tag": "Tech Tip",
+      "summary": "Windows generates a detailed battery health report for free \u2014 just open Command Prompt as administrator and type . It saves an HTML file showing design capacity, current capacity, charge cycles, and battery life estimates. No tools to install, works on Windows 11 and 10.",
+      "truth": "Customers bring in laptops saying \"it dies at 50%\" or \"only lasts 30 minutes.\" The battery report tells the real story \u2014 design capacity vs. current capacity, cycle count, and whether the battery is actually worn out or if it's a software/calibration issue. I run this before every battery replacement quote.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
-        "#ComputerRepair"
+        "#ComputerRepair",
+        "#BatteryHealth",
+        "#LaptopMaintenance",
+        "#WindowsTips"
       ],
       "cta": {
         "label": "Call (386) 755-7772",
@@ -190,17 +192,20 @@
       }
     },
     {
-      "id": "t-2026-12-16-powertoys",
-      "type": "news",
-      "date": "2026-12-16",
-      "title": "Get 30+ Free Windows Power Tools in One Install \u2014 Microsoft PowerToys at aka.ms/powertoys",
-      "tag": "Offer",
-      "summary": "Install Microsoft PowerToys free from the Microsoft Store or github.com/microsoft/PowerToys. It adds 30+ utilities: FancyZones for window layouts, PowerRename for bulk file renaming, Color Picker, Text Extractor OCR, and more.",
-      "truth": "",
+      "id": "onyx-2026-12-18-tip-4",
+      "type": "tip",
+      "date": "2026-12-18",
+      "title": "Chrome Safety Check Catches Leaked Passwords, Risky Extensions, Outdated Browser Free at chrome://settings/safetyCheck",
+      "tag": "Tech Tip",
+      "summary": "Chrome's built-in Safety Check (chrome://settings/safetyCheck) scans for compromised passwords, outdated Chrome versions, risky extensions, and harmful software \u2014 then fixes them in one click. Free, built in, takes 30 seconds. Turn on Enhanced Protection mode to be 10x safer from phishing and scams.",
+      "truth": "Most people never open Chrome settings. Safety Check is the one thing I tell everyone to run monthly. It finds passwords leaked in breaches you didn't know about, extensions that went rogue after an update, and Chrome versions missing critical patches. One click fixes most of it.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
-        "#ComputerRepair"
+        "#ComputerRepair",
+        "#Chrome",
+        "#Security",
+        "#PasswordSafety"
       ],
       "cta": {
         "label": "Call (386) 755-7772",
@@ -208,17 +213,20 @@
       }
     },
     {
-      "id": "t-2026-12-16-library",
-      "type": "news",
-      "date": "2026-12-16",
-      "title": "Your Lake City Library Card Unlocks Free Career Certificates, eBooks, and Tech Help",
-      "tag": "Offer",
-      "summary": "Get a free Columbia County Public Library card at any branch or online at ccpl.aspendiscovery.org. It unlocks LinkedIn Learning courses, Google Career Certificates, Libby for eBooks/audiobooks, and free computer access at three locations.",
-      "truth": "",
+      "id": "onyx-2026-12-18-tip-3",
+      "type": "tip",
+      "date": "2026-12-18",
+      "title": "Find Any File Instantly Free \u2014 Everything Search by voidtools at voidtools.com",
+      "tag": "Tech Tip",
+      "summary": "Everything Search by voidtools indexes every file on your NTFS drives in seconds and finds filenames instantly as you type. Free download at voidtools.com \u2014 runs entirely offline, no telemetry, minimal resources. Portable version available.",
+      "truth": "Windows Search is slow because it indexes content, not just names. Everything only indexes filenames \u2014 that's why it's instant. I install this on every customer's machine. They type \"invoice\" and see every invoice in 0.1 seconds. It changes how you work.",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
-        "#ComputerRepair"
+        "#ComputerRepair",
+        "#FileSearch",
+        "#Productivity",
+        "#FreeTools"
       ],
       "cta": {
         "label": "Call (386) 755-7772",
@@ -226,12 +234,33 @@
       }
     },
     {
-      "id": "t-2026-12-15-news1",
-      "type": "news",
-      "date": "2026-12-15",
-      "title": "Firefox 161 Fire Button Deletes Your Browsing Data in One Click \u2014 Free at firefox.com",
-      "tag": "Tech Note",
-      "summary": "Firefox 161 adds a Fire Button (\ud83d\udd25) to the toolbar that deletes browsing data, history, and cookies in one click while keeping pinned tabs. Free update at firefox.com or Settings > About Firefox.",
+      "id": "onyx-2026-12-18-tip-2",
+      "type": "tip",
+      "date": "2026-12-18",
+      "title": "Run AI Chatbots 100% Offline Free \u2014 Microsoft Store Local AI Chatbot and Offline AI Chat Apps",
+      "tag": "Tech Tip",
+      "summary": "Two free Microsoft Store apps run AI chatbots completely offline on your PC: \"Local AI Chatbot\" and \"Offline AI Chat\". Download from the Microsoft Store, pick a model, and chat with zero cloud, zero accounts, zero data leaving your computer. Works in airplane mode.",
+      "truth": "Most people think AI requires the cloud. It doesn't. These apps download a model once and run entirely on your hardware \u2014 CPU or GPU. I set this up for customers who want privacy or have spotty internet. The first run downloads a few gigabytes; after that, it's instant and free forever.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#LocalAI",
+        "#OfflineAI",
+        "#Privacy"
+      ],
+      "cta": {
+        "label": "Call (386) 755-7772",
+        "href": "tel:+13867557772"
+      }
+    },
+    {
+      "id": "t-2026-12-17-post4",
+      "type": "tip",
+      "date": "2026-12-17",
+      "title": "Test Suspicious Files Safely in Windows Sandbox \u2014 Built-In, Free, No Download Needed",
+      "tag": "Tech Tip",
+      "summary": "Windows 11 Pro/Enterprise includes Windows Sandbox \u2014 a disposable PC inside your PC. Enable at Settings > Apps > Optional Features > More Windows Features > Windows Sandbox. Restart. Open Sandbox from Start, drag suspicious files in, test safely. Closes clean every time.",
       "truth": "",
       "tags": [
         "#OnyxSystems",
@@ -244,176 +273,186 @@
       }
     }
   ],
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "word": {
-    "word": "Compiler",
+    "word": "Daemon",
     "pos": "noun",
-    "definition": "A program that turns human-readable code into machine language the CPU can run.",
-    "example": "The compiler caught the typo before it ever ran.",
-    "date": "2026-12-17"
+    "definition": "A background process that runs quietly to handle printing, updates, or network tasks.",
+    "example": "The print daemon restarted when the spool jammed.",
+    "date": "2026-12-18"
   },
   "crossword": {
-    "title": "Math Unit 3",
-    "size": 23,
+    "title": "Math Vocab Crossword",
+    "size": 25,
     "grid": [
-      "...........d...........",
-      "...........i...........",
-      "...........v...........",
-      ".........Height........",
-      "...........d.....R.....",
-      "...........e.....e.....",
-      "........Middleclass.M..",
-      "........u........p..a..",
-      "......m.ShaPe..Geometry",
-      "......u.i..l.....n..h..",
-      "......s.c..a.....d..e..",
-      "......i.a..s........m..",
-      "......c.l..t........a..",
-      "Algebra.i..i........t..",
-      "......l.n..c........i..",
-      "....F.n.s...........c..",
-      "....e.o.t...........i..",
-      "...pattern..........a..",
-      "....t.e.u...........n..",
-      "....u...m..............",
-      "....r...e..............",
-      "...sequence............",
-      "........t.............."
+      "............S............",
+      "............u...........Q",
+      "........DEcimal.........u",
+      ".........x...........E..o",
+      ".........p.......D.P.q..t",
+      "...Addition......i.e.u..i",
+      ".........n.......Variable",
+      "....Perimeter....i.c.t..n",
+      ".D..r....n.......s.e.i..t",
+      ".i..o.Multiplication.o...",
+      ".f..d............o.t.n...",
+      ".f.Subtraction...n.......",
+      ".e..c....................",
+      "Fraction.................",
+      ".e.......................",
+      ".n.......................",
+      ".c.......................",
+      ".e.......................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      ".........................",
+      "........................."
     ],
     "clues": {
       "across": [
         {
-          "num": 2,
-          "row": 4,
-          "col": 10,
-          "len": 6,
-          "answer": "Height",
-          "clue": "a distance from bottom to top."
+          "num": 3,
+          "row": 3,
+          "col": 9,
+          "len": 7,
+          "answer": "DEcimal",
+          "clue": "What number uses a point to show parts less than one?"
         },
         {
-          "num": 4,
-          "row": 7,
-          "col": 9,
-          "len": 11,
-          "answer": "Middleclass",
-          "clue": "People that are not poor and not rich."
-        },
-        {
-          "num": 7,
-          "row": 9,
-          "col": 9,
-          "len": 5,
-          "answer": "ShaPe",
-          "clue": "Example: square, triangle, circle."
+          "num": 8,
+          "row": 6,
+          "col": 4,
+          "len": 8,
+          "answer": "Addition",
+          "clue": "What math operation means putting numbers together to find a total?"
         },
         {
           "num": 9,
-          "row": 9,
-          "col": 16,
+          "row": 7,
+          "col": 18,
           "len": 8,
-          "answer": "Geometry",
-          "clue": "math that includes shapes: triangle, square."
+          "answer": "Variable",
+          "clue": "What letter or symbol stands for an unknown number?"
         },
         {
           "num": 10,
-          "row": 14,
-          "col": 1,
-          "len": 7,
-          "answer": "Algebra",
-          "clue": "math that includes division or multiplication."
+          "row": 8,
+          "col": 5,
+          "len": 9,
+          "answer": "Perimeter",
+          "clue": "What is the distance around the outside of a shape called?"
         },
         {
           "num": 12,
-          "row": 18,
-          "col": 4,
-          "len": 7,
-          "answer": "pattern",
-          "clue": "4445444544454445"
+          "row": 10,
+          "col": 7,
+          "len": 14,
+          "answer": "Multiplication",
+          "clue": "What math operation means repeated addition?"
         },
         {
           "num": 13,
-          "row": 22,
+          "row": 12,
           "col": 4,
+          "len": 11,
+          "answer": "Subtraction",
+          "clue": "What math operation means taking one number away from another?"
+        },
+        {
+          "num": 14,
+          "row": 14,
+          "col": 1,
           "len": 8,
-          "answer": "sequence",
-          "clue": "1 3 5 7 9 11 . . ."
+          "answer": "Fraction",
+          "clue": "What number shows part of a whole?"
         }
       ],
       "down": [
         {
           "num": 1,
           "row": 1,
-          "col": 12,
-          "len": 7,
-          "answer": "divided",
-          "clue": "Something that sliced in parts"
+          "col": 13,
+          "len": 3,
+          "answer": "Sum",
+          "clue": "What is the answer to an addition problem called?"
         },
         {
-          "num": 3,
-          "row": 5,
-          "col": 18,
-          "len": 7,
-          "answer": "Respond",
-          "clue": "to answer a question."
+          "num": 2,
+          "row": 2,
+          "col": 25,
+          "len": 8,
+          "answer": "Quotient",
+          "clue": "What is the answer to a division problem called?"
         },
         {
           "num": 4,
-          "row": 7,
-          "col": 9,
-          "len": 17,
-          "answer": "MuSicalinstrument",
-          "clue": "Example: Piano, guitar."
+          "row": 3,
+          "col": 10,
+          "len": 8,
+          "answer": "Exponent",
+          "clue": "What tells how many times to multiply a number by itself?"
         },
         {
           "num": 5,
-          "row": 7,
-          "col": 21,
-          "len": 13,
-          "answer": "Mathematician",
-          "clue": "Person who study math."
+          "row": 4,
+          "col": 22,
+          "len": 8,
+          "answer": "Equation",
+          "clue": "What math sentence has an equals sign?"
         },
         {
           "num": 6,
-          "row": 9,
-          "col": 7,
-          "len": 11,
-          "answer": "musicalnote",
-          "clue": "note that singer use to sing."
+          "row": 5,
+          "col": 18,
+          "len": 8,
+          "answer": "DiVision",
+          "clue": "What math operation means splitting into equal groups?"
         },
         {
-          "num": 8,
-          "row": 9,
-          "col": 12,
+          "num": 7,
+          "row": 5,
+          "col": 20,
           "len": 7,
-          "answer": "Plastic",
-          "clue": "surgery A medical operation to fix part of face."
+          "answer": "Percent",
+          "clue": "What means \u201cout of 100\u201d?"
+        },
+        {
+          "num": 10,
+          "row": 8,
+          "col": 5,
+          "len": 7,
+          "answer": "Product",
+          "clue": "What is the answer to a multiplication problem called?"
         },
         {
           "num": 11,
-          "row": 16,
-          "col": 5,
-          "len": 7,
-          "answer": "Feature",
-          "clue": "Something that is in your face nose, mouth or eyes."
+          "row": 9,
+          "col": 2,
+          "len": 10,
+          "answer": "Difference",
+          "clue": "What is the answer to a subtraction problem called?"
         }
       ]
     },
     "category": "math",
-    "source_url": "https://crosswordlabs.com/view/math-unit-3-44",
-    "slug": "math-unit-3-44",
-    "fetched_at": "2026-07-14T19:22:31.053478+00:00",
-    "date": "2026-12-17"
+    "source_url": "https://crosswordlabs.com/view/math-vocab-crossword-145",
+    "slug": "math-vocab-crossword-145",
+    "fetched_at": "2026-07-14T19:18:50.580549+00:00",
+    "date": "2026-12-18"
   },
   "trivia": {
-    "q": "What does 'IP' stand for in an IP address?",
-    "a": "Internet Protocol \u2014 the address that identifies your device on a network.",
-    "category": "Network",
-    "date": "2026-12-17"
+    "q": "What is 'the cloud'?",
+    "a": "Someone else's computers, accessed over the internet, where your files and apps live.",
+    "category": "Web",
+    "date": "2026-12-18"
   },
   "joke": {
-    "q": "What's a tech's favorite dance?",
-    "a": "The algorithm.",
-    "date": "2026-12-17"
+    "q": "Why was the keyboard so brave?",
+    "a": "It had no fear of control.",
+    "date": "2026-12-18"
   },
   "poll": {
     "poll": {
