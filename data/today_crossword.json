@@ -1,152 +1,162 @@
 {
-  "title": "Math Unit 3",
-  "size": 23,
+  "title": "Math Vocab Crossword",
+  "size": 25,
   "grid": [
-    "...........d...........",
-    "...........i...........",
-    "...........v...........",
-    ".........Height........",
-    "...........d.....R.....",
-    "...........e.....e.....",
-    "........Middleclass.M..",
-    "........u........p..a..",
-    "......m.ShaPe..Geometry",
-    "......u.i..l.....n..h..",
-    "......s.c..a.....d..e..",
-    "......i.a..s........m..",
-    "......c.l..t........a..",
-    "Algebra.i..i........t..",
-    "......l.n..c........i..",
-    "....F.n.s...........c..",
-    "....e.o.t...........i..",
-    "...pattern..........a..",
-    "....t.e.u...........n..",
-    "....u...m..............",
-    "....r...e..............",
-    "...sequence............",
-    "........t.............."
+    "............S............",
+    "............u...........Q",
+    "........DEcimal.........u",
+    ".........x...........E..o",
+    ".........p.......D.P.q..t",
+    "...Addition......i.e.u..i",
+    ".........n.......Variable",
+    "....Perimeter....i.c.t..n",
+    ".D..r....n.......s.e.i..t",
+    ".i..o.Multiplication.o...",
+    ".f..d............o.t.n...",
+    ".f.Subtraction...n.......",
+    ".e..c....................",
+    "Fraction.................",
+    ".e.......................",
+    ".n.......................",
+    ".c.......................",
+    ".e.......................",
+    ".........................",
+    ".........................",
+    ".........................",
+    ".........................",
+    ".........................",
+    ".........................",
+    "........................."
   ],
   "clues": {
     "across": [
       {
-        "num": 2,
-        "row": 4,
-        "col": 10,
-        "len": 6,
-        "answer": "Height",
-        "clue": "a distance from bottom to top."
+        "num": 3,
+        "row": 3,
+        "col": 9,
+        "len": 7,
+        "answer": "DEcimal",
+        "clue": "What number uses a point to show parts less than one?"
       },
       {
-        "num": 4,
-        "row": 7,
-        "col": 9,
-        "len": 11,
-        "answer": "Middleclass",
-        "clue": "People that are not poor and not rich."
-      },
-      {
-        "num": 7,
-        "row": 9,
-        "col": 9,
-        "len": 5,
-        "answer": "ShaPe",
-        "clue": "Example: square, triangle, circle."
+        "num": 8,
+        "row": 6,
+        "col": 4,
+        "len": 8,
+        "answer": "Addition",
+        "clue": "What math operation means putting numbers together to find a total?"
       },
       {
         "num": 9,
-        "row": 9,
-        "col": 16,
+        "row": 7,
+        "col": 18,
         "len": 8,
-        "answer": "Geometry",
-        "clue": "math that includes shapes: triangle, square."
+        "answer": "Variable",
+        "clue": "What letter or symbol stands for an unknown number?"
       },
       {
         "num": 10,
-        "row": 14,
-        "col": 1,
-        "len": 7,
-        "answer": "Algebra",
-        "clue": "math that includes division or multiplication."
+        "row": 8,
+        "col": 5,
+        "len": 9,
+        "answer": "Perimeter",
+        "clue": "What is the distance around the outside of a shape called?"
       },
       {
         "num": 12,
-        "row": 18,
-        "col": 4,
-        "len": 7,
-        "answer": "pattern",
-        "clue": "4445444544454445"
+        "row": 10,
+        "col": 7,
+        "len": 14,
+        "answer": "Multiplication",
+        "clue": "What math operation means repeated addition?"
       },
       {
         "num": 13,
-        "row": 22,
+        "row": 12,
         "col": 4,
+        "len": 11,
+        "answer": "Subtraction",
+        "clue": "What math operation means taking one number away from another?"
+      },
+      {
+        "num": 14,
+        "row": 14,
+        "col": 1,
         "len": 8,
-        "answer": "sequence",
-        "clue": "1 3 5 7 9 11 . . ."
+        "answer": "Fraction",
+        "clue": "What number shows part of a whole?"
       }
     ],
     "down": [
       {
         "num": 1,
         "row": 1,
-        "col": 12,
-        "len": 7,
-        "answer": "divided",
-        "clue": "Something that sliced in parts"
+        "col": 13,
+        "len": 3,
+        "answer": "Sum",
+        "clue": "What is the answer to an addition problem called?"
       },
       {
-        "num": 3,
-        "row": 5,
-        "col": 18,
-        "len": 7,
-        "answer": "Respond",
-        "clue": "to answer a question."
+        "num": 2,
+        "row": 2,
+        "col": 25,
+        "len": 8,
+        "answer": "Quotient",
+        "clue": "What is the answer to a division problem called?"
       },
       {
         "num": 4,
-        "row": 7,
-        "col": 9,
-        "len": 17,
-        "answer": "MuSicalinstrument",
-        "clue": "Example: Piano, guitar."
+        "row": 3,
+        "col": 10,
+        "len": 8,
+        "answer": "Exponent",
+        "clue": "What tells how many times to multiply a number by itself?"
       },
       {
         "num": 5,
-        "row": 7,
-        "col": 21,
-        "len": 13,
-        "answer": "Mathematician",
-        "clue": "Person who study math."
+        "row": 4,
+        "col": 22,
+        "len": 8,
+        "answer": "Equation",
+        "clue": "What math sentence has an equals sign?"
       },
       {
         "num": 6,
-        "row": 9,
-        "col": 7,
-        "len": 11,
-        "answer": "musicalnote",
-        "clue": "note that singer use to sing."
+        "row": 5,
+        "col": 18,
+        "len": 8,
+        "answer": "DiVision",
+        "clue": "What math operation means splitting into equal groups?"
       },
       {
-        "num": 8,
-        "row": 9,
-        "col": 12,
+        "num": 7,
+        "row": 5,
+        "col": 20,
         "len": 7,
-        "answer": "Plastic",
-        "clue": "surgery A medical operation to fix part of face."
+        "answer": "Percent",
+        "clue": "What means \u201cout of 100\u201d?"
+      },
+      {
+        "num": 10,
+        "row": 8,
+        "col": 5,
+        "len": 7,
+        "answer": "Product",
+        "clue": "What is the answer to a multiplication problem called?"
       },
       {
         "num": 11,
-        "row": 16,
-        "col": 5,
-        "len": 7,
-        "answer": "Feature",
-        "clue": "Something that is in your face nose, mouth or eyes."
+        "row": 9,
+        "col": 2,
+        "len": 10,
+        "answer": "Difference",
+        "clue": "What is the answer to a subtraction problem called?"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math-unit-3-44",
-  "slug": "math-unit-3-44",
-  "fetched_at": "2026-07-14T19:22:31.053478+00:00",
-  "date": "2026-12-17"
+  "source_url": "https://crosswordlabs.com/view/math-vocab-crossword-145",
+  "slug": "math-vocab-crossword-145",
+  "fetched_at": "2026-07-14T19:18:50.580549+00:00",
+  "date": "2026-12-18"
 }
