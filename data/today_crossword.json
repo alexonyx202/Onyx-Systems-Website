@@ -1,162 +1,244 @@
 {
-  "title": "Math Vocab Crossword",
-  "size": 25,
+  "title": "Math Vocabulary",
+  "size": 27,
   "grid": [
-    "............S............",
-    "............u...........Q",
-    "........DEcimal.........u",
-    ".........x...........E..o",
-    ".........p.......D.P.q..t",
-    "...Addition......i.e.u..i",
-    ".........n.......Variable",
-    "....Perimeter....i.c.t..n",
-    ".D..r....n.......s.e.i..t",
-    ".i..o.Multiplication.o...",
-    ".f..d............o.t.n...",
-    ".f.Subtraction...n.......",
-    ".e..c....................",
-    "Fraction.................",
-    ".e.......................",
-    ".n.......................",
-    ".c.......................",
-    ".e.......................",
-    ".........................",
-    ".........................",
-    ".........................",
-    ".........................",
-    ".........................",
-    ".........................",
-    "........................."
+    "..................b........",
+    ".................math......",
+    "................d.s........",
+    "................i.k........",
+    "................f.e........",
+    "..........p.r...f.t........",
+    "..b......positive.b........",
+    "..ratio...s.g...r.a...n....",
+    "..e.......i.h.p.e.l...a....",
+    "..w.......t.triangle..t....",
+    "..e.......i.....c....sum...",
+    "variable..v..integers.r..n.",
+    ".......q..e...u.....q.a..e.",
+    ".......u......m....bulldogs",
+    ".......a..percent...a....a.",
+    "quotient......r....product.",
+    ".......i.football...e.i..i.",
+    ".......o......t.......a..v.",
+    ".....denominator......m..e.",
+    "..............r.......e....",
+    "......................t....",
+    "......................e....",
+    "......................r....",
+    "...........................",
+    "...........................",
+    "...........................",
+    "..........................."
   ],
   "clues": {
     "across": [
       {
-        "num": 3,
-        "row": 3,
-        "col": 9,
-        "len": 7,
-        "answer": "DEcimal",
-        "clue": "What number uses a point to show parts less than one?"
+        "num": 2,
+        "row": 2,
+        "col": 18,
+        "len": 4,
+        "answer": "math",
+        "clue": "You are in this class right now"
+      },
+      {
+        "num": 7,
+        "row": 7,
+        "col": 10,
+        "len": 8,
+        "answer": "positive",
+        "clue": "A negative number times a negative number equals a ________ number"
       },
       {
         "num": 8,
-        "row": 6,
-        "col": 4,
-        "len": 8,
-        "answer": "Addition",
-        "clue": "What math operation means putting numbers together to find a total?"
-      },
-      {
-        "num": 9,
-        "row": 7,
-        "col": 18,
-        "len": 8,
-        "answer": "Variable",
-        "clue": "What letter or symbol stands for an unknown number?"
-      },
-      {
-        "num": 10,
         "row": 8,
-        "col": 5,
-        "len": 9,
-        "answer": "Perimeter",
-        "clue": "What is the distance around the outside of a shape called?"
+        "col": 3,
+        "len": 5,
+        "answer": "ratio",
+        "clue": "A comparison of 2 or more numbers.  Can be written as 2:3"
+      },
+      {
+        "num": 11,
+        "row": 10,
+        "col": 13,
+        "len": 8,
+        "answer": "triangle",
+        "clue": "A shape with 3 sides"
       },
       {
         "num": 12,
-        "row": 10,
-        "col": 7,
-        "len": 14,
-        "answer": "Multiplication",
-        "clue": "What math operation means repeated addition?"
+        "row": 11,
+        "col": 22,
+        "len": 3,
+        "answer": "sum",
+        "clue": "The answer to an addition problem"
       },
       {
         "num": 13,
         "row": 12,
-        "col": 4,
-        "len": 11,
-        "answer": "Subtraction",
-        "clue": "What math operation means taking one number away from another?"
-      },
-      {
-        "num": 14,
-        "row": 14,
         "col": 1,
         "len": 8,
-        "answer": "Fraction",
-        "clue": "What number shows part of a whole?"
+        "answer": "variable",
+        "clue": "A letter used for something we don't know in a math problem"
+      },
+      {
+        "num": 15,
+        "row": 12,
+        "col": 14,
+        "len": 8,
+        "answer": "integers",
+        "clue": "Numbers that include negatives, positives and zero"
+      },
+      {
+        "num": 19,
+        "row": 14,
+        "col": 20,
+        "len": 8,
+        "answer": "bulldogs",
+        "clue": "The mascot for the school you attend"
+      },
+      {
+        "num": 20,
+        "row": 15,
+        "col": 11,
+        "len": 7,
+        "answer": "percent",
+        "clue": "Literally means \"per 100.\""
+      },
+      {
+        "num": 21,
+        "row": 16,
+        "col": 1,
+        "len": 8,
+        "answer": "quotient",
+        "clue": "The answer to a division problem"
+      },
+      {
+        "num": 22,
+        "row": 16,
+        "col": 20,
+        "len": 7,
+        "answer": "product",
+        "clue": "The answer to a multiplication problem"
+      },
+      {
+        "num": 24,
+        "row": 17,
+        "col": 10,
+        "len": 8,
+        "answer": "football",
+        "clue": "Georgia and TCU are playing for the championship in this sport"
+      },
+      {
+        "num": 25,
+        "row": 19,
+        "col": 6,
+        "len": 11,
+        "answer": "denominator",
+        "clue": "The bottom number on a fraction"
       }
     ],
     "down": [
       {
         "num": 1,
         "row": 1,
-        "col": 13,
-        "len": 3,
-        "answer": "Sum",
-        "clue": "What is the answer to an addition problem called?"
+        "col": 19,
+        "len": 10,
+        "answer": "basketball",
+        "clue": "LeBron James plays this sport"
       },
       {
-        "num": 2,
-        "row": 2,
-        "col": 25,
-        "len": 8,
-        "answer": "Quotient",
-        "clue": "What is the answer to a division problem called?"
+        "num": 3,
+        "row": 3,
+        "col": 17,
+        "len": 10,
+        "answer": "difference",
+        "clue": "The answer to a subtraction problem"
       },
       {
         "num": 4,
-        "row": 3,
-        "col": 10,
+        "row": 6,
+        "col": 11,
         "len": 8,
-        "answer": "Exponent",
-        "clue": "What tells how many times to multiply a number by itself?"
+        "answer": "positive",
+        "clue": "All the numbers to the right of zero on the numberline"
       },
       {
         "num": 5,
-        "row": 4,
-        "col": 22,
-        "len": 8,
-        "answer": "Equation",
-        "clue": "What math sentence has an equals sign?"
+        "row": 6,
+        "col": 13,
+        "len": 5,
+        "answer": "right",
+        "clue": "This angle has 90 degrees"
       },
       {
         "num": 6,
-        "row": 5,
-        "col": 18,
-        "len": 8,
-        "answer": "DiVision",
-        "clue": "What math operation means splitting into equal groups?"
+        "row": 7,
+        "col": 3,
+        "len": 6,
+        "answer": "brewer",
+        "clue": "The name of the school you attend"
       },
       {
-        "num": 7,
-        "row": 5,
-        "col": 20,
+        "num": 9,
+        "row": 8,
+        "col": 23,
         "len": 7,
-        "answer": "Percent",
-        "clue": "What means \u201cout of 100\u201d?"
+        "answer": "natural",
+        "clue": "The group of numbers that we learn first in counting: 1, 2, 3"
       },
       {
         "num": 10,
-        "row": 8,
-        "col": 5,
-        "len": 7,
-        "answer": "Product",
-        "clue": "What is the answer to a multiplication problem called?"
+        "row": 9,
+        "col": 15,
+        "len": 2,
+        "answer": "pi",
+        "clue": "It's a special number we use in math that is represented as 3.14"
       },
       {
-        "num": 11,
-        "row": 9,
-        "col": 2,
-        "len": 10,
-        "answer": "Difference",
-        "clue": "What is the answer to a subtraction problem called?"
+        "num": 14,
+        "row": 12,
+        "col": 8,
+        "len": 8,
+        "answer": "equation",
+        "clue": "A math sentence with an equals sign: x+2=4"
+      },
+      {
+        "num": 16,
+        "row": 12,
+        "col": 15,
+        "len": 9,
+        "answer": "numerator",
+        "clue": "The top number on a fraction"
+      },
+      {
+        "num": 17,
+        "row": 12,
+        "col": 21,
+        "len": 6,
+        "answer": "square",
+        "clue": "A shape with 4 EQUAL sides"
+      },
+      {
+        "num": 18,
+        "row": 12,
+        "col": 26,
+        "len": 8,
+        "answer": "negative",
+        "clue": "All the numbers to the left of zero on the numberline"
+      },
+      {
+        "num": 23,
+        "row": 16,
+        "col": 23,
+        "len": 8,
+        "answer": "diameter",
+        "clue": "A line drawn across a circle and through its center"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math-vocab-crossword-145",
-  "slug": "math-vocab-crossword-145",
-  "fetched_at": "2026-07-14T19:18:50.580549+00:00",
-  "date": "2026-12-18"
+  "source_url": "https://crosswordlabs.com/view/math-vocabulary-1230",
+  "slug": "math-vocabulary-1230",
+  "fetched_at": "2026-07-14T19:23:48.578583+00:00",
+  "date": "2026-12-19"
 }
