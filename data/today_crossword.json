@@ -1,177 +1,151 @@
 {
-  "title": "Math Vocabulary Crossword Puzzle",
-  "size": 24,
+  "title": "Math Vocabulary",
+  "size": 22,
   "grid": [
-    "...........SubtraCt.....",
-    ".................o.S....",
-    "...............Sum.o....",
-    ".................b.l....",
-    ".................i.v....",
-    "..........DiffErence....",
-    "..............q..e......",
-    "..............u.........",
-    "...........EqualS.......",
-    "..............t.o.......",
-    "......P...Multiply......",
-    "......r.......o.u.......",
-    "......Operation.t.......",
-    "....Add........DividE...",
-    "..T...u.........o...q...",
-    "..o...c.R.......n...u...",
-    "Altogether..........a...",
-    "..a.....m...........l...",
-    "..l.....a...........l...",
-    "........i...........y...",
-    "........n...............",
-    "........i...............",
-    "........n...............",
-    "........g..............."
+    ".......n..............",
+    ".......u..............",
+    ".......m..............",
+    ".......b..............",
+    ".......e..............",
+    "..measure.............",
+    "....r.................",
+    ".addition.............",
+    "....t.................",
+    "....h.................",
+    "....m..........a......",
+    "solve..........l......",
+    "....t.g........g......",
+    "...times.......e......",
+    "....c.o..q.....b......",
+    "..p...minus.c..r......",
+    "..l...e..a.compare....",
+    "..u...t..n..u.........",
+    "..subtraction.........",
+    "......y..i..t.........",
+    ".........t............",
+    ".........y............"
   ],
   "clues": {
     "across": [
       {
-        "num": 1,
-        "row": 1,
-        "col": 12,
-        "len": 8,
-        "answer": "SubtraCt",
-        "clue": "- To take one number away from another.\t-"
+        "num": 2,
+        "row": 6,
+        "col": 3,
+        "len": 7,
+        "answer": "measure",
+        "clue": "medir"
       },
       {
         "num": 4,
-        "row": 3,
-        "col": 16,
-        "len": 3,
-        "answer": "Sum",
-        "clue": "- The answer when you add numbers.\tThe sum of 4 and 6 is 10."
-      },
-      {
-        "num": 5,
-        "row": 6,
-        "col": 11,
-        "len": 10,
-        "answer": "DiffErence",
-        "clue": "- The answer when you subtract.\tThe difference between 8 and 3 is 5."
-      },
-      {
-        "num": 7,
-        "row": 9,
-        "col": 12,
-        "len": 6,
-        "answer": "EqualS",
-        "clue": "- A symbol that shows two things are the same.\t5 + 5 = 10"
-      },
-      {
-        "num": 10,
-        "row": 11,
-        "col": 11,
+        "row": 8,
+        "col": 2,
         "len": 8,
-        "answer": "Multiply",
-        "clue": "- To add the same number again and again.\t\u00d7"
+        "answer": "addition",
+        "clue": "sumar"
+      },
+      {
+        "num": 6,
+        "row": 12,
+        "col": 1,
+        "len": 5,
+        "answer": "solve",
+        "clue": "resolver"
+      },
+      {
+        "num": 8,
+        "row": 14,
+        "col": 4,
+        "len": 5,
+        "answer": "times",
+        "clue": "por"
       },
       {
         "num": 11,
-        "row": 13,
+        "row": 16,
         "col": 7,
-        "len": 9,
-        "answer": "Operation",
-        "clue": "- A math action: add, subtract, multiply, or divide."
-      },
-      {
-        "num": 12,
-        "row": 14,
-        "col": 5,
-        "len": 3,
-        "answer": "Add",
-        "clue": "- To put numbers together to make a bigger number.\t+"
+        "len": 5,
+        "answer": "minus",
+        "clue": "menos"
       },
       {
         "num": 13,
-        "row": 14,
-        "col": 16,
-        "len": 6,
-        "answer": "DividE",
-        "clue": "- To split a number into equal parts.  \u00f7"
+        "row": 17,
+        "col": 12,
+        "len": 7,
+        "answer": "compare",
+        "clue": "to talk about the differences"
       },
       {
-        "num": 17,
-        "row": 17,
-        "col": 1,
-        "len": 10,
-        "answer": "Altogether",
-        "clue": "- The full amount when everything is counted.\tIf you have 4 red balls and 3 blue balls, you have 7 balls altogether."
+        "num": 14,
+        "row": 19,
+        "col": 3,
+        "len": 11,
+        "answer": "subtraction",
+        "clue": "restar"
       }
     ],
     "down": [
       {
-        "num": 2,
+        "num": 1,
         "row": 1,
-        "col": 18,
-        "len": 7,
-        "answer": "Combine",
-        "clue": "- To put together two or more things."
+        "col": 8,
+        "len": 6,
+        "answer": "number",
+        "clue": "a word or symbol that represents a quantity"
       },
       {
         "num": 3,
-        "row": 2,
-        "col": 20,
-        "len": 5,
-        "answer": "Solve",
-        "clue": "- To find the answer to a math problem."
-      },
-      {
-        "num": 6,
         "row": 6,
-        "col": 15,
-        "len": 8,
-        "answer": "Equation",
-        "clue": "- A math sentence with numbers, symbols, and an equals sign."
+        "col": 5,
+        "len": 10,
+        "answer": "arithmetic",
+        "clue": "the study of numbers"
       },
       {
-        "num": 8,
-        "row": 9,
-        "col": 17,
+        "num": 5,
+        "row": 11,
+        "col": 16,
+        "len": 7,
+        "answer": "algebra",
+        "clue": "math in which letters represent numbers"
+      },
+      {
+        "num": 7,
+        "row": 13,
+        "col": 7,
         "len": 8,
-        "answer": "Solution",
-        "clue": "- The answer to a math problem."
+        "answer": "geometry",
+        "clue": "math that studies shapes, sizes, distance"
       },
       {
         "num": 9,
-        "row": 11,
-        "col": 7,
-        "len": 7,
-        "answer": "PrOduct",
-        "clue": "- The answer when you multiply.\tThe product of 3 and 4 is 12."
-      },
-      {
-        "num": 14,
-        "row": 14,
-        "col": 21,
-        "len": 7,
-        "answer": "Equally",
-        "clue": "- Everything is the same"
-      },
-      {
-        "num": 15,
         "row": 15,
-        "col": 3,
-        "len": 5,
-        "answer": "Total",
-        "clue": "- The whole amount after adding things together.\tThe total of 3 + 2 is 5."
+        "col": 10,
+        "len": 8,
+        "answer": "quantity",
+        "clue": "the number or amount of something"
       },
       {
-        "num": 16,
+        "num": 10,
         "row": 16,
-        "col": 9,
-        "len": 9,
-        "answer": "Remaining",
-        "clue": "- What is left after some is taken away."
+        "col": 3,
+        "len": 4,
+        "answer": "plus",
+        "clue": "mas"
+      },
+      {
+        "num": 12,
+        "row": 16,
+        "col": 13,
+        "len": 5,
+        "answer": "count",
+        "clue": "contar"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math-vocabulary-crossword-puzzle-74",
-  "slug": "math-vocabulary-crossword-puzzle-74",
-  "fetched_at": "2026-07-14T19:24:18.192934+00:00",
+  "source_url": "https://crosswordlabs.com/view/math-vocabulary-485",
+  "slug": "math-vocabulary-485",
+  "fetched_at": "2026-07-14T19:26:39.478264+00:00",
   "date": "2026-12-21"
 }
