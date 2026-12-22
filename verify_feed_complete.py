@@ -226,6 +226,10 @@ KNOWN_PRODUCTS = [
     # Extended 2026-11-28: Recuva (ccleaner.com/recuva — free Windows file recovery tool) —
     # real product named in today's Onyx Tech Notes headline, obtain method stated.
     "recuva",
+    # Extended 2026-12-22: GPT4All (gpt4all.io — local offline chatbot runs) — real product
+    # named in today's Tech Note headline + obtain method stated (visit gpt4all.io).
+    "gpt4all",
+    "gpt4all.io",
 ]
 
 # Jargon / Grandma Test signals — forbidden in customer-facing text

@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "id": "n-2026-12-22-daily-brief",
+      "type": "newsletter",
+      "date": "2026-12-22",
+      "title": "Windows 11 December 2026 Patch — Security Updates",
+      "tag": "Daily Brief",
+      "summary": "Microsoft pushed December 2026 patches for Windows 11 24H2/23H2. Open Settings > Windows Update and click Check for updates to install them.",
+      "comic": "2026-12-22-farside.jpg",
+      "readMore": "https://onyxpc.us/#contact"
+    },
+    {
+      "id": "t-2026-12-22-vivaldi",
+      "type": "tech-note",
+      "date": "2026-12-22",
+      "title": "Vivaldi Browser Customizes Everything Free — Tabs, Toolbars, Themes Your Way",
+      "tag": "Software/Browser",
+      "summary": "Vivaldi Browser lets you customize every part of the interface — tab bar position, toolbars, themes — your way. Visit vivaldi.com to download the Windows or Mac installer and run setup."
+    },
+    {
+      "id": "t-2026-12-22-gpt4all",
+      "type": "tech-note",
+      "date": "2026-12-22",
+      "title": "GPT4All Runs Chatbots Offline Free — Download at gpt4all.io",
+      "tag": "AI/Emerging",
+      "summary": "GPT4All runs AI chatbots entirely offline on your computer — no cloud, no subscription. Visit gpt4all.io to download the installer for Windows or Mac."
+    },
+    {
+      "id": "t-2026-12-22-bitwarden",
+      "type": "tech-note",
+      "date": "2026-12-22",
+      "title": "Stop Paying for Passwords — Bitwarden Is the Free Manager That Wins in 2026",
+      "tag": "Practical/Shop",
+      "summary": "Bitwarden is the free password manager that stores all your logins securely. Visit bitwarden.com to download Bitwarden for your computer and phone and create your vault."
+    },
+    {
+      "id": "t-2026-12-22-fcc-broadband",
+      "type": "tech-note",
+      "date": "2026-12-22",
+      "title": "Check Your Internet Coverage Free — FCC Broadband Map Shows North Florida Speeds",
+      "tag": "Local-N-FL",
+      "summary": "The FCC Broadband Map shows internet speeds and providers available at your exact address. Go to broadbandmap.fcc.gov and type in your Lake City street address to review options."
+    },
     {
       "id": "n-2026-12-21",
       "type": "newsletter",
@@ -38,6 +80,16 @@
       "readMore": "https://onyxpc.us/#contact"
     },
     {
+      "id": "n-2026-12-19-daily-brief",
+      "type": "newsletter",
+      "date": "2026-12-19",
+      "title": "A Massive Password Database Is Circulating — Check Yours Now",
+      "tag": "Daily Brief",
+      "summary": "A database of billions of stolen passwords is circulating among criminals right now. If you've reused even one password, a single breach puts your email, banking, and shopping accounts at risk. Security researchers verified 256 major data breaches in 2026 alone, exposing over 115",
+      "comic": "2026-12-22-farside.jpg",
+      "readMore": "https://onyxpc.us/#contact"
+    },
+    {
       "id": "n-2026-12-18",
       "type": "newsletter",
       "date": "2026-12-18",
@@ -56,78 +108,6 @@
       "summary": "Microsoft Threat Intelligence revealed December 8 a new ClickFix campaign that uses fake CAPTCHA boxes to trick people into running malicious PowerShell commands. You visit a website — often one showing cryptocurrency prices — and a \"verify you're human\" box appears. Instead of c",
       "comic": "Newsletter - 2026-12-17-comic-square.png",
       "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "t-2026-12-17",
-      "type": "tech-note",
-      "date": "2026-12-17",
-      "title": "CISA Adds 10 Actively Exploited Vulnerabilities This Week — Update Your Software Now",
-      "tag": "Security Alert",
-      "summary": "CISA added 10 new vulnerabilities to its Known Exploited Vulnerabilities catalog on December 9 and 10 — including flaws in WhatsApp, Linux kernel, Microsoft .NET, Cisco, F5, Palo Alto, JetBrains, and Fortinet. Update Windows at Settings > Windows Update, update browsers at their About pages, and patch network gear from vendor advisories.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-17-post2",
-      "type": "tech-note",
-      "date": "2026-12-17",
-      "title": "Firefox 162 Imports Your Arc Browser Data Free — Spaces, Favorites, History Come Over Automatically",
-      "tag": "Tech Note",
-      "summary": "Firefox 162 released December 8 adds one-click import from the Arc browser (which is ending service). Open Firefox > Menu > Bookmarks > Import Data > Select Arc > Choose what to bring over. Free download at firefox.com.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-17-post3",
-      "type": "tech-note",
-      "date": "2026-12-17",
-      "title": "Comcast Construction Update: 2,000 More Columbia County Homes Getting Fiber by Year End",
-      "tag": "Local North Florida",
-      "summary": "Comcast has connected 3,300+ premises in Columbia County so far, with 2,000+ more under construction for completion by end of 2026. Communities include Ellisville, Fort White, Mikesville, Springville, Suwannee Valley, Winfield. Check availability at xfinity.com.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-17-post4",
-      "type": "tech-note",
-      "date": "2026-12-17",
-      "title": "Test Suspicious Files Safely in Windows Sandbox — Built-In, Free, No Download Needed",
-      "tag": "Tech Tip",
-      "summary": "Windows 11 Pro/Enterprise includes Windows Sandbox — a disposable PC inside your PC. Enable at Settings > Apps > Optional Features > More Windows Features > Windows Sandbox. Restart. Open Sandbox from Start, drag suspicious files in, test safely. Closes clean every time.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-17-post5",
-      "type": "tech-note",
-      "date": "2026-12-17",
-      "title": "Passkeys Replace Passwords on Your Most Important Accounts — Turn Them On in Google, Microsoft, Apple Settings",
-      "tag": "Tech Tip",
-      "summary": "Passkeys let you sign in with your face, fingerprint, or PIN instead of passwords. Enable in Google Account > Security > Passkeys, Microsoft Account > Security > Advanced security options > Passkeys, Apple ID > Sign-In & Security > Passkeys. Works across devices via Windows Hello, iCloud Keychain, Google Password Manager.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-16",
-      "type": "tech-note",
-      "date": "2026-12-16",
-      "title": "Fake Invoice Emails Are Flooding Inboxes — Here's How to Spot the Scam",
-      "tag": "Security",
-      "summary": "Scammers send fake invoices for services you never ordered. Don't click links or call numbers in the email. Verify by logging into the real site directly or calling the company's known number. Report to reportfraud.ftc.gov.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
     }
   ]
 }
