@@ -56,6 +56,9 @@ KNOWN_PRODUCTS = [
     "2fa", "sms", "wifi", "ssd", "ram", "gpu", "cpu", "dns",
     "ventoy", "lm studio", "have i been pwned", "hwinfo",
     "sim", "vpn", "onedrive", "google", "passkey", "passkeys",
+    # Extended 2026-12-23: today's Daily Brief names ServiceNow — real product
+    # named in the headline (not a teaser), so the whitelist must recognize it.
+    "servicenow",
     # Extended 2026-07-16: real products recommended in Onyx Tech Notes that the
     # original whitelist missed (posts already name the product + state obtain method).
     "apc", "revo", "notebooklm", "bitlocker", "back-ups",
