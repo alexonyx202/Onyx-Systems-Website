@@ -7,7 +7,7 @@
     "email": "john@onyxpc.us",
     "address": "757 SW State Rd 247, Ste 108, Lake City, FL 32025",
     "city": "Lake City, FL",
-    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM \u2014 flexible to fit your schedule.",
+    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM — flexible to fit your schedule.",
     "founded": 1997,
     "last_updated": "2026-11-20",
     "social": {
@@ -28,10 +28,27 @@
   ],
   "news": [
     {
+      "id": "onyx-2026-12-23-daily-brief-auto",
+      "type": "newsletter",
+      "date": "2026-12-23",
+      "title": "ServiceNow Warns of Critical AI Platform Zero-Day",
+      "tag": "Daily Brief",
+      "excerpt": "ServiceNow warns customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. The vulnerability allows remote attackers to execute code without authentication. Patch immediately by navigating to ServiceNow AI Platform settings and applying the latest update. If patching is not immediately possible, disable the AI Platform module until the update can be applied. This zero-day is actively being exploited right now.\n\nSource: BleepingComputer, \"ServiceNow warns of AI Platform zero-day exploited in attacks,\" December 23, 2026",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#DailyBrief"
+      ],
+      "image": "assets/img/news/2026-12-23-composite.jpg",
+      "comic": "assets/img/news/2026-12-23-comic-square.jpg",
+      "read_more": "#contact"
+    },
+    {
       "id": "n-2026-12-22-daily-brief",
       "type": "newsletter",
       "date": "2026-12-22",
-      "title": "Windows 11 December 2026 Patch \u2014 Security Updates",
+      "title": "Windows 11 December 2026 Patch — Security Updates",
       "tag": "Daily Brief",
       "summary": "Microsoft pushed December 2026 patches for Windows 11 24H2/23H2. Open Settings > Windows Update and click Check for updates to install them.",
       "comic": "2026-12-22-farside.jpg",
@@ -51,76 +68,53 @@
       "id": "n-2026-12-19",
       "type": "newsletter",
       "date": "2026-12-19",
-      "title": "A Massive Password Database Is Circulating \u2014 Check Yours Now",
+      "title": "A Massive Password Database Is Circulating — Check Yours Now",
       "tag": "Daily Brief",
       "summary": "A database of billions of stolen passwords is circulating among criminals right now. If you've reused even one password, a single breach puts your email, banking, and shopping accounts at risk. Security researchers verified 256 major data breaches in 2026 alone, exposing over 115",
       "comic": "Newsletter - 2026-12-19-comic-square.png",
-      "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "n-2026-12-19-daily-brief",
-      "type": "newsletter",
-      "date": "2026-12-19",
-      "title": "A Massive Password Database Is Circulating \u2014 Check Yours Now",
-      "tag": "Daily Brief",
-      "summary": "A database of billions of stolen passwords is circulating among criminals right now. If you've reused even one password, a single breach puts your email, banking, and shopping accounts at risk. Security researchers verified 256 major data breaches in 2026 alone, exposing over 115",
-      "comic": "2026-12-22-farside.jpg",
-      "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "n-2026-12-18",
-      "type": "newsletter",
-      "date": "2026-12-18",
-      "title": "Fake Job Offers on LinkedIn Ask for Money Up Front \u2014 Don't Pay",
-      "tag": "Daily Brief",
-      "summary": "Fake job offers are flooding LinkedIn and job boards. Scammers post convincing listings for remote work, then ask you to pay for \"equipment,\" \"training,\" or \"background checks\" before you start. Some send a fake check and ask you to buy gift cards or wire money back. The job does",
-      "comic": "Newsletter - 2026-12-18-comic-square.png",
       "readMore": "https://onyxpc.us/#contact"
     }
   ],
   "posts": [
     {
-      "id": "t-2026-12-22-bitwarden",
-      "type": "tech-note",
-      "date": "2026-12-22",
-      "title": "Stop Paying for Passwords \u2014 Bitwarden Is the Free Manager That Wins in 2026",
-      "tag": "Practical/Shop",
-      "summary": "Bitwarden is the free password manager that stores all your logins securely. Visit bitwarden.com to download Bitwarden for your computer and phone and create your vault."
-    },
-    {
-      "id": "t-2026-12-22-fcc-broadband",
-      "type": "tech-note",
-      "date": "2026-12-22",
-      "title": "Check Your Internet Coverage Free \u2014 FCC Broadband Map Shows North Florida Speeds",
-      "tag": "Local-N-FL",
-      "summary": "The FCC Broadband Map shows internet speeds and providers available at your exact address. Go to broadbandmap.fcc.gov and type in your Lake City street address to review options."
-    },
-    {
-      "id": "t-2026-12-22-gpt4all",
-      "type": "tech-note",
-      "date": "2026-12-22",
-      "title": "GPT4All Runs Chatbots Offline Free \u2014 Download at gpt4all.io",
-      "tag": "AI/Emerging",
-      "summary": "GPT4All runs AI chatbots entirely offline on your computer \u2014 no cloud, no subscription. Visit gpt4all.io to download the installer for Windows or Mac."
-    },
-    {
-      "id": "t-2026-12-22-vivaldi",
-      "type": "tech-note",
-      "date": "2026-12-22",
-      "title": "Vivaldi Browser Customizes Everything Free \u2014 Tabs, Toolbars, Themes Your Way",
-      "tag": "Software/Browser",
-      "summary": "Vivaldi Browser lets you customize every part of the interface \u2014 tab bar position, toolbars, themes \u2014 your way. Visit vivaldi.com to download the Windows or Mac installer and run setup."
-    },
-    {
-      "id": "t-2026-12-21-news1",
-      "type": "tech-note",
-      "date": "2026-12-21",
-      "title": "Firefox 136 adds AI-powered search and privacy enhancements \u2014 free at firefox.com",
+      "id": "onyx-2026-12-23-post-1",
+      "type": "news",
+      "date": "2026-12-23",
+      "title": "Mozilla releases Firefox 162 security update fixing critical vulnerabilities",
       "tag": "Tech Note",
-      "summary": "Firefox 136 (released December 10, 2026) adds an AI-powered search bar in the address bar, enhanced tracking protection, and improved privacy features. Update free at firefox.com or click Menu > Help > About Firefox. (Source: Mozilla Firefox Release Notes, December 10, 2026)"
+      "summary": "Visit mozilla.org, download Firefox 162 installer, run setup, then open Settings > Privacy & Security to enable automatic updates. Free.",
+      "truth": "Most browsers lock everyone into one interface. Firefox lets you customize tabs, toolbars, themes, and keyboard shortcuts so it works your way, not the vendor's way.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#Firefox",
+        "#Browser",
+        "#Security",
+        "#Dec23"
+      ]
+    },
+    {
+      "id": "onyx-2026-12-23-post-2",
+      "type": "tip",
+      "date": "2026-12-23",
+      "title": "Microsoft out-of-band IIS update patches Critical vulnerability CVE-2026-105519",
+      "tag": "Tech Tip",
+      "summary": "Microsoft released an out-of-band cumulative update (KB5143588) for Windows Server 2025 and Internet Information Services that fixes the vulnerability-2026-105519 — a Critical vulnerability allowing unauthenticated attackers to bypass application access restrictions. Install via Windows Update or https://msrc.microsoft.com/update-guide/vulnerability/the vulnerability-2026-105519.",
+      "truth": "Out-of-band updates fix active exploits before regular monthly ones arrive. Don't skip the December 10 update even if you got the December 8 one.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#IIS",
+        "#CVE",
+        "#Windows",
+        "#Security",
+        "#Dec23"
+      ]
     }
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "word": {
     "word": "Ethernet",
     "pos": "noun",

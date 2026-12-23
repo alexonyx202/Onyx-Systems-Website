@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "id": "n-2026-12-23",
+      "type": "newsletter",
+      "date": "2026-12-23",
+      "title": "ServiceNow Warns of Critical AI Platform Zero-Day",
+      "tag": "Daily Brief",
+      "summary": "ServiceNow warns customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. The vulnerability allows remote attackers to execute code without authentication. Patch immediately by navigating to ServiceNow AI Platform settings and applying the latest update. If patching is not immediately possible, disable the AI Platform module until the update can be applied. This zero-day is actively being exploited right now.\n\nSource: BleepingComputer, \"ServiceNow warns of AI Platform zero-day exploited in attacks,\" December 23, 2026",
+      "comic": "Newsletter - 2026-12-23-comic-square.png",
+      "readMore": "https://onyxpc.us/#contact"
+    },
+    {
+      "id": "t-2026-12-23-news1",
+      "type": "tech-note",
+      "date": "2026-12-23",
+      "title": "Mozilla releases Firefox 162 security update fixing critical vulnerabilities",
+      "tag": "Tech Note",
+      "summary": "Visit mozilla.org, download Firefox 162 installer, run setup, then open Settings > Privacy & Security to enable automatic updates. Free."
+    },
+    {
+      "id": "t-2026-12-23-tip1",
+      "type": "tech-note",
+      "date": "2026-12-23",
+      "title": "Microsoft out-of-band IIS update patches Critical vulnerability CVE-2026-105519",
+      "tag": "Tech Tip",
+      "summary": "Microsoft released an out-of-band cumulative update (KB5143588) for Windows Server 2025 and Internet Information Services that fixes the vulnerability-2026-105519 — a Critical vulnerability allowing unauthenticated attackers to bypass application access restrictions. Install via Windows Update or https://msrc.microsoft.com/update-guide/vulnerability/the vulnerability-2026-105519."
+    },
     {
       "id": "n-2026-12-22-daily-brief",
       "type": "newsletter",
@@ -77,36 +103,6 @@
       "tag": "Daily Brief",
       "summary": "A database of billions of stolen passwords is circulating among criminals right now. If you've reused even one password, a single breach puts your email, banking, and shopping accounts at risk. Security researchers verified 256 major data breaches in 2026 alone, exposing over 115",
       "comic": "Newsletter - 2026-12-19-comic-square.png",
-      "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "n-2026-12-19-daily-brief",
-      "type": "newsletter",
-      "date": "2026-12-19",
-      "title": "A Massive Password Database Is Circulating — Check Yours Now",
-      "tag": "Daily Brief",
-      "summary": "A database of billions of stolen passwords is circulating among criminals right now. If you've reused even one password, a single breach puts your email, banking, and shopping accounts at risk. Security researchers verified 256 major data breaches in 2026 alone, exposing over 115",
-      "comic": "2026-12-22-farside.jpg",
-      "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "n-2026-12-18",
-      "type": "newsletter",
-      "date": "2026-12-18",
-      "title": "Fake Job Offers on LinkedIn Ask for Money Up Front — Don't Pay",
-      "tag": "Daily Brief",
-      "summary": "Fake job offers are flooding LinkedIn and job boards. Scammers post convincing listings for remote work, then ask you to pay for \"equipment,\" \"training,\" or \"background checks\" before you start. Some send a fake check and ask you to buy gift cards or wire money back. The job does",
-      "comic": "Newsletter - 2026-12-18-comic-square.png",
-      "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "n-2026-12-17",
-      "type": "newsletter",
-      "date": "2026-12-17",
-      "title": "That 'Verify You're Human' Box Is a Trap — Microsoft Warns of New ClickFix Campaign",
-      "tag": "Daily Brief",
-      "summary": "Microsoft Threat Intelligence revealed December 8 a new ClickFix campaign that uses fake CAPTCHA boxes to trick people into running malicious PowerShell commands. You visit a website — often one showing cryptocurrency prices — and a \"verify you're human\" box appears. Instead of c",
-      "comic": "Newsletter - 2026-12-17-comic-square.png",
       "readMore": "https://onyxpc.us/#contact"
     }
   ]
