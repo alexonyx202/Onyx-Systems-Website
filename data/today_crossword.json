@@ -1,119 +1,163 @@
 {
-  "title": "Math Words #1",
-  "size": 22,
+  "title": "Math Zone Facts",
+  "size": 26,
   "grid": [
-    "........d.............",
-    "...equation...........",
-    "........f.............",
-    "........f.............",
-    "........e.............",
-    "........r.............",
-    "........e.............",
-    "......s.n.............",
-    "....a.u.c.............",
-    "....numbers...........",
-    "....s.....o...........",
-    "....w.....l...........",
-    "....equal.u...........",
-    "....r..d..t...........",
-    ".......d..i...........",
-    "....p..i..o...........",
-    "subtraction...........",
-    "....o..i..............",
-    "....b..o..............",
-    "....l..n..............",
-    "....e.................",
-    "....m................."
+    "................h.........",
+    "...............lab........",
+    "................w.........",
+    ".............n..k.........",
+    "...........twelve.........",
+    "....a........w..s.........",
+    "....d........h....p.......",
+    "....a........a..certify...",
+    ".m..p........v..o.e.......",
+    ".e..t........e..l.c.......",
+    ".n..i.fundamentalmath.....",
+    ".t..v........m..e.l...f...",
+    "collegealgebra..g.c...i...",
+    ".r...........t..e.u...four",
+    ".e...........h..m.l...t...",
+    ".d...........z.saturday...",
+    ".............o..t.s...s...",
+    ".............n..h....nine.",
+    ".............e........x...",
+    "..........................",
+    "..........................",
+    "..........................",
+    "..........................",
+    "..........................",
+    "..........................",
+    ".........................."
   ],
   "clues": {
     "across": [
       {
         "num": 2,
         "row": 2,
-        "col": 4,
-        "len": 8,
-        "answer": "equation",
-        "clue": "something Ms. Nguyen always tells you to write out when doing math"
+        "col": 16,
+        "len": 3,
+        "answer": "lab",
+        "clue": "Per week, students have 1 lecture and 1 ___"
       },
       {
-        "num": 5,
-        "row": 10,
-        "col": 5,
-        "len": 7,
-        "answer": "numbers",
-        "clue": "symbols we use to count"
+        "num": 4,
+        "row": 5,
+        "col": 12,
+        "len": 6,
+        "answer": "twelve",
+        "clue": "Number of faculty teaching MZ courses this semester"
       },
       {
         "num": 7,
-        "row": 13,
-        "col": 5,
-        "len": 5,
-        "answer": "equal",
-        "clue": "means \"the same as\" in math"
+        "row": 8,
+        "col": 17,
+        "len": 7,
+        "answer": "certify",
+        "clue": "Students complete learn, practice, and ___"
       },
       {
-        "num": 10,
-        "row": 17,
+        "num": 9,
+        "row": 11,
+        "col": 7,
+        "len": 15,
+        "answer": "fundamentalmath",
+        "clue": "MATH 1103"
+      },
+      {
+        "num": 11,
+        "row": 13,
         "col": 1,
-        "len": 11,
-        "answer": "subtraction",
-        "clue": "taking one number away from another"
+        "len": 14,
+        "answer": "collegealgebra",
+        "clue": "MATH 1110"
+      },
+      {
+        "num": 12,
+        "row": 14,
+        "col": 23,
+        "len": 4,
+        "answer": "four",
+        "clue": "Number of days we are open for walk-in testing"
+      },
+      {
+        "num": 13,
+        "row": 16,
+        "col": 16,
+        "len": 8,
+        "answer": "saturday",
+        "clue": "The day of the week MZ is not open"
+      },
+      {
+        "num": 14,
+        "row": 18,
+        "col": 22,
+        "len": 4,
+        "answer": "nine",
+        "clue": "Number of hours a week total a student should spend on course"
       }
     ],
     "down": [
       {
         "num": 1,
         "row": 1,
-        "col": 9,
-        "len": 10,
-        "answer": "difference",
-        "clue": "the answer to a - problem"
+        "col": 17,
+        "len": 6,
+        "answer": "hawkes",
+        "clue": "The software program we use in MZ"
       },
       {
         "num": 3,
-        "row": 8,
-        "col": 7,
-        "len": 3,
-        "answer": "sum",
-        "clue": "the answer to an + problem"
+        "row": 4,
+        "col": 14,
+        "len": 16,
+        "answer": "newhavenmathzone",
+        "clue": "MZ's Youtube name"
       },
       {
-        "num": 4,
-        "row": 9,
+        "num": 5,
+        "row": 6,
         "col": 5,
-        "len": 6,
-        "answer": "answer",
-        "clue": "what you get after doing the math"
+        "len": 8,
+        "answer": "adaptive",
+        "clue": "Curriculum is customized to learning needs, making it ___"
       },
       {
         "num": 6,
-        "row": 10,
-        "col": 11,
-        "len": 8,
-        "answer": "solution",
-        "clue": "what you find when you solve something"
+        "row": 7,
+        "col": 19,
+        "len": 11,
+        "answer": "precalculus",
+        "clue": "MATH 1115"
+      },
+      {
+        "num": 7,
+        "row": 8,
+        "col": 17,
+        "len": 11,
+        "answer": "collegemath",
+        "clue": "MATH 1108"
       },
       {
         "num": 8,
-        "row": 13,
-        "col": 8,
+        "row": 9,
+        "col": 2,
         "len": 8,
-        "answer": "addition",
-        "clue": "requires a plus sign"
+        "answer": "mentored",
+        "clue": "Tutors assist with learning, making it a ___ environment"
       },
       {
-        "num": 9,
-        "row": 16,
-        "col": 5,
-        "len": 7,
-        "answer": "problem",
-        "clue": "a math question you need to solve"
+        "num": 10,
+        "row": 12,
+        "col": 23,
+        "len": 8,
+        "answer": "fiftysix",
+        "clue": "Number of hours MZ has for open tutoring"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math-words-1-92",
-  "slug": "math-words-1-92",
-  "fetched_at": "2026-07-14T19:26:38.904095+00:00",
-  "date": "2026-12-24"
+  "source_url": "https://crosswordlabs.com/view/math-zone-facts-2",
+  "slug": "math-zone-facts-2",
+  "fetched_at": "2026-07-14T19:18:36.187670+00:00",
+  "date": "2026-12-25"
 }
