@@ -7,7 +7,7 @@
     "email": "john@onyxpc.us",
     "address": "757 SW State Rd 247, Ste 108, Lake City, FL 32025",
     "city": "Lake City, FL",
-    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM — flexible to fit your schedule.",
+    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM \u2014 flexible to fit your schedule.",
     "founded": 1997,
     "last_updated": "2026-11-20",
     "social": {
@@ -30,7 +30,7 @@
     {
       "id": "onyx-2026-12-23-daily-brief-auto",
       "type": "newsletter",
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "title": "ServiceNow Warns of Critical AI Platform Zero-Day",
       "tag": "Daily Brief",
       "excerpt": "ServiceNow warns customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. The vulnerability allows remote attackers to execute code without authentication. Patch immediately by navigating to ServiceNow AI Platform settings and applying the latest update. If patching is not immediately possible, disable the AI Platform module until the update can be applied. This zero-day is actively being exploited right now.\n\nSource: BleepingComputer, \"ServiceNow warns of AI Platform zero-day exploited in attacks,\" December 23, 2026",
@@ -48,7 +48,7 @@
       "id": "n-2026-12-22-daily-brief",
       "type": "newsletter",
       "date": "2026-12-22",
-      "title": "Windows 11 December 2026 Patch — Security Updates",
+      "title": "Windows 11 December 2026 Patch \u2014 Security Updates",
       "tag": "Daily Brief",
       "summary": "Microsoft pushed December 2026 patches for Windows 11 24H2/23H2. Open Settings > Windows Update and click Check for updates to install them.",
       "comic": "2026-12-22-farside.jpg",
@@ -68,18 +68,35 @@
       "id": "n-2026-12-19",
       "type": "newsletter",
       "date": "2026-12-19",
-      "title": "A Massive Password Database Is Circulating — Check Yours Now",
+      "title": "A Massive Password Database Is Circulating \u2014 Check Yours Now",
       "tag": "Daily Brief",
       "summary": "A database of billions of stolen passwords is circulating among criminals right now. If you've reused even one password, a single breach puts your email, banking, and shopping accounts at risk. Security researchers verified 256 major data breaches in 2026 alone, exposing over 115",
       "comic": "Newsletter - 2026-12-19-comic-square.png",
       "readMore": "https://onyxpc.us/#contact"
+    },
+    {
+      "id": "onyx-2026-12-24-daily-brief-auto",
+      "type": "newsletter",
+      "date": "2026-12-24",
+      "title": "Microsoft Edge Will Sync Passwords, Settings, Browsing History With Copilot From January",
+      "tag": "Daily Brief",
+      "excerpt": "Starting mid-January 2027, Microsoft Edge will begin automatically syncing saved passwords, personal information, settings, and browsing history between Edge and the Copilot app. An opt-in prompt will ask whether to bring over browser data. Declining keeps data only in Edge unless you explicitly allow the import. Two minutes to set up.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#DailyBrief"
+      ],
+      "image": "assets/img/news/2026-12-24-composite.jpg",
+      "comic": "assets/img/news/2026-12-24-comic-square.jpg",
+      "read_more": "#contact"
     }
   ],
   "posts": [
     {
       "id": "onyx-2026-12-23-post-1",
       "type": "news",
-      "date": "2026-12-23",
+      "date": "2026-12-25",
       "title": "Mozilla releases Firefox 162 security update fixing critical vulnerabilities",
       "tag": "Tech Note",
       "summary": "Visit mozilla.org, download Firefox 162 installer, run setup, then open Settings > Privacy & Security to enable automatic updates. Free.",
@@ -95,12 +112,29 @@
       ]
     },
     {
+      "id": "onyx-2026-12-24-post-1",
+      "type": "news",
+      "date": "2026-12-24",
+      "title": "1Password Browser Extension Still Reveals Saved Emails to Websites on Default Settings",
+      "tag": "Tech Note",
+      "summary": "A security researcher found that the 1Password browser extension can read names, email addresses, and partial credit card numbers from saved vaults while autofill is enabled. Updating to v8.12.50.20+ and turning off \"Show emails and usernames in autofill suggestions\" stops the leaks. About 15 seconds to test.",
+      "truth": "Most people stick with a browser they hate because switching feels like work. Firefox removed that excuse by pulling Arc spaces, favorites, and history in one click. Customers put off switching for months over this exact friction.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#Security",
+        "#EmailLeak",
+        "#Dec24"
+      ]
+    },
+    {
       "id": "onyx-2026-12-23-post-2",
       "type": "tip",
       "date": "2026-12-23",
       "title": "Microsoft out-of-band IIS update patches Critical vulnerability CVE-2026-105519",
       "tag": "Tech Tip",
-      "summary": "Microsoft released an out-of-band cumulative update (KB5143588) for Windows Server 2025 and Internet Information Services that fixes the vulnerability-2026-105519 — a Critical vulnerability allowing unauthenticated attackers to bypass application access restrictions. Install via Windows Update or https://msrc.microsoft.com/update-guide/vulnerability/the vulnerability-2026-105519.",
+      "summary": "Microsoft released an out-of-band cumulative update (KB5143588) for Windows Server 2025 and Internet Information Services that fixes the vulnerability-2026-105519 \u2014 a Critical vulnerability allowing unauthenticated attackers to bypass application access restrictions. Install via Windows Update or https://msrc.microsoft.com/update-guide/vulnerability/the vulnerability-2026-105519.",
       "truth": "Out-of-band updates fix active exploits before regular monthly ones arrive. Don't skip the December 10 update even if you got the December 8 one.",
       "tags": [
         "#OnyxSystems",
@@ -112,9 +146,59 @@
         "#Security",
         "#Dec23"
       ]
+    },
+    {
+      "id": "onyx-2026-12-24-post-2",
+      "type": "tip",
+      "date": "2026-12-24",
+      "title": "Google Search Now Asks Signed-Out Users to Sign In Before Showing Fourth Page of Results",
+      "tag": "Tech Note",
+      "summary": "Signed-out users hit a prompt reading \"Sign in to verify you're a human and see more results\" when reaching page four. Google added the requirement to protect against automated scraping. Workarounds: use DuckDuckGo, Brave Search, or sign in manually.",
+      "truth": "Google trims what Search offers without extra steps. Last year removed cache links from search results, letting users open stored copies of pages. Keep search history without training its AI.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#Privacy",
+        "#Search",
+        "#Dec24"
+      ]
+    },
+    {
+      "id": "onyx-2026-12-24-post-3",
+      "type": "tip",
+      "date": "2026-12-24",
+      "title": "Photoshop 28.1 and Lightroom Classic Turn Off Generative AI Features With One Setting",
+      "tag": "Tech Note",
+      "summary": "Uncheck \"Enable generative AI features\" in Photoshop/lightroom preferences. Generative Fill, Expand, and Remove tools become grayed out. Works in Photoshop 28.1, Lightroom Classic 16.1, and Lightroom 10.1. Adobe added Firefly-powered generative AI to Photoshop in 2023.",
+      "truth": "Adobe called generative AI one of five most-used features in Photoshop. It came early and is now widespread. Users say it's hard to tell which tools use it.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#Adobe",
+        "#GenerativeAI",
+        "#Dec24"
+      ]
+    },
+    {
+      "id": "onyx-2026-12-24-post-4",
+      "type": "tip",
+      "date": "2026-12-24",
+      "title": "Memory Prices Rose Again as Micron Warns DRAM Supply Will Be Tighter in 2027 Than in 2026",
+      "tag": "Tech Note",
+      "summary": "Micron expects DRAM supply to stay tight through 2027 and 2028, with prices up about 10 percent. NAND is low-20s percent. PC and phone prices will keep rising until at least late 2028 as AI takes up memory supply. Buy RAM now or wait for higher costs.",
+      "truth": "Micron projected demand for both DRAM and NAND exceeding available supply in 2027 and 2028. Sold out of HBM for 2027 with pricing and volumes finalized. Inventories are very tight and expected to stay at or below current levels through fiscal 2028. New ID1 fab opens in Idaho mid-2027.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#DRAM",
+        "#Dec24"
+      ]
     }
   ],
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "word": {
     "word": "Ethernet",
     "pos": "noun",

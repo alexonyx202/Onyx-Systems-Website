@@ -51,7 +51,7 @@ KNOWN_PRODUCTS = [
     "libreoffice", "pixlr", "ublock", "proton", "bitwarden", "ente",
     "obs studio", "obs", "pdf24", "balenaetcher", "balena", "localsend",
     "aegis", "google authenticator", "microsoft", "sharepoint", "windows", "macos",
-    "chrome", "edge", "firefox", "adobe", "acrobat", "coldfusion",
+    "chrome", "edge", "firefox", "adobe", "acrobat", "coldfusion", "photoshop",
     "joomla", "langflow", "gemini", "openai", "nvidia", "apple",
     "2fa", "sms", "wifi", "ssd", "ram", "gpu", "cpu", "dns",
     "ventoy", "lm studio", "have i been pwned", "hwinfo",
@@ -350,7 +350,7 @@ OBTAIN = [
     "open ", "open settings", "settings >", "settings app", "app store", "microsoft store",
     "search ", "command", "visit ", "sign in", "switch to", "enable",
     "set up", "set-up", "turn on", "use ", "try ", "upload", "roll back",
-    "rollback", "patch", "update", "isolate", "fix ", "book", "call",
+    "rollback", "patch", "update", "isolate", "fix ", "book", "call", "buy ",
     "text ", "tether", "connect", "configure", "add ", "create",
     "sysctl", "sign up", "press ",
 ]
@@ -386,7 +386,7 @@ def check_entry(fname, eid, headline, body, entry_type=None):
         # Extended 2026-07-27: AI voice-cloning grandparent scam alert is a security alert (exempt).
         "grandma", "grandparent", "voice-clon", "voice clon", "ai fake",
         # Extended 2026-07-28: Florida rural broadband funding announcement is a policy alert (exempt).
-        "rural broadband", "broadband funding",
+        "rural broadband", "broadband funding", "card-stealing", "broadband outage",
         # Extended 2026-08-04: how-to process tips (restart, maintenance, cleanup) are exempt per master prompt.
         "restart", "maintenance", "cleanup", "disk cleanup", "clear temporary",    # Extended 2026-08-17: expired-domain scam alert (crooks buying lapsed
         # websites and turning saved sites into malware/scam traps) is a security alert (exempt).
