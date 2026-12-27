@@ -1,161 +1,153 @@
 {
-  "title": "Math Zone Facts",
-  "size": 24,
+  "title": "math",
+  "size": 16,
   "grid": [
-    "........c...............",
-    "certify.o........c......",
-    ".....i..l.......four....",
-    ".....f..l.....f..l......",
-    ".adaptive.....u..l......",
-    ".....y..g...nine.e....t.",
-    "hawkes..e..p..d..g....w.",
-    ".....i..a..r..a.mentored",
-    ".....x..l..e..m..m....l.",
-    "........g..c..e..a....v.",
-    ".......newhavenmathzone.",
-    "........b..l..t..h......",
-    "........r..c.lab........",
-    "........a..u..l.........",
-    "...........l..m.........",
-    "........saturday........",
-    "...........s..t.........",
-    "..............h.........",
-    "........................",
-    "........................",
-    "........................",
-    "........................",
-    "........................",
-    "........................"
+    "..........h.h...",
+    "..........a.y...",
+    "..bias..z.l.p.t.",
+    "....d...e.f.o.r.",
+    "....j...r.l.t.i.",
+    "median.cosinelaw",
+    ".v..c...s.f.n.l.",
+    ".e..e.....e.u...",
+    ".n..n.s.....s...",
+    ".t..trigonometry",
+    "......n.u..o....",
+    "..range.t..d....",
+    "......l.c..e....",
+    "......a.o.......",
+    "......w.mean....",
+    "........e......."
   ],
   "clues": {
     "across": [
       {
-        "num": 2,
-        "row": 2,
-        "col": 1,
-        "len": 7,
-        "answer": "certify",
-        "clue": "Students complete learn, practice, and ___"
-      },
-      {
-        "num": 5,
+        "num": 3,
         "row": 3,
-        "col": 17,
+        "col": 3,
         "len": 4,
-        "answer": "four",
-        "clue": "Number of days we are open for walk-in testing"
+        "answer": "bias",
+        "clue": "one sided answer"
       },
       {
         "num": 7,
-        "row": 5,
-        "col": 2,
-        "len": 8,
-        "answer": "adaptive",
-        "clue": "Curriculum is customized to learning needs, making it ___"
-      },
-      {
-        "num": 8,
         "row": 6,
-        "col": 13,
-        "len": 4,
-        "answer": "nine",
-        "clue": "Number of hours a week total a student should spend on course"
-      },
-      {
-        "num": 10,
-        "row": 7,
         "col": 1,
         "len": 6,
-        "answer": "hawkes",
-        "clue": "The software program we use in MZ"
+        "answer": "median",
+        "clue": "middle value"
       },
       {
-        "num": 12,
-        "row": 8,
-        "col": 17,
-        "len": 8,
-        "answer": "mentored",
-        "clue": "Tutors assist with learning, making it a ___ environment"
-      },
-      {
-        "num": 13,
-        "row": 11,
+        "num": 9,
+        "row": 6,
         "col": 8,
-        "len": 16,
-        "answer": "newhavenmathzone",
-        "clue": "MZ's Youtube name"
+        "len": 9,
+        "answer": "cosinelaw",
+        "clue": "the relationship between the lengths of three sides of a triangle"
+      },
+      {
+        "num": 11,
+        "row": 10,
+        "col": 5,
+        "len": 12,
+        "answer": "trigonometry",
+        "clue": "side angle math formula"
       },
       {
         "num": 14,
-        "row": 13,
-        "col": 14,
-        "len": 3,
-        "answer": "lab",
-        "clue": "Per week, students have 1 lecture and 1 ___"
+        "row": 12,
+        "col": 3,
+        "len": 5,
+        "answer": "range",
+        "clue": "the difference between the greatest and least values in a set data"
       },
       {
         "num": 15,
-        "row": 16,
+        "row": 15,
         "col": 9,
-        "len": 8,
-        "answer": "saturday",
-        "clue": "The day of the week MZ is not open"
+        "len": 4,
+        "answer": "mean",
+        "clue": "average"
       }
     ],
     "down": [
       {
         "num": 1,
         "row": 1,
-        "col": 9,
-        "len": 14,
-        "answer": "collegealgebra",
-        "clue": "MATH 1110"
+        "col": 11,
+        "len": 8,
+        "answer": "halflife",
+        "clue": "the time it takes for a quantity to decay or be reduced to half its initial amout"
       },
       {
-        "num": 3,
-        "row": 2,
-        "col": 6,
-        "len": 8,
-        "answer": "fiftysix",
-        "clue": "Number of hours MZ has for open tutoring"
+        "num": 2,
+        "row": 1,
+        "col": 13,
+        "len": 10,
+        "answer": "hypotenuse",
+        "clue": "the side in a right-angled triangle that is opposite the right angle"
       },
       {
         "num": 4,
-        "row": 2,
-        "col": 18,
-        "len": 11,
-        "answer": "collegemath",
-        "clue": "MATH 1108"
+        "row": 3,
+        "col": 5,
+        "len": 8,
+        "answer": "adjacent",
+        "clue": "right beside"
+      },
+      {
+        "num": 5,
+        "row": 3,
+        "col": 9,
+        "len": 5,
+        "answer": "zeros",
+        "clue": "the x-intercepts of a quadratic relation"
       },
       {
         "num": 6,
-        "row": 4,
+        "row": 3,
         "col": 15,
-        "len": 15,
-        "answer": "fundamentalmath",
-        "clue": "MATH 1103"
+        "len": 5,
+        "answer": "trial",
+        "clue": "one round of a probability experiment"
       },
       {
-        "num": 9,
+        "num": 8,
         "row": 6,
-        "col": 23,
-        "len": 6,
-        "answer": "twelve",
-        "clue": "Number of faculty teaching MZ courses this semester"
+        "col": 2,
+        "len": 5,
+        "answer": "event",
+        "clue": "a set of outcomes with same result"
       },
       {
-        "num": 11,
-        "row": 7,
+        "num": 10,
+        "row": 9,
+        "col": 7,
+        "len": 7,
+        "answer": "sinelaw",
+        "clue": "the relationship between the length of the sides and their opposite angles in any triangle"
+      },
+      {
+        "num": 12,
+        "row": 10,
+        "col": 9,
+        "len": 7,
+        "answer": "outcome",
+        "clue": "a possible result of an experiment"
+      },
+      {
+        "num": 13,
+        "row": 10,
         "col": 12,
-        "len": 11,
-        "answer": "precalculus",
-        "clue": "MATH 1115"
+        "len": 4,
+        "answer": "mode",
+        "clue": "most frequent number"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math-zone-facts",
-  "slug": "math-zone-facts",
-  "fetched_at": "2026-07-14T19:18:41.946584+00:00",
-  "date": "2026-12-26"
+  "source_url": "https://crosswordlabs.com/view/math1042",
+  "slug": "math1042",
+  "fetched_at": "2026-07-14T19:24:36.060063+00:00",
+  "date": "2026-12-27"
 }
