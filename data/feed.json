@@ -7,7 +7,7 @@
     "email": "john@onyxpc.us",
     "address": "757 SW State Rd 247, Ste 108, Lake City, FL 32025",
     "city": "Lake City, FL",
-    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM \u2014 flexible to fit your schedule.",
+    "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM — flexible to fit your schedule.",
     "founded": 1997,
     "last_updated": "2026-11-20",
     "social": {
@@ -27,6 +27,23 @@
     }
   ],
   "news": [
+    {
+      "id": "onyx-2026-12-27-daily-brief-auto",
+      "type": "newsletter",
+      "date": "2026-12-27",
+      "title": "Card-Stealing Code Hit Major Retail Websites This Week",
+      "tag": "Daily Brief",
+      "excerpt": "Hidden code was planted this week on the websites of Barnes & Noble, SparkNotes, and three other retailers, plus a card-stealing program on the checkout page of security company DigiCert. The retail sites were cleaned up the same day. The same group previously hit Fandango, Gap, and Lowe's, according to researchers. When buying online, use a one-time virtual card number from your bank, or set a spending limit. Source: BleepingComputer, Dec 23, 2026 (https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/).",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#DailyBrief"
+      ],
+      "image": "assets/img/news/2026-12-27-composite.jpg",
+      "comic": "assets/img/news/2026-12-27-comic-square.jpg",
+      "read_more": "#contact"
+    },
     {
       "id": "onyx-2026-12-23-daily-brief-auto",
       "type": "newsletter",
@@ -48,7 +65,7 @@
       "id": "n-2026-12-22-daily-brief",
       "type": "newsletter",
       "date": "2026-12-22",
-      "title": "Windows 11 December 2026 Patch \u2014 Security Updates",
+      "title": "Windows 11 December 2026 Patch — Security Updates",
       "tag": "Daily Brief",
       "summary": "Microsoft pushed December 2026 patches for Windows 11 24H2/23H2. Open Settings > Windows Update and click Check for updates to install them.",
       "comic": "2026-12-22-farside.jpg",
@@ -68,31 +85,30 @@
       "id": "n-2026-12-19",
       "type": "newsletter",
       "date": "2026-12-19",
-      "title": "A Massive Password Database Is Circulating \u2014 Check Yours Now",
+      "title": "A Massive Password Database Is Circulating — Check Yours Now",
       "tag": "Daily Brief",
       "summary": "A database of billions of stolen passwords is circulating among criminals right now. If you've reused even one password, a single breach puts your email, banking, and shopping accounts at risk. Security researchers verified 256 major data breaches in 2026 alone, exposing over 115",
       "comic": "Newsletter - 2026-12-19-comic-square.png",
       "readMore": "https://onyxpc.us/#contact"
-    },
+    }
+  ],
+  "posts": [
     {
-      "id": "onyx-2026-12-24-daily-brief-auto",
-      "type": "newsletter",
-      "date": "2026-12-24",
-      "title": "Microsoft Edge Will Sync Passwords, Settings, Browsing History With Copilot From January",
-      "tag": "Daily Brief",
-      "excerpt": "Starting mid-January 2027, Microsoft Edge will begin automatically syncing saved passwords, personal information, settings, and browsing history between Edge and the Copilot app. An opt-in prompt will ask whether to bring over browser data. Declining keeps data only in Edge unless you explicitly allow the import. Two minutes to set up.",
+      "id": "onyx-2026-12-27-post-1",
+      "type": "news",
+      "date": "2026-12-27",
+      "title": "Windows 11 Magnifier Built In — Free and Easy",
+      "tag": "Tech Note",
+      "summary": "Open Start → Type \"Magnifier\" → Click the icon. Use it to zoom text and images. No download needed.",
+      "truth": "",
       "tags": [
         "#OnyxSystems",
         "#LakeCityFL",
         "#ComputerRepair",
-        "#DailyBrief"
-      ],
-      "image": "assets/img/news/2026-12-24-composite.jpg",
-      "comic": "assets/img/news/2026-12-24-comic-square.jpg",
-      "read_more": "#contact"
-    }
-  ],
-  "posts": [
+        "#WindowsTips",
+        "#Magnifier"
+      ]
+    },
     {
       "id": "onyx-2026-12-23-post-1",
       "type": "news",
@@ -129,12 +145,28 @@
       ]
     },
     {
+      "id": "onyx-2026-12-27-post-2",
+      "type": "tip",
+      "date": "2026-12-27",
+      "title": "File Search Finds Files Without Opening Them",
+      "tag": "Tech Tip",
+      "summary": "Right-click a folder → Properties → Details → Search. Enter filename and hit Search. Instantly finds hidden files.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#FileSearch",
+        "#HiddenFiles"
+      ]
+    },
+    {
       "id": "onyx-2026-12-23-post-2",
       "type": "tip",
       "date": "2026-12-23",
       "title": "Microsoft out-of-band IIS update patches Critical vulnerability CVE-2026-105519",
       "tag": "Tech Tip",
-      "summary": "Microsoft released an out-of-band cumulative update (KB5143588) for Windows Server 2025 and Internet Information Services that fixes the vulnerability-2026-105519 \u2014 a Critical vulnerability allowing unauthenticated attackers to bypass application access restrictions. Install via Windows Update or https://msrc.microsoft.com/update-guide/vulnerability/the vulnerability-2026-105519.",
+      "summary": "Microsoft released an out-of-band cumulative update (KB5143588) for Windows Server 2025 and Internet Information Services that fixes the vulnerability-2026-105519 — a Critical vulnerability allowing unauthenticated attackers to bypass application access restrictions. Install via Windows Update or https://msrc.microsoft.com/update-guide/vulnerability/the vulnerability-2026-105519.",
       "truth": "Out-of-band updates fix active exploits before regular monthly ones arrive. Don't skip the December 10 update even if you got the December 8 one.",
       "tags": [
         "#OnyxSystems",
@@ -198,7 +230,7 @@
       ]
     }
   ],
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "word": {
     "word": "Ethernet",
     "pos": "noun",
