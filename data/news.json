@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "id": "n-2026-12-29",
+      "type": "newsletter",
+      "date": "2026-12-29",
+      "title": "CISA Warns: Microsoft Edge-Copilot, Chrome Safety Checks, and Office Zero-Day Vulnerabilities Under Attack",
+      "tag": "Daily Brief",
+      "summary": "The government's cyber-defense agency (CISA) added three new security holes to its urgent-fix list December 28 — attackers already use them to break in. One lets crooks slip harmful code into websites; one knocks down a business login wall; one opens older workplace programs with no password at all. Install updates this week, browser first. Source: CISA.gov, Dec 28, 2026.",
+      "comic": "Newsletter - 2026-12-29-comic-square.png",
+      "readMore": "https://onyxpc.us/#contact"
+    },
+    {
+      "id": "t-2026-12-29-news1",
+      "type": "tech-note",
+      "date": "2026-12-29",
+      "title": "Check Your Internet Speed Free — Fast.com Shows Your Real Download Speed",
+      "tag": "Tech Note",
+      "summary": "Go to Fast.com in any web browser. The page tests your download speed automatically — if it's far below what you pay for, call your internet provider."
+    },
+    {
+      "id": "t-2026-12-29-tip1",
+      "type": "tech-note",
+      "date": "2026-12-29",
+      "title": "Cold Weather Is Tough on Windows Laptops — Let a Cold Computer Warm Up Before You Turn It On",
+      "tag": "Tech Tip",
+      "summary": "After a laptop rides in a cold car, leave it closed indoors for 30–60 minutes before powering on. Cold batteries drain fast, and moving a cold machine into a warm room can cause condensation inside."
+    },
     {
       "id": "n-2026-12-27",
       "type": "newsletter",
@@ -90,32 +116,6 @@
       "title": "Mozilla releases Firefox 162 security update fixing critical vulnerabilities",
       "tag": "Tech Note",
       "summary": "Visit mozilla.org, download Firefox 162 installer, run setup, then open Settings > Privacy & Security to enable automatic updates. Free."
-    },
-    {
-      "id": "t-2026-12-23-tip1",
-      "type": "tech-note",
-      "date": "2026-12-23",
-      "title": "Microsoft out-of-band IIS update patches Critical vulnerability CVE-2026-105519",
-      "tag": "Tech Tip",
-      "summary": "Microsoft released an out-of-band cumulative update (KB5143588) for Windows Server 2025 and Internet Information Services that fixes the vulnerability-2026-105519 — a Critical vulnerability allowing unauthenticated attackers to bypass application access restrictions. Install via Windows Update or https://msrc.microsoft.com/update-guide/vulnerability/the vulnerability-2026-105519."
-    },
-    {
-      "id": "n-2026-12-22-daily-brief",
-      "type": "newsletter",
-      "date": "2026-12-22",
-      "title": "Windows 11 December 2026 Patch — Security Updates",
-      "tag": "Daily Brief",
-      "summary": "Microsoft pushed December 2026 patches for Windows 11 24H2/23H2. Open Settings > Windows Update and click Check for updates to install them.",
-      "comic": "2026-12-22-farside.jpg",
-      "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "t-2026-12-22-vivaldi",
-      "type": "tech-note",
-      "date": "2026-12-22",
-      "title": "Vivaldi Browser Customizes Everything Free — Tabs, Toolbars, Themes Your Way",
-      "tag": "Software/Browser",
-      "summary": "Vivaldi Browser lets you customize every part of the interface — tab bar position, toolbars, themes — your way. Visit vivaldi.com to download the Windows or Mac installer and run setup."
     }
   ]
 }

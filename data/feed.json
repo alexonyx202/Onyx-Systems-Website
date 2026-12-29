@@ -9,7 +9,7 @@
     "city": "Lake City, FL",
     "hours_note": "In shop by appointment / call first. Onsite service preferred after 5 PM — flexible to fit your schedule.",
     "founded": 1997,
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-29",
     "social": {
       "google": "https://g.page/onyx-systems",
       "facebook": "",
@@ -28,7 +28,24 @@
   ],
   "news": [
     {
-      "id": "onyx-2026-12-27-daily-brief-auto",
+      "id": "onyx-2026-12-29-daily-brief-auto",
+      "type": "newsletter",
+      "date": "2026-12-29",
+      "title": "CISA Warns: Microsoft Edge-Copilot, Chrome Safety Checks, and Office Zero-Day Vulnerabilities Under Attack",
+      "tag": "Daily Brief",
+      "excerpt": "The government's cyber-defense agency (CISA) added three new security holes to its urgent-fix list December 28 — attackers already use them to break in. One lets crooks slip harmful code into websites; one knocks down a business login wall; one opens older workplace programs with no password at all. Install updates this week, browser first. Source: CISA.gov, Dec 28, 2026.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#DailyBrief"
+      ],
+      "image": "assets/img/news/2026-12-29-composite.jpg",
+      "comic": "assets/img/news/2026-12-29-comic-square.jpg",
+      "read_more": "#contact"
+    },
+    {
+      "id": "onyx-2026-12-28-daily-brief-auto",
       "type": "newsletter",
       "date": "2026-12-28",
       "title": "Card-Stealing Code Hit Major Retail Websites This Week",
@@ -80,19 +97,25 @@
       "summary": "",
       "comic": "Newsletter - 2026-12-21-comic-square.png",
       "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "n-2026-12-19",
-      "type": "newsletter",
-      "date": "2026-12-19",
-      "title": "A Massive Password Database Is Circulating — Check Yours Now",
-      "tag": "Daily Brief",
-      "summary": "A database of billions of stolen passwords is circulating among criminals right now. If you've reused even one password, a single breach puts your email, banking, and shopping accounts at risk. Security researchers verified 256 major data breaches in 2026 alone, exposing over 115",
-      "comic": "Newsletter - 2026-12-19-comic-square.png",
-      "readMore": "https://onyxpc.us/#contact"
     }
   ],
   "posts": [
+    {
+      "id": "onyx-2026-12-29-post-1",
+      "type": "news",
+      "date": "2026-12-29",
+      "title": "Check Your Internet Speed Free — Fast.com Shows Your Real Download Speed",
+      "tag": "Tech Note",
+      "summary": "Go to Fast.com in any web browser. The page tests your download speed automatically — if it's far below what you pay for, call your internet provider.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#InternetTip",
+        "#SpeedTest"
+      ]
+    },
     {
       "id": "onyx-2026-12-27-post-1",
       "type": "news",
@@ -142,6 +165,22 @@
         "#Security",
         "#EmailLeak",
         "#Dec24"
+      ]
+    },
+    {
+      "id": "onyx-2026-12-29-post-2",
+      "type": "tip",
+      "date": "2026-12-29",
+      "title": "Cold Weather Is Tough on Windows Laptops — Let a Cold Computer Warm Up Before You Turn It On",
+      "tag": "Tech Tip",
+      "summary": "After a laptop rides in a cold car, leave it closed indoors for 30–60 minutes before powering on. Cold batteries drain fast, and moving a cold machine into a warm room can cause condensation inside.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#WinterTech",
+        "#LaptopCare"
       ]
     },
     {
@@ -212,25 +251,9 @@
         "#GenerativeAI",
         "#Dec24"
       ]
-    },
-    {
-      "id": "onyx-2026-12-24-post-4",
-      "type": "tip",
-      "date": "2026-12-24",
-      "title": "Memory Prices Rose Again as Micron Warns DRAM Supply Will Be Tighter in 2027 Than in 2026",
-      "tag": "Tech Note",
-      "summary": "Micron expects DRAM supply to stay tight through 2027 and 2028, with prices up about 10 percent. NAND is low-20s percent. PC and phone prices will keep rising until at least late 2028 as AI takes up memory supply. Buy RAM now or wait for higher costs.",
-      "truth": "Micron projected demand for both DRAM and NAND exceeding available supply in 2027 and 2028. Sold out of HBM for 2027 with pricing and volumes finalized. Inventories are very tight and expected to stay at or below current levels through fiscal 2028. New ID1 fab opens in Idaho mid-2027.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#DRAM",
-        "#Dec24"
-      ]
     }
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "word": {
     "word": "Ethernet",
     "pos": "noun",
