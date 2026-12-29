@@ -1,156 +1,154 @@
 {
   "title": "math",
-  "size": 19,
+  "size": 17,
   "grid": [
-    ".................m.",
-    "..............zeros",
-    "...............v.d.",
-    "........halflife.e.",
-    ".....t...d.....n...",
-    ".....r.m.j.....t...",
-    "..cosinelaw........",
-    ".....g.d.c.........",
-    ".....o.i.e.........",
-    "..mean.a.n.........",
-    ".....o.n.trial.....",
-    ".....m.............",
-    "hypotenuse.........",
-    "...u.t.............",
-    "...t.range.........",
-    "b..c.y.............",
-    "i..o...............",
-    "a..m...............",
-    "sinelaw............"
+    ".............h...",
+    "...m.........y...",
+    "sinelaw......p..b",
+    "...d.d.......o..i",
+    "...i.j.......t..a",
+    "...a.a......zeros",
+    "mean.c.......n...",
+    "o....e.t.....u...",
+    "d....n.r.c...s...",
+    "e....trigonometry",
+    ".......a.s.u.....",
+    ".......l.i.t.r...",
+    ".........n.c.a...",
+    "..halflife.o.n...",
+    ".........l.m.g...",
+    ".........a.event.",
+    ".........w......."
   ],
   "clues": {
     "across": [
       {
-        "num": 2,
-        "row": 2,
-        "col": 15,
+        "num": 3,
+        "row": 3,
+        "col": 1,
+        "len": 7,
+        "answer": "sinelaw",
+        "clue": "the relationship between the length of the sides and their opposite angles in any triangle"
+      },
+      {
+        "num": 6,
+        "row": 6,
+        "col": 13,
         "len": 5,
         "answer": "zeros",
         "clue": "the x-intercepts of a quadratic relation"
       },
       {
-        "num": 4,
-        "row": 4,
-        "col": 9,
-        "len": 8,
-        "answer": "halflife",
-        "clue": "the time it takes for a quantity to decay or be reduced to half its initial amout"
-      },
-      {
-        "num": 8,
+        "num": 7,
         "row": 7,
-        "col": 3,
-        "len": 9,
-        "answer": "cosinelaw",
-        "clue": "the relationship between the lengths of three sides of a triangle"
-      },
-      {
-        "num": 9,
-        "row": 10,
-        "col": 3,
+        "col": 1,
         "len": 4,
         "answer": "mean",
         "clue": "average"
       },
       {
         "num": 10,
-        "row": 11,
-        "col": 10,
-        "len": 5,
-        "answer": "trial",
-        "clue": "one round of a probability experiment"
-      },
-      {
-        "num": 11,
-        "row": 13,
-        "col": 1,
-        "len": 10,
-        "answer": "hypotenuse",
-        "clue": "the side in a right-angled triangle that is opposite the right angle"
-      },
-      {
-        "num": 13,
-        "row": 15,
-        "col": 6,
-        "len": 5,
-        "answer": "range",
-        "clue": "the difference between the greatest and least values in a set data"
-      },
-      {
-        "num": 15,
-        "row": 19,
-        "col": 1,
-        "len": 7,
-        "answer": "sinelaw",
-        "clue": "the relationship between the length of the sides and their opposite angles in any triangle"
-      }
-    ],
-    "down": [
-      {
-        "num": 1,
-        "row": 1,
-        "col": 18,
-        "len": 4,
-        "answer": "mode",
-        "clue": "most frequent number"
-      },
-      {
-        "num": 3,
-        "row": 2,
-        "col": 16,
-        "len": 5,
-        "answer": "event",
-        "clue": "a set of outcomes with same result"
-      },
-      {
-        "num": 5,
-        "row": 4,
-        "col": 10,
-        "len": 8,
-        "answer": "adjacent",
-        "clue": "right beside"
-      },
-      {
-        "num": 6,
-        "row": 5,
+        "row": 10,
         "col": 6,
         "len": 12,
         "answer": "trigonometry",
         "clue": "side angle math formula"
       },
       {
-        "num": 7,
-        "row": 6,
-        "col": 8,
+        "num": 13,
+        "row": 14,
+        "col": 3,
+        "len": 8,
+        "answer": "halflife",
+        "clue": "the time it takes for a quantity to decay or be reduced to half its initial amout"
+      },
+      {
+        "num": 14,
+        "row": 16,
+        "col": 12,
+        "len": 5,
+        "answer": "event",
+        "clue": "a set of outcomes with same result"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 14,
+        "len": 10,
+        "answer": "hypotenuse",
+        "clue": "the side in a right-angled triangle that is opposite the right angle"
+      },
+      {
+        "num": 2,
+        "row": 2,
+        "col": 4,
         "len": 6,
         "answer": "median",
         "clue": "middle value"
       },
       {
-        "num": 12,
-        "row": 13,
-        "col": 4,
+        "num": 4,
+        "row": 3,
+        "col": 6,
+        "len": 8,
+        "answer": "adjacent",
+        "clue": "right beside"
+      },
+      {
+        "num": 5,
+        "row": 3,
+        "col": 17,
+        "len": 4,
+        "answer": "bias",
+        "clue": "one sided answer"
+      },
+      {
+        "num": 7,
+        "row": 7,
+        "col": 1,
+        "len": 4,
+        "answer": "mode",
+        "clue": "most frequent number"
+      },
+      {
+        "num": 8,
+        "row": 8,
+        "col": 8,
+        "len": 5,
+        "answer": "trial",
+        "clue": "one round of a probability experiment"
+      },
+      {
+        "num": 9,
+        "row": 9,
+        "col": 10,
+        "len": 9,
+        "answer": "cosinelaw",
+        "clue": "the relationship between the lengths of three sides of a triangle"
+      },
+      {
+        "num": 11,
+        "row": 10,
+        "col": 12,
         "len": 7,
         "answer": "outcome",
         "clue": "a possible result of an experiment"
       },
       {
-        "num": 14,
-        "row": 16,
-        "col": 1,
-        "len": 4,
-        "answer": "bias",
-        "clue": "one sided answer"
+        "num": 12,
+        "row": 12,
+        "col": 14,
+        "len": 5,
+        "answer": "range",
+        "clue": "the difference between the greatest and least values in a set data"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math1045",
-  "slug": "math1045",
-  "fetched_at": "2026-07-14T19:25:41.661177+00:00",
-  "date": "2026-12-28"
+  "source_url": "https://crosswordlabs.com/view/math1046",
+  "slug": "math1046",
+  "fetched_at": "2026-07-14T19:26:40.051263+00:00",
+  "date": "2026-12-29"
 }
