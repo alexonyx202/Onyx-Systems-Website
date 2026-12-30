@@ -1,154 +1,156 @@
 {
   "title": "math",
-  "size": 17,
+  "size": 19,
   "grid": [
-    ".............h...",
-    "...m.........y...",
-    "sinelaw......p..b",
-    "...d.d.......o..i",
-    "...i.j.......t..a",
-    "...a.a......zeros",
-    "mean.c.......n...",
-    "o....e.t.....u...",
-    "d....n.r.c...s...",
-    "e....trigonometry",
-    ".......a.s.u.....",
-    ".......l.i.t.r...",
-    ".........n.c.a...",
-    "..halflife.o.n...",
-    ".........l.m.g...",
-    ".........a.event.",
-    ".........w......."
+    "...............t...",
+    ".............zeros.",
+    "...............i...",
+    "...............a..m",
+    "...........halflife",
+    "............d.....d",
+    "............j.....i",
+    "...h........a.....a",
+    "...y........c.....n",
+    "...p......event....",
+    "...o.s.c....n......",
+    "...trigonometry....",
+    "...e.n.s.u.........",
+    ".range.i.t.........",
+    "...u.l.n.c.........",
+    "bias.a.e.o..m......",
+    "...e.w.l.mode......",
+    ".......a.e..a......",
+    ".......w....n......"
   ],
   "clues": {
     "across": [
       {
-        "num": 3,
-        "row": 3,
-        "col": 1,
-        "len": 7,
-        "answer": "sinelaw",
-        "clue": "the relationship between the length of the sides and their opposite angles in any triangle"
-      },
-      {
-        "num": 6,
-        "row": 6,
-        "col": 13,
+        "num": 2,
+        "row": 2,
+        "col": 14,
         "len": 5,
         "answer": "zeros",
         "clue": "the x-intercepts of a quadratic relation"
       },
       {
-        "num": 7,
-        "row": 7,
-        "col": 1,
-        "len": 4,
-        "answer": "mean",
-        "clue": "average"
-      },
-      {
-        "num": 10,
-        "row": 10,
-        "col": 6,
-        "len": 12,
-        "answer": "trigonometry",
-        "clue": "side angle math formula"
-      },
-      {
-        "num": 13,
-        "row": 14,
-        "col": 3,
+        "num": 4,
+        "row": 5,
+        "col": 12,
         "len": 8,
         "answer": "halflife",
         "clue": "the time it takes for a quantity to decay or be reduced to half its initial amout"
       },
       {
-        "num": 14,
-        "row": 16,
-        "col": 12,
+        "num": 7,
+        "row": 10,
+        "col": 11,
         "len": 5,
         "answer": "event",
         "clue": "a set of outcomes with same result"
+      },
+      {
+        "num": 10,
+        "row": 12,
+        "col": 4,
+        "len": 12,
+        "answer": "trigonometry",
+        "clue": "side angle math formula"
+      },
+      {
+        "num": 12,
+        "row": 14,
+        "col": 2,
+        "len": 5,
+        "answer": "range",
+        "clue": "the difference between the greatest and least values in a set data"
+      },
+      {
+        "num": 13,
+        "row": 16,
+        "col": 1,
+        "len": 4,
+        "answer": "bias",
+        "clue": "one sided answer"
+      },
+      {
+        "num": 15,
+        "row": 17,
+        "col": 10,
+        "len": 4,
+        "answer": "mode",
+        "clue": "most frequent number"
       }
     ],
     "down": [
       {
         "num": 1,
         "row": 1,
-        "col": 14,
-        "len": 10,
-        "answer": "hypotenuse",
-        "clue": "the side in a right-angled triangle that is opposite the right angle"
-      },
-      {
-        "num": 2,
-        "row": 2,
-        "col": 4,
-        "len": 6,
-        "answer": "median",
-        "clue": "middle value"
-      },
-      {
-        "num": 4,
-        "row": 3,
-        "col": 6,
-        "len": 8,
-        "answer": "adjacent",
-        "clue": "right beside"
-      },
-      {
-        "num": 5,
-        "row": 3,
-        "col": 17,
-        "len": 4,
-        "answer": "bias",
-        "clue": "one sided answer"
-      },
-      {
-        "num": 7,
-        "row": 7,
-        "col": 1,
-        "len": 4,
-        "answer": "mode",
-        "clue": "most frequent number"
-      },
-      {
-        "num": 8,
-        "row": 8,
-        "col": 8,
+        "col": 16,
         "len": 5,
         "answer": "trial",
         "clue": "one round of a probability experiment"
       },
       {
+        "num": 3,
+        "row": 4,
+        "col": 19,
+        "len": 6,
+        "answer": "median",
+        "clue": "middle value"
+      },
+      {
+        "num": 5,
+        "row": 5,
+        "col": 13,
+        "len": 8,
+        "answer": "adjacent",
+        "clue": "right beside"
+      },
+      {
+        "num": 6,
+        "row": 8,
+        "col": 4,
+        "len": 10,
+        "answer": "hypotenuse",
+        "clue": "the side in a right-angled triangle that is opposite the right angle"
+      },
+      {
+        "num": 8,
+        "row": 11,
+        "col": 6,
+        "len": 7,
+        "answer": "sinelaw",
+        "clue": "the relationship between the length of the sides and their opposite angles in any triangle"
+      },
+      {
         "num": 9,
-        "row": 9,
-        "col": 10,
+        "row": 11,
+        "col": 8,
         "len": 9,
         "answer": "cosinelaw",
         "clue": "the relationship between the lengths of three sides of a triangle"
       },
       {
         "num": 11,
-        "row": 10,
-        "col": 12,
+        "row": 12,
+        "col": 10,
         "len": 7,
         "answer": "outcome",
         "clue": "a possible result of an experiment"
       },
       {
-        "num": 12,
-        "row": 12,
-        "col": 14,
-        "len": 5,
-        "answer": "range",
-        "clue": "the difference between the greatest and least values in a set data"
+        "num": 14,
+        "row": 16,
+        "col": 13,
+        "len": 4,
+        "answer": "mean",
+        "clue": "average"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math1046",
-  "slug": "math1046",
-  "fetched_at": "2026-07-14T19:26:40.051263+00:00",
-  "date": "2026-12-29"
+  "source_url": "https://crosswordlabs.com/view/math1047",
+  "slug": "math1047",
+  "fetched_at": "2026-07-14T19:26:16.985688+00:00",
+  "date": "2026-12-30"
 }
