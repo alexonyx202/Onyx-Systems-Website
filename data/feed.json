@@ -28,6 +28,23 @@
   ],
   "news": [
     {
+      "id": "onyx-2026-12-30-daily-brief-auto",
+      "type": "newsletter",
+      "date": "2026-12-30",
+      "title": "Fake Virus Popup Scam Tricks You Into Running Malware Commands — Close the Tab Immediately",
+      "tag": "Daily Brief",
+      "excerpt": "That \"Virus Detected\" Popup Is a Total Fake.\n\nYou're browsing the web and suddenly a loud siren blares from your speakers. A giant red popup fills the screen: \"WARNING: 47 VIRUS DETECTED. Your files are being stolen. Call Microsoft Support NOW: 1-888-XXX-XXXX.\"\n\nHere's the truth: Microsoft doesn't work this way. That popup is a webpage — just a picture. It can't see your files. It can't hurt anything. It's a lie.\n\nWhat to do: Close the browser tab. If it won't close, hold your power button for 15 seconds until the screen goes black, then turn it back on. Everything will be fine.\n\nThe rule: Microsoft, Apple, and Google will NEVER put a phone number in a warning. Ever. If you see a phone number in an error message, it's a scam. Every single time.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#DailyBrief"
+      ],
+      "image": "assets/img/news/2026-12-30-composite.jpg",
+      "comic": "assets/img/news/2026-12-30-comic-square.jpg",
+      "read_more": "#contact"
+    },
+    {
       "id": "onyx-2026-12-29-daily-brief-auto",
       "type": "newsletter",
       "date": "2026-12-29",
@@ -87,19 +104,25 @@
       "summary": "Microsoft pushed December 2026 patches for Windows 11 24H2/23H2. Open Settings > Windows Update and click Check for updates to install them.",
       "comic": "2026-12-22-farside.jpg",
       "readMore": "https://onyxpc.us/#contact"
-    },
-    {
-      "id": "n-2026-12-21",
-      "type": "newsletter",
-      "date": "2026-12-21",
-      "title": "Credential Stealing via Updates",
-      "tag": "Daily Brief",
-      "summary": "",
-      "comic": "Newsletter - 2026-12-21-comic-square.png",
-      "readMore": "https://onyxpc.us/#contact"
     }
   ],
   "posts": [
+    {
+      "id": "onyx-2026-12-30-post-1",
+      "type": "news",
+      "date": "2026-12-30",
+      "title": "Windows 11's New Search and Run Dialog Arrive in December Update — Here's How to Get Them",
+      "tag": "Tech Note",
+      "summary": "Install the December 2026 Windows 11 update via Settings > Windows Update. The update includes a modernized Search and Run dialog for faster app launching.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#Windows11",
+        "#WindowsUpdate"
+      ]
+    },
     {
       "id": "onyx-2026-12-29-post-1",
       "type": "news",
@@ -165,6 +188,22 @@
         "#Security",
         "#EmailLeak",
         "#Dec24"
+      ]
+    },
+    {
+      "id": "onyx-2026-12-30-post-2",
+      "type": "tip",
+      "date": "2026-12-30",
+      "title": "Microsoft Patches 1,329 Flaws in December 2026 — Two Actively Exploited, Update Windows 11 Now",
+      "tag": "Tech Tip",
+      "summary": "Install the December 2026 Windows security update via Settings > Windows Update. It fixes 1,329 vulnerabilities, including two being actively exploited in the wild.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#Security",
+        "#Windows11"
       ]
     },
     {
@@ -234,26 +273,9 @@
         "#Search",
         "#Dec24"
       ]
-    },
-    {
-      "id": "onyx-2026-12-24-post-3",
-      "type": "tip",
-      "date": "2026-12-24",
-      "title": "Photoshop 28.1 and Lightroom Classic Turn Off Generative AI Features With One Setting",
-      "tag": "Tech Note",
-      "summary": "Uncheck \"Enable generative AI features\" in Photoshop/lightroom preferences. Generative Fill, Expand, and Remove tools become grayed out. Works in Photoshop 28.1, Lightroom Classic 16.1, and Lightroom 10.1. Adobe added Firefly-powered generative AI to Photoshop in 2023.",
-      "truth": "Adobe called generative AI one of five most-used features in Photoshop. It came early and is now widespread. Users say it's hard to tell which tools use it.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#Adobe",
-        "#GenerativeAI",
-        "#Dec24"
-      ]
     }
   ],
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "word": {
     "word": "Ethernet",
     "pos": "noun",
