@@ -28,6 +28,23 @@
   ],
   "news": [
     {
+      "id": "onyx-2026-12-31-daily-brief-auto",
+      "type": "newsletter",
+      "date": "2026-12-31",
+      "title": "Business Spoofing Scams: Fake QR Codes That Steal Your Login in Real Time — Check Before You Scan",
+      "tag": "Daily Brief",
+      "excerpt": "Google's latest fraud advisory warns of business-spoofing scams where criminals forge company profiles on messaging apps and send urgent texts about 'bank credits' or toll fees with malicious QR codes. Action: Never scan a QR code from an unexpected text — real banks and carriers never ask you to do this.",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#DailyBrief"
+      ],
+      "image": "assets/img/news/2026-12-31-composite.jpg",
+      "comic": "assets/img/news/2026-12-31-comic-square.jpg",
+      "read_more": "#contact"
+    },
+    {
       "id": "onyx-2026-12-30-daily-brief-auto",
       "type": "newsletter",
       "date": "2026-12-30",
@@ -94,19 +111,39 @@
       "image": "assets/img/news/2026-12-23-composite.jpg",
       "comic": "assets/img/news/2026-12-23-comic-square.jpg",
       "read_more": "#contact"
-    },
-    {
-      "id": "n-2026-12-22-daily-brief",
-      "type": "newsletter",
-      "date": "2026-12-22",
-      "title": "Windows 11 December 2026 Patch — Security Updates",
-      "tag": "Daily Brief",
-      "summary": "Microsoft pushed December 2026 patches for Windows 11 24H2/23H2. Open Settings > Windows Update and click Check for updates to install them.",
-      "comic": "2026-12-22-farside.jpg",
-      "readMore": "https://onyxpc.us/#contact"
     }
   ],
   "posts": [
+    {
+      "id": "onyx-2026-12-31-news-1",
+      "type": "news",
+      "date": "2026-12-31",
+      "title": "Windows 11 Search & Run Dialog Update Arrives December 2026",
+      "tag": "Tech Note",
+      "summary": "Microsoft rolled out a modernized Search and Run dialog for faster app launching in Windows 11. Install via Settings > Windows Update.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#Windows11",
+        "#WindowsUpdate"
+      ]
+    },
+    {
+      "id": "onyx-2026-12-31-tip-1",
+      "type": "tip",
+      "date": "2026-12-31",
+      "title": "Check the Padlock Before Entering Passwords or Payment Info",
+      "tag": "Tech Tip",
+      "summary": "Before entering passwords or payment info, look at the address bar — it should show a padlock and start with https://. If it says http:// or has no padlock, don't enter anything.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair"
+      ]
+    },
     {
       "id": "onyx-2026-12-30-post-1",
       "type": "news",
@@ -121,6 +158,22 @@
         "#ComputerRepair",
         "#Windows11",
         "#WindowsUpdate"
+      ]
+    },
+    {
+      "id": "onyx-2026-12-30-post-2",
+      "type": "tip",
+      "date": "2026-12-30",
+      "title": "Microsoft Patches 1,329 Flaws in December 2026 — Two Actively Exploited, Update Windows 11 Now",
+      "tag": "Tech Tip",
+      "summary": "Install the December 2026 Windows security update via Settings > Windows Update. It fixes 1,329 vulnerabilities, including two being actively exploited in the wild.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#Security",
+        "#Windows11"
       ]
     },
     {
@@ -140,6 +193,22 @@
       ]
     },
     {
+      "id": "onyx-2026-12-29-post-2",
+      "type": "tip",
+      "date": "2026-12-29",
+      "title": "Cold Weather Is Tough on Windows Laptops — Let a Cold Computer Warm Up Before You Turn It On",
+      "tag": "Tech Tip",
+      "summary": "After a laptop rides in a cold car, leave it closed indoors for 30–60 minutes before powering on. Cold batteries drain fast, and moving a cold machine into a warm room can cause condensation inside.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#WinterTech",
+        "#LaptopCare"
+      ]
+    },
+    {
       "id": "onyx-2026-12-27-post-1",
       "type": "news",
       "date": "2026-12-28",
@@ -153,6 +222,22 @@
         "#ComputerRepair",
         "#WindowsTips",
         "#Magnifier"
+      ]
+    },
+    {
+      "id": "onyx-2026-12-27-post-2",
+      "type": "tip",
+      "date": "2026-12-27",
+      "title": "File Search Finds Files Without Opening Them",
+      "tag": "Tech Tip",
+      "summary": "Right-click a folder → Properties → Details → Search. Enter filename and hit Search. Instantly finds hidden files.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#FileSearch",
+        "#HiddenFiles"
       ]
     },
     {
@@ -174,71 +259,6 @@
       ]
     },
     {
-      "id": "onyx-2026-12-24-post-1",
-      "type": "news",
-      "date": "2026-12-24",
-      "title": "1Password Browser Extension Still Reveals Saved Emails to Websites on Default Settings",
-      "tag": "Tech Note",
-      "summary": "A security researcher found that the 1Password browser extension can read names, email addresses, and partial credit card numbers from saved vaults while autofill is enabled. Updating to v8.12.50.20+ and turning off \"Show emails and usernames in autofill suggestions\" stops the leaks. About 15 seconds to test.",
-      "truth": "Most people stick with a browser they hate because switching feels like work. Firefox removed that excuse by pulling Arc spaces, favorites, and history in one click. Customers put off switching for months over this exact friction.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#Security",
-        "#EmailLeak",
-        "#Dec24"
-      ]
-    },
-    {
-      "id": "onyx-2026-12-30-post-2",
-      "type": "tip",
-      "date": "2026-12-30",
-      "title": "Microsoft Patches 1,329 Flaws in December 2026 — Two Actively Exploited, Update Windows 11 Now",
-      "tag": "Tech Tip",
-      "summary": "Install the December 2026 Windows security update via Settings > Windows Update. It fixes 1,329 vulnerabilities, including two being actively exploited in the wild.",
-      "truth": "",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#Security",
-        "#Windows11"
-      ]
-    },
-    {
-      "id": "onyx-2026-12-29-post-2",
-      "type": "tip",
-      "date": "2026-12-29",
-      "title": "Cold Weather Is Tough on Windows Laptops — Let a Cold Computer Warm Up Before You Turn It On",
-      "tag": "Tech Tip",
-      "summary": "After a laptop rides in a cold car, leave it closed indoors for 30–60 minutes before powering on. Cold batteries drain fast, and moving a cold machine into a warm room can cause condensation inside.",
-      "truth": "",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#WinterTech",
-        "#LaptopCare"
-      ]
-    },
-    {
-      "id": "onyx-2026-12-27-post-2",
-      "type": "tip",
-      "date": "2026-12-27",
-      "title": "File Search Finds Files Without Opening Them",
-      "tag": "Tech Tip",
-      "summary": "Right-click a folder → Properties → Details → Search. Enter filename and hit Search. Instantly finds hidden files.",
-      "truth": "",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#FileSearch",
-        "#HiddenFiles"
-      ]
-    },
-    {
       "id": "onyx-2026-12-23-post-2",
       "type": "tip",
       "date": "2026-12-23",
@@ -256,312 +276,201 @@
         "#Security",
         "#Dec23"
       ]
-    },
-    {
-      "id": "onyx-2026-12-24-post-2",
-      "type": "tip",
-      "date": "2026-12-24",
-      "title": "Google Search Now Asks Signed-Out Users to Sign In Before Showing Fourth Page of Results",
-      "tag": "Tech Note",
-      "summary": "Signed-out users hit a prompt reading \"Sign in to verify you're a human and see more results\" when reaching page four. Google added the requirement to protect against automated scraping. Workarounds: use DuckDuckGo, Brave Search, or sign in manually.",
-      "truth": "Google trims what Search offers without extra steps. Last year removed cache links from search results, letting users open stored copies of pages. Keep search history without training its AI.",
-      "tags": [
-        "#OnyxSystems",
-        "#LakeCityFL",
-        "#ComputerRepair",
-        "#Privacy",
-        "#Search",
-        "#Dec24"
-      ]
     }
   ],
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "word": {
-    "word": "Ethernet",
+    "word": "Thread",
     "pos": "noun",
-    "definition": "Wired networking that uses a cable for a fast, steady connection.",
-    "example": "She switched to Ethernet and the lag vanished.",
-    "date": "2026-12-19"
+    "definition": "One independent line of execution inside a program, running alongside others.",
+    "example": "Too many threads at once can thrash the CPU.",
+    "date": "2026-12-31"
   },
   "crossword": {
-    "title": "Math Vocabulary",
-    "size": 27,
+    "title": "math",
+    "size": 17,
     "grid": [
-      "..................b........",
-      ".................math......",
-      "................d.s........",
-      "................i.k........",
-      "................f.e........",
-      "..........p.r...f.t........",
-      "..b......positive.b........",
-      "..ratio...s.g...r.a...n....",
-      "..e.......i.h.p.e.l...a....",
-      "..w.......t.triangle..t....",
-      "..e.......i.....c....sum...",
-      "variable..v..integers.r..n.",
-      ".......q..e...u.....q.a..e.",
-      ".......u......m....bulldogs",
-      ".......a..percent...a....a.",
-      "quotient......r....product.",
-      ".......i.football...e.i..i.",
-      ".......o......t.......a..v.",
-      ".....denominator......m..e.",
-      "..............r.......e....",
-      "......................t....",
-      "......................e....",
-      "......................r....",
-      "...........................",
-      "...........................",
-      "...........................",
-      "..........................."
+      ".....v....q......",
+      ".....e....u......",
+      "...parabola......",
+      ".....t....r......",
+      ".....e....t.zeros",
+      ".....x....i....u.",
+      "......p...l..h.t.",
+      "..trigonometry.l.",
+      "......p......p.i.",
+      "......u..outcome.",
+      "..trial......t.r.",
+      "...a..a.sample...",
+      "...n..t...e..n...",
+      "...g..i...d..u...",
+      "mode..o...i..s...",
+      "......n...a..e...",
+      ".......mean......"
     ],
     "clues": {
       "across": [
         {
-          "num": 2,
-          "row": 2,
-          "col": 18,
-          "len": 4,
-          "answer": "math",
-          "clue": "You are in this class right now"
+          "num": 3,
+          "row": 3,
+          "col": 4,
+          "len": 8,
+          "answer": "parabola",
+          "clue": "the graph of a quadratic relation"
         },
         {
-          "num": 7,
-          "row": 7,
-          "col": 10,
-          "len": 8,
-          "answer": "positive",
-          "clue": "A negative number times a negative number equals a ________ number"
+          "num": 4,
+          "row": 5,
+          "col": 13,
+          "len": 5,
+          "answer": "zeros",
+          "clue": "the x-intercepts of a quadratic relation"
         },
         {
           "num": 8,
           "row": 8,
           "col": 3,
-          "len": 5,
-          "answer": "ratio",
-          "clue": "A comparison of 2 or more numbers.  Can be written as 2:3"
+          "len": 12,
+          "answer": "trigonometry",
+          "clue": "used to calculate lengths of sides in triangles"
         },
         {
-          "num": 11,
+          "num": 9,
           "row": 10,
-          "col": 13,
-          "len": 8,
-          "answer": "triangle",
-          "clue": "A shape with 3 sides"
+          "col": 10,
+          "len": 7,
+          "answer": "outcome",
+          "clue": "a possible result of an experiment"
+        },
+        {
+          "num": 10,
+          "row": 11,
+          "col": 3,
+          "len": 5,
+          "answer": "trial",
+          "clue": "one round of a probability experiment"
         },
         {
           "num": 12,
-          "row": 11,
-          "col": 22,
-          "len": 3,
-          "answer": "sum",
-          "clue": "The answer to an addition problem"
+          "row": 12,
+          "col": 9,
+          "len": 6,
+          "answer": "sample",
+          "clue": "a group of individuals or items that are representative of the population from which they are taken"
         },
         {
-          "num": 13,
-          "row": 12,
+          "num": 14,
+          "row": 15,
           "col": 1,
-          "len": 8,
-          "answer": "variable",
-          "clue": "A letter used for something we don't know in a math problem"
+          "len": 4,
+          "answer": "mode",
+          "clue": "the value or attribute that occurs most often in a set of data"
         },
         {
           "num": 15,
-          "row": 12,
-          "col": 14,
-          "len": 8,
-          "answer": "integers",
-          "clue": "Numbers that include negatives, positives and zero"
-        },
-        {
-          "num": 19,
-          "row": 14,
-          "col": 20,
-          "len": 8,
-          "answer": "bulldogs",
-          "clue": "The mascot for the school you attend"
-        },
-        {
-          "num": 20,
-          "row": 15,
-          "col": 11,
-          "len": 7,
-          "answer": "percent",
-          "clue": "Literally means \"per 100.\""
-        },
-        {
-          "num": 21,
-          "row": 16,
-          "col": 1,
-          "len": 8,
-          "answer": "quotient",
-          "clue": "The answer to a division problem"
-        },
-        {
-          "num": 22,
-          "row": 16,
-          "col": 20,
-          "len": 7,
-          "answer": "product",
-          "clue": "The answer to a multiplication problem"
-        },
-        {
-          "num": 24,
           "row": 17,
-          "col": 10,
-          "len": 8,
-          "answer": "football",
-          "clue": "Georgia and TCU are playing for the championship in this sport"
-        },
-        {
-          "num": 25,
-          "row": 19,
-          "col": 6,
-          "len": 11,
-          "answer": "denominator",
-          "clue": "The bottom number on a fraction"
+          "col": 8,
+          "len": 4,
+          "answer": "mean",
+          "clue": "the sum of values in a set of data divided by the number of values in the set of data"
         }
       ],
       "down": [
         {
           "num": 1,
           "row": 1,
-          "col": 19,
-          "len": 10,
-          "answer": "basketball",
-          "clue": "LeBron James plays this sport"
+          "col": 6,
+          "len": 6,
+          "answer": "vertex",
+          "clue": "a point of which two sides of a polygon meet"
         },
         {
-          "num": 3,
-          "row": 3,
-          "col": 17,
-          "len": 10,
-          "answer": "difference",
-          "clue": "The answer to a subtraction problem"
-        },
-        {
-          "num": 4,
-          "row": 6,
+          "num": 2,
+          "row": 1,
           "col": 11,
           "len": 8,
-          "answer": "positive",
-          "clue": "All the numbers to the right of zero on the numberline"
+          "answer": "quartile",
+          "clue": "three values that divide a set of data into four intervals with equal numbers of data"
         },
         {
           "num": 5,
-          "row": 6,
-          "col": 13,
-          "len": 5,
-          "answer": "right",
-          "clue": "This angle has 90 degrees"
+          "row": 5,
+          "col": 16,
+          "len": 7,
+          "answer": "outlier",
+          "clue": "an extreme value in a set of data"
         },
         {
           "num": 6,
           "row": 7,
-          "col": 3,
+          "col": 7,
+          "len": 10,
+          "answer": "population",
+          "clue": "all individuals or items that belong to a group being studied"
+        },
+        {
+          "num": 7,
+          "row": 7,
+          "col": 14,
+          "len": 10,
+          "answer": "hypotenuse",
+          "clue": "the longest side of a right triangle"
+        },
+        {
+          "num": 11,
+          "row": 11,
+          "col": 4,
+          "len": 5,
+          "answer": "range",
+          "clue": "the difference between the greatest and least values in a set of data"
+        },
+        {
+          "num": 13,
+          "row": 12,
+          "col": 11,
           "len": 6,
-          "answer": "brewer",
-          "clue": "The name of the school you attend"
-        },
-        {
-          "num": 9,
-          "row": 8,
-          "col": 23,
-          "len": 7,
-          "answer": "natural",
-          "clue": "The group of numbers that we learn first in counting: 1, 2, 3"
-        },
-        {
-          "num": 10,
-          "row": 9,
-          "col": 15,
-          "len": 2,
-          "answer": "pi",
-          "clue": "It's a special number we use in math that is represented as 3.14"
-        },
-        {
-          "num": 14,
-          "row": 12,
-          "col": 8,
-          "len": 8,
-          "answer": "equation",
-          "clue": "A math sentence with an equals sign: x+2=4"
-        },
-        {
-          "num": 16,
-          "row": 12,
-          "col": 15,
-          "len": 9,
-          "answer": "numerator",
-          "clue": "The top number on a fraction"
-        },
-        {
-          "num": 17,
-          "row": 12,
-          "col": 21,
-          "len": 6,
-          "answer": "square",
-          "clue": "A shape with 4 EQUAL sides"
-        },
-        {
-          "num": 18,
-          "row": 12,
-          "col": 26,
-          "len": 8,
-          "answer": "negative",
-          "clue": "All the numbers to the left of zero on the numberline"
-        },
-        {
-          "num": 23,
-          "row": 16,
-          "col": 23,
-          "len": 8,
-          "answer": "diameter",
-          "clue": "A line drawn across a circle and through its center"
+          "answer": "median",
+          "clue": "the middle value when data is ordered from least to greatest"
         }
       ]
     },
     "category": "math",
-    "source_url": "https://crosswordlabs.com/view/math-vocabulary-1230",
-    "slug": "math-vocabulary-1230",
-    "fetched_at": "2026-07-14T19:23:48.578583+00:00",
-    "date": "2026-12-19"
+    "source_url": "https://crosswordlabs.com/view/math1053",
+    "slug": "math1053",
+    "fetched_at": "2026-07-14T19:25:17.385195+00:00",
+    "date": "2026-12-31"
   },
   "trivia": {
-    "q": "What does 'defragment' mean for a hard drive?",
-    "a": "Reordering scattered file pieces so they sit contiguously again, speeding up reads on an HDD.",
-    "category": "Hardware",
-    "date": "2026-12-19"
+    "q": "What is a 'QR code'?",
+    "a": "A square barcode a phone camera reads to open a link or info instantly.",
+    "category": "Basics",
+    "date": "2026-12-31"
   },
   "joke": {
-    "q": "What did the mouse say to the computer?",
-    "a": "I've got your back... and your cursor.",
-    "date": "2026-12-19"
+    "q": "What did the tech say to the frozen screen?",
+    "a": "Hold still, I've got this.",
+    "date": "2026-12-31"
   },
   "poll": {
     "poll": {
-      "weekOf": "2026-12-13",
-      "question": "What's your biggest tech headache right now?",
+      "weekOf": "2026-12-27",
+      "question": "Which upgrade would help you most?",
       "options": [
         {
-          "id": "slow",
-          "label": "Sluggish, slow computer"
+          "id": "ssd",
+          "label": "Faster SSD"
         },
         {
-          "id": "virus",
-          "label": "Virus / pop-ups"
+          "id": "ram",
+          "label": "More RAM"
         },
         {
-          "id": "wifi",
-          "label": "Wi-Fi that drops"
+          "id": "net",
+          "label": "Better Wi-Fi"
         },
         {
-          "id": "data",
-          "label": "Scared I'll lose my files"
-        },
-        {
-          "id": "mac",
-          "label": "My Mac needs help"
+          "id": "clean",
+          "label": "A good cleanup"
         }
       ]
     }

@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "id": "n-2026-12-31",
+      "type": "newsletter",
+      "date": "2026-12-31",
+      "title": "Business Spoofing Scams: Fake QR Codes That Steal Your Login in Real Time — ALERT",
+      "tag": "Security Alert",
+      "summary": "Google's latest fraud advisory warns of business-spoofing scams where criminals forge company profiles on messaging apps and send urgent texts about 'bank credits' or toll fees with malicious QR codes. Action: Never scan a QR code from an unexpected text.",
+      "truth": "",
+      "readMore": "#contact"
+    },
+    {
+      "id": "t-2026-12-31-news1",
+      "type": "news",
+      "date": "2026-12-31",
+      "title": "Windows 11 Search & Run Dialog Update Arrives December 2026",
+      "tag": "Tech Note",
+      "summary": "Microsoft rolled out a modernized Search and Run dialog for faster app launching in Windows 11. Install via Settings > Windows Update.",
+      "truth": "",
+      "tags": [
+        "#OnyxSystems",
+        "#LakeCityFL",
+        "#ComputerRepair",
+        "#Windows11",
+        "#WindowsUpdate"
+      ]
+    },
+    {
+      "id": "t-2026-12-31-tip1",
+      "type": "tip",
+      "date": "2026-12-31",
+      "title": "Check the Padlock Before Entering Passwords or Payment Info",
+      "tag": "Tech Tip",
+      "summary": "Before entering passwords or payment info, look at the address bar — it should show a padlock and start with https://. If it says http:// or has no padlock, don't enter anything.",
+      "truth": "",
+      "cta": {
+        "label": "Check the padlock",
+        "href": "tel:+13867557772"
+      }
+    },
     {
       "id": "n-2026-12-30",
       "type": "newsletter",
@@ -78,42 +117,6 @@
       "title": "File Search Finds Files Without Opening Them",
       "tag": "Tech Tip",
       "summary": "Right-click a folder → Properties → Details → Search. Enter filename and hit Search. Instantly finds hidden files."
-    },
-    {
-      "id": "t-2026-12-25-p4",
-      "type": "tech-note",
-      "date": "2026-12-25",
-      "title": "Bitwarden Free Password Manager Keeps All Your Passwords Safe",
-      "tag": "Password Manager",
-      "summary": "Visit bitwarden.com, click Get started, create a free account. Add your passwords, generate strong ones, and sync across devices.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-25-p5",
-      "type": "tech-note",
-      "date": "2026-12-25",
-      "title": "Columbia County Broadband Outage Affecting Lake City Neighbors",
-      "tag": "Outage Alert",
-      "summary": "Recent reports show internet outages in Columbia County, including Lake City. ISP customers may experience slow speeds or complete loss. Visit your ISP's website outage map or call customer service to report the issue.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
-    },
-    {
-      "id": "t-2026-12-25-p1",
-      "type": "tech-note",
-      "date": "2026-12-25",
-      "title": "Email Session Hijack Scam Is Real — Close Your Sessions Now",
-      "tag": "Security Alert",
-      "summary": "Make sure your email provider doesn't auto-login. Go to Settings → Accounts → Logged-in devices. Remove any unfamiliar entries. This stops session hijacking emails from impersonating your account.",
-      "cta": {
-        "label": "Call (386) 755-7772",
-        "href": "tel:+13867557772"
-      }
     }
   ]
 }
