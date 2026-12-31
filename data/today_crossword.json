@@ -1,156 +1,154 @@
 {
   "title": "math",
-  "size": 19,
+  "size": 17,
   "grid": [
-    "...............t...",
-    ".............zeros.",
-    "...............i...",
-    "...............a..m",
-    "...........halflife",
-    "............d.....d",
-    "............j.....i",
-    "...h........a.....a",
-    "...y........c.....n",
-    "...p......event....",
-    "...o.s.c....n......",
-    "...trigonometry....",
-    "...e.n.s.u.........",
-    ".range.i.t.........",
-    "...u.l.n.c.........",
-    "bias.a.e.o..m......",
-    "...e.w.l.mode......",
-    ".......a.e..a......",
-    ".......w....n......"
+    ".....v....q......",
+    ".....e....u......",
+    "...parabola......",
+    ".....t....r......",
+    ".....e....t.zeros",
+    ".....x....i....u.",
+    "......p...l..h.t.",
+    "..trigonometry.l.",
+    "......p......p.i.",
+    "......u..outcome.",
+    "..trial......t.r.",
+    "...a..a.sample...",
+    "...n..t...e..n...",
+    "...g..i...d..u...",
+    "mode..o...i..s...",
+    "......n...a..e...",
+    ".......mean......"
   ],
   "clues": {
     "across": [
       {
-        "num": 2,
-        "row": 2,
-        "col": 14,
+        "num": 3,
+        "row": 3,
+        "col": 4,
+        "len": 8,
+        "answer": "parabola",
+        "clue": "the graph of a quadratic relation"
+      },
+      {
+        "num": 4,
+        "row": 5,
+        "col": 13,
         "len": 5,
         "answer": "zeros",
         "clue": "the x-intercepts of a quadratic relation"
       },
       {
-        "num": 4,
-        "row": 5,
-        "col": 12,
-        "len": 8,
-        "answer": "halflife",
-        "clue": "the time it takes for a quantity to decay or be reduced to half its initial amout"
-      },
-      {
-        "num": 7,
-        "row": 10,
-        "col": 11,
-        "len": 5,
-        "answer": "event",
-        "clue": "a set of outcomes with same result"
-      },
-      {
-        "num": 10,
-        "row": 12,
-        "col": 4,
+        "num": 8,
+        "row": 8,
+        "col": 3,
         "len": 12,
         "answer": "trigonometry",
-        "clue": "side angle math formula"
-      },
-      {
-        "num": 12,
-        "row": 14,
-        "col": 2,
-        "len": 5,
-        "answer": "range",
-        "clue": "the difference between the greatest and least values in a set data"
-      },
-      {
-        "num": 13,
-        "row": 16,
-        "col": 1,
-        "len": 4,
-        "answer": "bias",
-        "clue": "one sided answer"
-      },
-      {
-        "num": 15,
-        "row": 17,
-        "col": 10,
-        "len": 4,
-        "answer": "mode",
-        "clue": "most frequent number"
-      }
-    ],
-    "down": [
-      {
-        "num": 1,
-        "row": 1,
-        "col": 16,
-        "len": 5,
-        "answer": "trial",
-        "clue": "one round of a probability experiment"
-      },
-      {
-        "num": 3,
-        "row": 4,
-        "col": 19,
-        "len": 6,
-        "answer": "median",
-        "clue": "middle value"
-      },
-      {
-        "num": 5,
-        "row": 5,
-        "col": 13,
-        "len": 8,
-        "answer": "adjacent",
-        "clue": "right beside"
-      },
-      {
-        "num": 6,
-        "row": 8,
-        "col": 4,
-        "len": 10,
-        "answer": "hypotenuse",
-        "clue": "the side in a right-angled triangle that is opposite the right angle"
-      },
-      {
-        "num": 8,
-        "row": 11,
-        "col": 6,
-        "len": 7,
-        "answer": "sinelaw",
-        "clue": "the relationship between the length of the sides and their opposite angles in any triangle"
+        "clue": "used to calculate lengths of sides in triangles"
       },
       {
         "num": 9,
-        "row": 11,
-        "col": 8,
-        "len": 9,
-        "answer": "cosinelaw",
-        "clue": "the relationship between the lengths of three sides of a triangle"
-      },
-      {
-        "num": 11,
-        "row": 12,
+        "row": 10,
         "col": 10,
         "len": 7,
         "answer": "outcome",
         "clue": "a possible result of an experiment"
       },
       {
+        "num": 10,
+        "row": 11,
+        "col": 3,
+        "len": 5,
+        "answer": "trial",
+        "clue": "one round of a probability experiment"
+      },
+      {
+        "num": 12,
+        "row": 12,
+        "col": 9,
+        "len": 6,
+        "answer": "sample",
+        "clue": "a group of individuals or items that are representative of the population from which they are taken"
+      },
+      {
         "num": 14,
-        "row": 16,
-        "col": 13,
+        "row": 15,
+        "col": 1,
+        "len": 4,
+        "answer": "mode",
+        "clue": "the value or attribute that occurs most often in a set of data"
+      },
+      {
+        "num": 15,
+        "row": 17,
+        "col": 8,
         "len": 4,
         "answer": "mean",
-        "clue": "average"
+        "clue": "the sum of values in a set of data divided by the number of values in the set of data"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "row": 1,
+        "col": 6,
+        "len": 6,
+        "answer": "vertex",
+        "clue": "a point of which two sides of a polygon meet"
+      },
+      {
+        "num": 2,
+        "row": 1,
+        "col": 11,
+        "len": 8,
+        "answer": "quartile",
+        "clue": "three values that divide a set of data into four intervals with equal numbers of data"
+      },
+      {
+        "num": 5,
+        "row": 5,
+        "col": 16,
+        "len": 7,
+        "answer": "outlier",
+        "clue": "an extreme value in a set of data"
+      },
+      {
+        "num": 6,
+        "row": 7,
+        "col": 7,
+        "len": 10,
+        "answer": "population",
+        "clue": "all individuals or items that belong to a group being studied"
+      },
+      {
+        "num": 7,
+        "row": 7,
+        "col": 14,
+        "len": 10,
+        "answer": "hypotenuse",
+        "clue": "the longest side of a right triangle"
+      },
+      {
+        "num": 11,
+        "row": 11,
+        "col": 4,
+        "len": 5,
+        "answer": "range",
+        "clue": "the difference between the greatest and least values in a set of data"
+      },
+      {
+        "num": 13,
+        "row": 12,
+        "col": 11,
+        "len": 6,
+        "answer": "median",
+        "clue": "the middle value when data is ordered from least to greatest"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math1047",
-  "slug": "math1047",
-  "fetched_at": "2026-07-14T19:26:16.985688+00:00",
-  "date": "2026-12-30"
+  "source_url": "https://crosswordlabs.com/view/math1053",
+  "slug": "math1053",
+  "fetched_at": "2026-07-14T19:25:17.385195+00:00",
+  "date": "2026-12-31"
 }
