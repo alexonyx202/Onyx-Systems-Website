@@ -1,154 +1,165 @@
 {
   "title": "math",
-  "size": 17,
+  "size": 28,
   "grid": [
-    ".....v....q......",
-    ".....e....u......",
-    "...parabola......",
-    ".....t....r......",
-    ".....e....t.zeros",
-    ".....x....i....u.",
-    "......p...l..h.t.",
-    "..trigonometry.l.",
-    "......p......p.i.",
-    "......u..outcome.",
-    "..trial......t.r.",
-    "...a..a.sample...",
-    "...n..t...e..n...",
-    "...g..i...d..u...",
-    "mode..o...i..s...",
-    "......n...a..e...",
-    ".......mean......"
+    "...........................f",
+    "...........................u",
+    "......................o....t",
+    "......................u....u",
+    "......................t....r",
+    "......................cosine",
+    "..........s...........o.....",
+    "..........i...........m.....",
+    "..........m...........e.....",
+    "..........p.population-all..",
+    "..........l.a.........a.....",
+    "..trigonometry-used.........",
+    "............a...............",
+    "............b...............",
+    ".....continuous.............",
+    "............l...............",
+    "............a...............",
+    "...principal-...............",
+    "............u....d..........",
+    "......median-the.i..........",
+    "......o.....s....s..........",
+    ".p....d.....h....c..........",
+    ".r....e.....a....r..........",
+    ".e....-.....p....e..........",
+    ".s....t....zeros-the........",
+    "mean-the....d....e..........",
+    ".n....e.....................",
+    ".t.........................."
   ],
   "clues": {
     "across": [
       {
         "num": 3,
-        "row": 3,
-        "col": 4,
-        "len": 8,
-        "answer": "parabola",
-        "clue": "the graph of a quadratic relation"
+        "row": 6,
+        "col": 23,
+        "len": 6,
+        "answer": "cosine",
+        "clue": "law-The relationship between the lengths of the three sides"
       },
       {
-        "num": 4,
-        "row": 5,
+        "num": 5,
+        "row": 10,
         "col": 13,
-        "len": 5,
-        "answer": "zeros",
-        "clue": "the x-intercepts of a quadratic relation"
+        "len": 14,
+        "answer": "population-all",
+        "clue": "individuals or items that belong to a group being studied"
+      },
+      {
+        "num": 6,
+        "row": 12,
+        "col": 3,
+        "len": 17,
+        "answer": "trigonometry-used",
+        "clue": "to calculate the length of sides and to measures of angles in triangles"
+      },
+      {
+        "num": 7,
+        "row": 15,
+        "col": 6,
+        "len": 10,
+        "answer": "continuous",
+        "clue": "data-Data that can have any numerical values within a finite or infinite interval"
       },
       {
         "num": 8,
-        "row": 8,
-        "col": 3,
-        "len": 12,
-        "answer": "trigonometry",
-        "clue": "used to calculate lengths of sides in triangles"
-      },
-      {
-        "num": 9,
-        "row": 10,
-        "col": 10,
-        "len": 7,
-        "answer": "outcome",
-        "clue": "a possible result of an experiment"
+        "row": 18,
+        "col": 4,
+        "len": 10,
+        "answer": "principal-",
+        "clue": "The value of the initial investment or loan"
       },
       {
         "num": 10,
-        "row": 11,
-        "col": 3,
-        "len": 5,
-        "answer": "trial",
-        "clue": "one round of a probability experiment"
+        "row": 20,
+        "col": 7,
+        "len": 10,
+        "answer": "median-the",
+        "clue": "middle value when data is ordered from least to greatest"
       },
       {
         "num": 12,
-        "row": 12,
-        "col": 9,
-        "len": 6,
-        "answer": "sample",
-        "clue": "a group of individuals or items that are representative of the population from which they are taken"
+        "row": 25,
+        "col": 12,
+        "len": 9,
+        "answer": "zeros-the",
+        "clue": "x-intercepts of a quadratic relation"
       },
       {
-        "num": 14,
-        "row": 15,
+        "num": 13,
+        "row": 26,
         "col": 1,
-        "len": 4,
-        "answer": "mode",
-        "clue": "the value or attribute that occurs most often in a set of data"
-      },
-      {
-        "num": 15,
-        "row": 17,
-        "col": 8,
-        "len": 4,
-        "answer": "mean",
-        "clue": "the sum of values in a set of data divided by the number of values in the set of data"
+        "len": 8,
+        "answer": "mean-the",
+        "clue": "sum of values in a set of data divided by the number of values in the set of data"
       }
     ],
     "down": [
       {
         "num": 1,
         "row": 1,
-        "col": 6,
+        "col": 28,
         "len": 6,
-        "answer": "vertex",
-        "clue": "a point of which two sides of a polygon meet"
+        "answer": "future",
+        "clue": "value-The value of an investment or loan at the end of a term"
       },
       {
         "num": 2,
-        "row": 1,
+        "row": 3,
+        "col": 23,
+        "len": 9,
+        "answer": "outcome-a",
+        "clue": "possible result of an experiment"
+      },
+      {
+        "num": 4,
+        "row": 7,
         "col": 11,
-        "len": 8,
-        "answer": "quartile",
-        "clue": "three values that divide a set of data into four intervals with equal numbers of data"
+        "len": 6,
+        "answer": "simple",
+        "clue": "interest-The money paid on a loan"
       },
       {
         "num": 5,
-        "row": 5,
-        "col": 16,
-        "len": 7,
-        "answer": "outlier",
-        "clue": "an extreme value in a set of data"
+        "row": 10,
+        "col": 13,
+        "len": 17,
+        "answer": "parabola-u-shaped",
+        "clue": "curve"
       },
       {
-        "num": 6,
-        "row": 7,
+        "num": 9,
+        "row": 19,
+        "col": 18,
+        "len": 8,
+        "answer": "discrete",
+        "clue": "data-Data that are distinct and can be counted"
+      },
+      {
+        "num": 10,
+        "row": 20,
         "col": 7,
-        "len": 10,
-        "answer": "population",
-        "clue": "all individuals or items that belong to a group being studied"
-      },
-      {
-        "num": 7,
-        "row": 7,
-        "col": 14,
-        "len": 10,
-        "answer": "hypotenuse",
-        "clue": "the longest side of a right triangle"
+        "len": 8,
+        "answer": "mode-the",
+        "clue": "value or attribute that the most"
       },
       {
         "num": 11,
-        "row": 11,
-        "col": 4,
-        "len": 5,
-        "answer": "range",
-        "clue": "the difference between the greatest and least values in a set of data"
-      },
-      {
-        "num": 13,
-        "row": 12,
-        "col": 11,
-        "len": 6,
-        "answer": "median",
-        "clue": "the middle value when data is ordered from least to greatest"
+        "row": 22,
+        "col": 2,
+        "len": 7,
+        "answer": "present",
+        "clue": "value-The value of an investment or loan on a date before the end of the term"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math1053",
-  "slug": "math1053",
-  "fetched_at": "2026-07-14T19:25:17.385195+00:00",
-  "date": "2026-12-31"
+  "source_url": "https://crosswordlabs.com/view/math1061",
+  "slug": "math1061",
+  "fetched_at": "2026-07-14T19:24:36.637185+00:00",
+  "date": "2027-01-01"
 }
