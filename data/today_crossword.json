@@ -1,165 +1,160 @@
 {
   "title": "math",
-  "size": 28,
+  "size": 23,
   "grid": [
-    "...........................f",
-    "...........................u",
-    "......................o....t",
-    "......................u....u",
-    "......................t....r",
-    "......................cosine",
-    "..........s...........o.....",
-    "..........i...........m.....",
-    "..........m...........e.....",
-    "..........p.population-all..",
-    "..........l.a.........a.....",
-    "..trigonometry-used.........",
-    "............a...............",
-    "............b...............",
-    ".....continuous.............",
-    "............l...............",
-    "............a...............",
-    "...principal-...............",
-    "............u....d..........",
-    "......median-the.i..........",
-    "......o.....s....s..........",
-    ".p....d.....h....c..........",
-    ".r....e.....a....r..........",
-    ".e....-.....p....e..........",
-    ".s....t....zeros-the........",
-    "mean-the....d....e..........",
-    ".n....e.....................",
-    ".t.........................."
+    "..............r........",
+    ".........d....a........",
+    ".........i....n........",
+    ".........f.h..g........",
+    "....axisofsymmetry.....",
+    ".........e.p.e.r.......",
+    ".........r.o.d.i.......",
+    ".m.......e.t.i.g.......",
+    "population.e.a.o.......",
+    ".d.......c.n.n.n.......",
+    "zero.....e.u..cosinelaw",
+    ".........o.s...m.......",
+    ".........f.e...e.......",
+    ".......m.s.....t.......",
+    ".......e.q.....r.......",
+    "......parabola.y.......",
+    ".......n.u.............",
+    "....s....r.............",
+    "..quartiles............",
+    "....m....s.............",
+    "....p....e.............",
+    "....l..................",
+    "vertex................."
   ],
   "clues": {
     "across": [
       {
-        "num": 3,
-        "row": 6,
-        "col": 23,
-        "len": 6,
-        "answer": "cosine",
-        "clue": "law-The relationship between the lengths of the three sides"
-      },
-      {
-        "num": 5,
-        "row": 10,
-        "col": 13,
+        "num": 4,
+        "row": 5,
+        "col": 5,
         "len": 14,
-        "answer": "population-all",
-        "clue": "individuals or items that belong to a group being studied"
-      },
-      {
-        "num": 6,
-        "row": 12,
-        "col": 3,
-        "len": 17,
-        "answer": "trigonometry-used",
-        "clue": "to calculate the length of sides and to measures of angles in triangles"
-      },
-      {
-        "num": 7,
-        "row": 15,
-        "col": 6,
-        "len": 10,
-        "answer": "continuous",
-        "clue": "data-Data that can have any numerical values within a finite or infinite interval"
+        "answer": "axisofsymmetry",
+        "clue": "A line through a shape so that each side is a mirror image."
       },
       {
         "num": 8,
-        "row": 18,
-        "col": 4,
+        "row": 9,
+        "col": 1,
         "len": 10,
-        "answer": "principal-",
-        "clue": "The value of the initial investment or loan"
+        "answer": "population",
+        "clue": "The whole group from which a sample is taken."
+      },
+      {
+        "num": 9,
+        "row": 11,
+        "col": 1,
+        "len": 4,
+        "answer": "zero",
+        "clue": "the number between -1 and 1"
       },
       {
         "num": 10,
-        "row": 20,
-        "col": 7,
-        "len": 10,
-        "answer": "median-the",
-        "clue": "middle value when data is ordered from least to greatest"
+        "row": 11,
+        "col": 15,
+        "len": 9,
+        "answer": "cosinelaw",
+        "clue": "The length of the adjacent side divided by the length of the hypotenuse"
       },
       {
         "num": 12,
-        "row": 25,
-        "col": 12,
-        "len": 9,
-        "answer": "zeros-the",
-        "clue": "x-intercepts of a quadratic relation"
+        "row": 16,
+        "col": 7,
+        "len": 8,
+        "answer": "parabola",
+        "clue": "A special curve, shaped like an arch"
       },
       {
-        "num": 13,
-        "row": 26,
+        "num": 14,
+        "row": 19,
+        "col": 3,
+        "len": 9,
+        "answer": "quartiles",
+        "clue": "The values that divide a list of numbers into quarters"
+      },
+      {
+        "num": 15,
+        "row": 23,
         "col": 1,
-        "len": 8,
-        "answer": "mean-the",
-        "clue": "sum of values in a set of data divided by the number of values in the set of data"
+        "len": 6,
+        "answer": "vertex",
+        "clue": "A point where two or more straight lines meet"
       }
     ],
     "down": [
       {
         "num": 1,
         "row": 1,
-        "col": 28,
-        "len": 6,
-        "answer": "future",
-        "clue": "value-The value of an investment or loan at the end of a term"
+        "col": 15,
+        "len": 5,
+        "answer": "range",
+        "clue": "The set of all output values of a function."
       },
       {
         "num": 2,
-        "row": 3,
-        "col": 23,
-        "len": 9,
-        "answer": "outcome-a",
-        "clue": "possible result of an experiment"
+        "row": 2,
+        "col": 10,
+        "len": 20,
+        "answer": "differenceofsqaurese",
+        "clue": "a factor question a squar minus a squar"
       },
       {
-        "num": 4,
-        "row": 7,
-        "col": 11,
-        "len": 6,
-        "answer": "simple",
-        "clue": "interest-The money paid on a loan"
+        "num": 3,
+        "row": 4,
+        "col": 12,
+        "len": 10,
+        "answer": "hypotenuse",
+        "clue": "the long side of a right angle triangle"
       },
       {
         "num": 5,
-        "row": 10,
-        "col": 13,
-        "len": 17,
-        "answer": "parabola-u-shaped",
-        "clue": "curve"
+        "row": 5,
+        "col": 14,
+        "len": 6,
+        "answer": "median",
+        "clue": "The middle number in a sorted list of numbers"
       },
       {
-        "num": 9,
-        "row": 19,
-        "col": 18,
-        "len": 8,
-        "answer": "discrete",
-        "clue": "data-Data that are distinct and can be counted"
+        "num": 6,
+        "row": 5,
+        "col": 16,
+        "len": 12,
+        "answer": "trigonometry",
+        "clue": "Trigonometry is the study of triangles"
       },
       {
-        "num": 10,
-        "row": 20,
-        "col": 7,
-        "len": 8,
-        "answer": "mode-the",
-        "clue": "value or attribute that the most"
+        "num": 7,
+        "row": 8,
+        "col": 2,
+        "len": 4,
+        "answer": "mode",
+        "clue": "The number which appears most often in a set of numbers"
       },
       {
         "num": 11,
-        "row": 22,
-        "col": 2,
-        "len": 7,
-        "answer": "present",
-        "clue": "value-The value of an investment or loan on a date before the end of the term"
+        "row": 14,
+        "col": 8,
+        "len": 4,
+        "answer": "mean",
+        "clue": "The mean is the average of the numbers"
+      },
+      {
+        "num": 13,
+        "row": 18,
+        "col": 5,
+        "len": 6,
+        "answer": "sample",
+        "clue": "a selection taken from a larger groupsuch as the population"
       }
     ]
   },
   "category": "math",
-  "source_url": "https://crosswordlabs.com/view/math1061",
-  "slug": "math1061",
-  "fetched_at": "2026-07-14T19:24:36.637185+00:00",
-  "date": "2027-01-01"
+  "source_url": "https://crosswordlabs.com/view/math1063",
+  "slug": "math1063",
+  "fetched_at": "2026-07-14T19:25:19.114217+00:00",
+  "date": "2027-01-02"
 }
